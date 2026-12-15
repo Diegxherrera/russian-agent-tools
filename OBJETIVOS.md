@@ -85,16 +85,16 @@ Umbral habitual: ~66 % en cada subtest (comprobar la normativa de la convocatori
 - [ ] `A1-GRA-02` Sustantivos en -ь: memorizar el género de los 50 más frecuentes (словарь m., тетрадь f., день m., ночь f.).
 - [ ] `A1-GRA-03` Plural en nominativo: -ы/-и (regla de las 7), -а/-я (n.); irregulares: дома, города, глаза, друзья, братья, стулья, люди, дети, деревья.
 - [ ] `A1-GRA-04` Sustantivos indeclinables: кафе, метро, кино, пальто, радио, такси.
-- [ ] `A1-GRA-05` **Preposicional singular**: о + prep. (о брате); в/на + prep. de lugar (в школе, на работе); -у locativo: в саду, в лесу, на мосту, в аэропорту, на полу, в шкафу.
+- [~] `A1-GRA-05` **Preposicional singular**: о + prep. (о брате); в/на + prep. de lugar (в школе, на работе); -у locativo: в саду, в лесу, на мосту, в аэропорту, на полу, в шкафу. (en curso 2026-12-15)
 - [ ] `A1-GRA-06` в vs на: **на** con работа, почта, вокзал, стадион, улица, площадь, концерт, урок, этаж, север/юг, Кавказ, Урал, Кубе.
 - [ ] `A1-GRA-07` **Acusativo singular**: objeto directo (inanimado = nom.; f. -у/-ю; animado m. = gen.); в/на + acus. de dirección (иду в школу).
-- [ ] `A1-GRA-08` **Genitivo singular**: posesión (книга брата), у меня есть / у меня нет + gen., negación (нет времени), procedencia из/с/от + gen.
+- [~] `A1-GRA-08` **Genitivo singular**: posesión (книга брата), у меня есть / у меня нет + gen., negación (нет времени), procedencia из/с/от + gen. (en curso 2026-12-15)
 - [ ] `A1-GRA-09` Números + sustantivo: 1 → nom. sg.; 2–4 → gen. sg.; 5–20 → gen. pl. con los sustantivos más frecuentes (год/года/лет, час/часа/часов, рубль/рубля/рублей).
-- [ ] `A1-GRA-10` **Dativo singular**: destinatario (звонить маме), edad (Мне двадцать лет), мне нравится, мне надо/нужно/можно/нельзя, к + dat.
-- [ ] `A1-GRA-11` **Instrumental singular**: с + instr. (кофе с молоком, с другом), заниматься + instr., быть/работать + instr. de profesión (работать врачом).
+- [~] `A1-GRA-10` **Dativo singular**: destinatario (звонить маме), edad (Мне двадцать лет), мне нравится, мне надо/нужно/можно/нельзя, к + dat. (en curso 2026-12-15)
+- [~] `A1-GRA-11` **Instrumental singular**: с + instr. (кофе с молоком, с другом), заниматься + instr., быть/работать + instr. de profesión (работать врачом). (en curso 2026-12-15)
 
 ### Gramática — adjetivo y pronombre
-- [ ] `A1-GRA-12` Pronombres personales en nominativo, acusativo, genitivo (у меня/тебя/него…) y dativo.
+- [~] `A1-GRA-12` Pronombres personales en nominativo, acusativo, genitivo (у меня/тебя/него…) y dativo. (en curso 2026-12-15)
 - [ ] `A1-GRA-13` Posesivos мой, твой, наш, ваш (concordancia) y invariables его, её, их.
 - [ ] `A1-GRA-14` Это (presentativo: Это книга) vs этот/эта/это/эти (demostrativo).
 - [ ] `A1-GRA-15` Adjetivo en nominativo sg./pl.: duro (новый), blando (синий), tónico (большой), con regla de las 7 (русский, хороший).
@@ -108,7 +108,7 @@ Umbral habitual: ~66 % en cada subtest (comprobar la normativa de la convocatori
 - [ ] `A1-GRA-21` Pasado: -л/-ла/-ло/-ли; irregulares шёл/шла, мог/могла, ел/ела.
 - [ ] `A1-GRA-22` Futuro compuesto: буду + infinitivo imperfectivo.
 - [ ] `A1-GRA-23` Aspecto (introducción): 15 pares básicos (делать/сделать, читать/прочитать, писать/написать, смотреть/посмотреть, покупать/купить, говорить/сказать…); proceso vs resultado en pasado.
-- [ ] `A1-GRA-24` Verbos de movimiento I: идти/ходить, ехать/ездить en presente y pasado (Куда ты идёшь? Вчера я ходил в кино).
+- [~] `A1-GRA-24` Verbos de movimiento I: идти/ходить, ехать/ездить en presente y pasado (Куда ты идёшь? Вчера я ходил в кино). (en curso 2026-12-15)
 - [ ] `A1-GRA-25` Imperativo de uso diario: скажите, покажите, дайте, повторите, читайте, извините, подождите.
 
 ### Gramática — sintaxis y expresiones
@@ -125,7 +125,7 @@ Umbral habitual: ~66 % en cada subtest (comprobar la normativa de la convocatori
 - [ ] `A1-LEX-04` Comida y bebida: 60 alimentos, restaurante/кафе, pedir y pagar.
 - [ ] `A1-LEX-05` Compras: tiendas, precios (Сколько стоит?), ropa y colores.
 - [ ] `A1-LEX-06` Tiempo libre: deportes, hobbies, música, cine (играть в + acus. / на + prep.).
-- [ ] `A1-LEX-07` Transporte: метро, автобус, такси, поезд; ехать на + prep.
+- [~] `A1-LEX-07` Transporte: метро, автобус, такси, поезд; ехать на + prep. (en curso 2026-12-15)
 - [ ] `A1-LEX-08` Calendario, hora, tiempo meteorológico básico (тепло, холодно, идёт дождь/снег).
 - [ ] `A1-LEX-09` Cuerpo y salud elemental: болит голова, у меня температура.
 - [ ] `A1-LEX-10` Fórmulas de comunicación: pedir repetir, no entender, dar las gracias, disculparse.
@@ -164,7 +164,7 @@ Umbral habitual: ~66 % en cada subtest (comprobar la normativa de la convocatori
 - [ ] `A2-GRA-03` Genitivo plural irregular: людей, детей, друзей, братьев, стульев, денег, лет, человек (с числами), раз, глаз, солдат, носков, яблок.
 - [ ] `A2-GRA-04` Acusativo animado plural = genitivo (вижу студентов, сестёр, людей).
 - [ ] `A2-GRA-05` Adjetivo en todos los casos sg. y pl. (duro, blando, mixto).
-- [ ] `A2-GRA-06` Pronombres personales en todos los casos + **н-** tras preposición (к нему, с ней, у них, о нём).
+- [~] `A2-GRA-06` Pronombres personales en todos los casos + **н-** tras preposición (к нему, с ней, у них, о нём). (en curso 2026-12-15)
 - [ ] `A2-GRA-07` Declinación de мой/твой/свой, наш/ваш, этот/тот, весь, чей, какой, который.
 - [ ] `A2-GRA-08` **Свой** vs его/её/их: Он взял свою книгу ≠ Он взял его книгу.
 - [ ] `A2-GRA-09` Себя en todos los casos (думать о себе, взять с собой).
@@ -186,7 +186,7 @@ Umbral habitual: ~66 % en cada subtest (comprobar la normativa de la convocatori
 - [ ] `A2-GRA-23` Rección de los verbos frecuentes (lista de 40): помогать кому, звонить кому, ждать кого/чего, бояться кого/чего, интересоваться чем, благодарить кого за что…
 
 ### Gramática — adjetivo, adverbio, sintaxis
-- [ ] `A2-GRA-24` Comparativo sintético (-ее; irregulares лучше, хуже, больше, меньше, старше, младше, выше, ниже, дороже, дешевле, проще, легче, тише, громче, ближе, дальше) + чем / genitivo.
+- [~] `A2-GRA-24` Comparativo sintético (-ее; irregulares лучше, хуже, больше, меньше, старше, младше, выше, ниже, дороже, дешевле, проще, легче, тише, громче, ближе, дальше) + чем / genitivo. (en curso 2026-12-15)
 - [ ] `A2-GRA-25` Superlativo con самый (самый интересный) y лучший/худший.
 - [ ] `A2-GRA-26` Adjetivos cortos de uso obligado: рад, должен, готов, занят, свободен, болен, нужен, согласен, прав.
 - [ ] `A2-GRA-27` Construcciones impersonales: мне холодно/скучно/интересно, мне хочется, мне надо/нужно, можно/нельзя + inf.
