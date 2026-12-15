@@ -1,0 +1,48 @@
+# Pendientes
+
+Todo lo que queda abierto entre sesiones. El «próximo paso» del historial dice qué toca **mañana**; este archivo guarda **todo** lo que no se ha cerrado, para que no se pierda aunque pasen semanas.
+
+**Quién lo toca:** `registrar-sesion` y `registrar-clase` añaden y cierran; `ruso` lo lee al empezar y propone lo más antiguo o lo marcado como prioridad.
+**Formato:** `- [ ] (fecha de alta) Tarea — enlace` · al cerrarla: `- [x] (alta → cierre) Tarea`. No se borran: lo cerrado baja a «Hecho».
+
+## Prioridad
+
+- [ ] (2026-12-15) Traducir las frases 12-25 del Ej. 4 de la Урок 25 y corregirlas — [clase](clases/2026-12-15-urok-25.md)
+- [ ] (2026-12-08) Declinar de memoria мой брат / моя мама en los 6 casos hasta que salga sin fallos (2.ª ronda pendiente) — E03, E09, E10
+- [ ] (2026-12-08) Drill de la Урок 24: declinar спортзал, библиотека, больница, Россия, кафе en где / куда / по / до / рядом с, y 10 frases — [clase](clases/2026-12-08-urok-24.md)
+
+## Ejercicios abiertos
+
+- [ ] (2026-12-03) Drill heavy de traducción (10 frases con pasado, comparativos, о / к / по): hecha la 1, faltan 2-10
+- [ ] (2026-12-01) 14 frases de о + preposicional, к + dativo y по + dativo — [clase](clases/2026-12-01-urok-22.md)
+- [ ] (2026-11-28) Traducir las frases 10-17 de la Урок 20 (pasado, ayudar + dativo, раньше всех) — [clase](clases/2026-11-28-urok-20.md)
+- [ ] (2026-11-22) Clase 16, Ej. 5: terminar la traducción de la habitación (desde «в шкафу…») — [clase](clases/2026-11-08-urok-16.md)
+- [ ] (2026-11-19) Comparativos: Мой папа старше меня · умнее · хуже · самая добрая (4 frases)
+- [ ] (2026-11-08) Drill «boss mode» de casos: retries de la ronda 1 y rondas 2-5
+- [ ] (2026-11-08) со мной / с ним / с ней / с ними (4 frases)
+- [ ] (2026-11-08) Posesivo plural: с моими друзьями, моих родителей, моим родителям (8 frases)
+- [ ] (2026-11-09) Retest sin tabla: хотим, могут, хочешь, могу
+- [ ] (2026-10-26) Números + sustantivo del 5 en adelante: пять котов, пять кошек
+
+## Escritura y producción
+
+- [ ] (2026-11-27) Redacción «Я и моя семья», 6 párrafos (quién soy, familia, cómo son, comparaciones, mi día, futuro) — párrafo 1 a medias
+- [ ] (2026-12-01) Redacción a mano «Мой лучший друг» (12-15 frases, checklist de estructuras)
+- [ ] (2026-11-30) Lectura «Андрей и его жизнь»: preguntas de comprensión y caza de casos
+
+## Materiales
+
+- [ ] (2026-12-14) Generar e imprimir la chuleta A5 de casos con práctica diaria — [prompt](recursos/prompts/chuleta-casos-a5.md)
+- [ ] (2026-11-27) Ficha A5 «Preguntar y responder» — [prompt](recursos/prompts/preguntas-respuestas-a5.md)
+- [ ] (2026-11-08) Cheatsheet de pronombres en los 6 casos — [prompt](recursos/prompts/pronombres-6-casos.md)
+- [ ] (2026-11-08) Cheatsheet de los 100 verbos más usados — [prompt](recursos/prompts/100-verbos.md)
+- [ ] (2026-11-19) Mazo de BoostRussian con el vocabulario de las clases 14-25 — `python3 scripts/exportar_boostrussian.py`
+
+## Para pedir a la profesora
+
+- [ ] (2026-11-07) Conjugación del presente de los verbos frecuentes y el pasado, con su rección (verbo + caso)
+- [ ] (2026-11-07) Verbos de movimiento con prefijos
+
+## Hecho
+
+- [x] (2026-12-15 → 2026-12-15) Corregir los ejercicios 1-3 y las frases 1-11 de la Урок 25

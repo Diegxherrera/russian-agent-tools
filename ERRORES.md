@@ -1,0 +1,42 @@
+# Banco de errores
+
+Errores recurrentes de Diego, acumulados entre sesiones. Es la memoria de fallos del sistema: el historial guarda lo de cada día, este archivo guarda lo que se repite.
+
+**Quién lo toca:** `corregir-ficha` (suma ocurrencias y fecha), `registrar-sesion` y `registrar-clase` (errores de clase), `crear-ficha` (saca de aquí ≥ 20 % de cada ficha) y `ruso` (lee los activos al empezar).
+
+**Estados:** `activo` (salió en los últimos 14 días) · `vigilando` (no sale desde hace 14 días; repasar de vez en cuando) · `superado` (3 sesiones seguidas sin aparecer donde podía aparecer).
+**Reglas:** un error nuevo entra con `veces: 1`. Si un error `superado` vuelve, pasa a `activo` y se anota la recaída. Nunca se borran filas.
+
+| ID | Error | Mal → Bien | Tipo | Objetivo | Veces | Primera | Última | Estado |
+|---|---|---|---|---|---|---|---|---|
+| E01 | Falta la coma antes de чем, что, потому что, но, а, зато, пожалуйста | жарче чем там → жа́рче**,** чем там | ortografía | A1-GRA-26 | 15+ | 2026-11-08 | 2026-12-15 | activo |
+| E02 | Ahora vs. habitual en verbos de movimiento | Ты идёшь в библиотеку редко → Ты ре́дко **хо́дишь** в библиоте́ку | movimiento | A1-GRA-24 | 2 | 2026-12-15 | 2026-12-15 | activo |
+| E03 | Posesivo en acusativo tras с (con) | с моего брата → с **мои́м бра́том** | caso | A1-GRA-11 | 5 | 2026-10-30 | 2026-11-06 | vigilando |
+| E04 | Edad con sujeto en nominativo + pronombre | Мой папа ему 50 лет → **Моему́ па́пе** 50 лет | caso | A1-GRA-10 | 4 | 2026-11-08 | 2026-11-19 | vigilando |
+| E05 | Dativo de pronombre confundido con genitivo | Их 5 лет / У ним есть машина → **Им** 5 лет / **У них** есть маши́на | caso | A1-GRA-12 | 3 | 2026-11-19 | 2026-11-19 | vigilando |
+| E06 | год / года / лет | Мне 21 лет → Мне два́дцать оди́н **год** | concordancia | A1-GRA-09 | 3 | 2026-11-19 | 2026-11-27 | vigilando |
+| E07 | 2-4 + plural en lugar de genitivo singular | три братья / две коты → три **бра́та** / два **кота́** | concordancia | A1-GRA-09 | 3 | 2026-11-19 | 2026-12-03 | activo |
+| E08 | нет con nominativo/instrumental, o junto a есть | нет сестрой / нет есть сестра → нет **сестры́** | caso | A1-GRA-08 | 3 | 2026-11-02 | 2026-11-10 | vigilando |
+| E09 | Sujeto en acusativo (no hay verbo que actúe) | Моего брат очень умный → **Мой брат** о́чень у́мный | caso | A1-GRA-07 | 3 | 2026-11-02 | 2026-11-08 | vigilando |
+| E10 | Masculino animado en acusativo con -у | Я вижу моего брату → Я ви́жу моего́ **бра́та** | caso | A1-GRA-07 | 3 | 2026-10-27 | 2026-11-02 | vigilando |
+| E11 | папа / дядя: posesivo femenino o caso equivocado | с моей дядю → с **мои́м дя́дей** | caso | A1-GRA-13 | 3 | 2026-11-02 | 2026-11-08 | vigilando |
+| E12 | в / на con lugares fijos | на университете · в концерт · на комнате → в университе́те · на конце́рт · в ко́мнате | rección | A1-GRA-06 | 6 | 2026-09 | 2026-11-06 | vigilando |
+| E13 | «Estoy» sin el -е del preposicional en sustantivos en consonante | Я на урок → Я на уро́ке | caso | A1-GRA-05 | 3 | 2026-11-02 | 2026-11-06 | vigilando |
+| E14 | Días: во / в y acusativo de los femeninos | в вторник · во понедельник · в пятница → во вто́рник · в понеде́льник · в пя́тницу | caso | A1-GRA-28 | 4 | 2026-10-27 | 2026-10-27 | vigilando |
+| E15 | Idiomas con -ий en lugar de -и | по-русский → по-ру́сски | ortografía | A1-LEX-01 | 3 | 2026-11-02 | 2026-11-10 | vigilando |
+| E16 | старый / маленький para hermanos | моя старая сестра · мой маленький брат → моя́ **ста́ршая** сестра́ · мой **мла́дший** брат | léxico | A1-LEX-01 | 2 | 2026-11-22 | 2026-12-03 | activo |
+| E17 | его / её en lugar de свой cuando el dueño es el sujeto | живёт в городе с её мамой → живёт в го́роде **со свое́й** ма́мой | caso | A2-GRA-08 | 2 | 2026-11-22 | 2026-12-01 | activo |
+| E18 | El adjetivo no concuerda con un sustantivo femenino | Моя мама щедрый → Моя́ ма́ма **ще́драя** | concordancia | A1-GRA-15 | 2 | 2026-11-26 | 2026-11-26 | vigilando |
+| E19 | время / час, y genitivo de время | нет время → нет **вре́мени** · «hora» = **час** | léxico | A1-LEX-08 | 3 | 2026-11-26 | 2026-12-01 | activo |
+| E20 | Parte del día para las 23:00 | одиннадцать часов ночи → одиннадцать часо́в **ве́чера** | léxico | A1-GRA-27 | 1 | 2026-12-01 | 2026-12-01 | vigilando |
+| E21 | Horas: в половине, без четверти + número normal, nunca в + сейчас | в половина восьмого · в без четверти восемь → в полови́не восьмо́го · без че́тверти во́семь | caso | A1-GRA-27 | 7 | 2026-10 | 2026-11-28 | vigilando |
+| E22 | Plurales irregulares en -ья y учителя | сынья · учетля · кроватя → сыновья́ · учителя́ · крова́ти | ortografía | A1-GRA-03 | 6 | 2026-10-27 | 2026-12-01 | vigilando |
+| E23 | Verbo sin conjugar o mal conjugado | Я любить · Я виду · он работаешь → Я люблю́ · Я ви́жу · он рабо́тает | conjugacion | A1-GRA-18 | 4 | 2026-10-30 | 2026-11-26 | vigilando |
+| E24 | Instrumental de profesión que se declina como adjetivo | полицейском · пожарном → полице́йским · пожа́рным | caso | A1-GRA-11 | 2 | 2026-11-22 | 2026-11-22 | vigilando |
+| E25 | Pares de vocabulario que se cruzan | рот ↔ губы · официант ↔ продавец · длинные ↔ короткие | léxico | A1-LEX-01 | 5 | 2026-10-26 | 2026-11-26 | vigilando |
+| E26 | «Todos los lunes» con все | все понедельники → ка́ждый понеде́льник / по понеде́льникам | léxico | A2-GRA-32 | 1 | 2026-12-15 | 2026-12-15 | activo |
+| E27 | Estación de tren y aspecto tras надо | где станция… садиться на поезд → где вокза́л… сесть на по́езд | léxico | A1-LEX-07 | 1 | 2026-12-15 | 2026-12-15 | activo |
+
+## Recaídas
+
+Anota aquí cuando un error `superado` vuelve a salir: `AAAA-MM-DD · E21 · ejemplo`.

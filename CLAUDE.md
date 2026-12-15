@@ -9,13 +9,18 @@ No es código: son Markdown que lees, generas y actualizas. Responde siempre en 
 |---|---|---|
 | `OBJETIVOS.md` | Qué hay que dominar en cada nivel, con IDs (`B1-GRA-04`) y casillas | Se marca `[x]` solo con la regla de dominio (ver abajo) |
 | `HISTORIAL_TAREAS.md` | Log diario de todo lo hecho | Añade una entrada por sesión, nunca borres entradas |
+| `ERRORES.md` | Banco de errores recurrentes con veces, fechas y estado | Lo actualizan `corregir-ficha` y `registrar-sesion`; nunca se borran filas |
+| `PENDIENTES.md` | Todo lo que queda abierto entre sesiones | Se añade con fecha; lo cerrado se marca `[x]` y baja a «Hecho» |
+| `METODO.md` | Cómo aprende Diego y cómo corregirle | Léelo antes de preparar o corregir; amplíalo cuando algo funcione o falle claramente |
+| `clases/` | Un archivo por clase con la profesora: apuntes, vocabulario, ejercicios, corrección | Lo crea `registrar-clase` |
+| `vocabulario/<NIVEL>.md` | Vocabulario acumulado por temas; fuente de los mazos de BoostRussian | Lo amplían `registrar-clase` y `registrar-sesion`; se exporta con `scripts/exportar_boostrussian.py` |
 | `plantillas/*.md` | Estructura obligatoria de cada tipo de ficha | Cambiar solo si el usuario lo pide |
 | `fichas/<NIVEL>/<tipo>/` | Fichas generadas (los "reportes") | Las crean las skills |
-| `recursos/` | Enlaces, bibliografía, tablas | Ampliar cuando aparezca algo útil |
+| `recursos/` | Enlaces, bibliografía, tablas, índice de chuletas (`cheatsheets.md`) y prompts de Claude Design (`prompts/`) | Ampliar cuando aparezca algo útil; guarda cada prompt nuevo en `prompts/` |
 
 ## Regla de dominio de un objetivo
 
-Un objetivo pasa a `[x]` cuando el usuario saca **≥ 80 %** en ejercicios que lo trabajan **en dos días distintos**, con al menos una de esas veces en producción (no solo reconocimiento). Si está en curso, márcalo `[~]` y anota la fecha.
+Un objetivo pasa a `[x]` cuando el usuario saca **≥ 80 %** en ejercicios que lo trabajan **en dos días distintos**, con al menos una de esas veces en producción (no solo reconocimiento). Si está en curso, márcalo `[~]` con su fecha de repaso: `(en curso desde AAAA-MM · repasar AAAA-MM-DD)`. Tras cada sesión que lo trabaja, el repaso pasa a hoy + 7 días si sacó ≥ 80 %, u hoy + 3 días si no. Un acierto con la tabla delante no cuenta.
 
 ## Skills
 
@@ -25,6 +30,8 @@ Están en `skills/` (enlazadas en `.claude/skills/`). Úsalas en lugar de improv
 - `corregir-ficha` — corrige las respuestas del usuario y puntúa.
 - `registrar-sesion` — escribe la entrada del día en el historial.
 - `evaluar-progreso` — informe de dónde está el usuario y qué toca después.
+- `registrar-clase` — guarda en `clases/` el material de una clase con la profesora y reparte vocabulario y pendientes.
+- `ruso` — puerta de entrada desde cualquier sesión: sincroniza, lee el contexto (historial, errores activos, pendientes, repasos vencidos) y enruta.
 
 ## Nombres de archivo
 
@@ -43,7 +50,7 @@ Están en `skills/` (enlazadas en `.claude/skills/`). Úsalas en lugar de improv
 
 ## Al terminar cualquier sesión
 
-1. Guarda lo generado en `fichas/`.
-2. Ejecuta `registrar-sesion`.
+1. Guarda lo generado en `fichas/` (o en `clases/` si es material de clase).
+2. Ejecuta `registrar-sesion`: historial, `ERRORES.md`, `PENDIENTES.md`, fechas de repaso en `OBJETIVOS.md` y vocabulario nuevo.
 3. Si se cumplió la regla de dominio, actualiza la casilla en `OBJETIVOS.md`.
-4. Commit con mensaje en español: `ficha: B1 gramatica verbos de movimiento` / `historial: 2026-12-09`.
+4. Commit con mensaje en español: `ficha: B1 gramatica verbos de movimiento` / `clase: Урок 25 preposiciones` / `historial: 2026-12-09`.

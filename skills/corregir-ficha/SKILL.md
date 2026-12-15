@@ -7,7 +7,8 @@ description: Corrige las respuestas del usuario a una ficha de ruso o a un texto
 
 ## 1. Localiza la ficha
 
-Busca en `fichas/` la ficha que corresponde (por nombre, fecha o tema). Si es texto libre sin ficha, corrige igualmente y deduce nivel y objetivos de `OBJETIVOS.md`.
+Busca en `fichas/` (o en `clases/` si son ejercicios de clase) la ficha que corresponde, por nombre, fecha o tema. Si es texto libre sin ficha, corrige igualmente y deduce nivel y objetivos de `OBJETIVOS.md`.
+Antes de corregir, lee `METODO.md` (estilo de corrección) y las filas `activo` de `ERRORES.md`: si un fallo ya está en el banco, cítalo por su ID (`E07`).
 
 ## 2. Corrige
 
@@ -24,6 +25,6 @@ Busca en `fichas/` la ficha que corresponde (por nombre, fecha o tema). Si es te
 ## 4. Actualiza
 
 1. Añade al final de la ficha una sección `## Corrección AAAA-MM-DD` con la puntuación y la lista de errores.
-2. En `HISTORIAL_TAREAS.md`, entrada de hoy: resultado y los 3–5 **errores frecuentes** (skill `registrar-sesion`).
+2. En `HISTORIAL_TAREAS.md`, entrada de hoy: resultado y los 3–5 **errores frecuentes** (skill `registrar-sesion`, que también suma cada error a `ERRORES.md` y apunta en `PENDIENTES.md` lo que quede sin hacer).
 3. Aplica la regla de dominio de `CLAUDE.md`: si este es el segundo día distinto con ≥ 80 % y hubo producción, marca el objetivo `[x] (AAAA-MM-DD)`.
 4. Si un tipo de error se repite ≥ 3 veces, propón una ficha de refuerzo (skill `crear-ficha`).

@@ -16,8 +16,9 @@ Necesitas **nivel**, **tipo** y **tema u objetivos**. Si falta algo:
 
 1. Los objetivos elegidos en `OBJETIVOS.md` (y los del nivel anterior que sean prerrequisito).
 2. La plantilla `plantillas/<tipo>.md` — su estructura es obligatoria.
-3. Las últimas 5 entradas de `HISTORIAL_TAREAS.md`: reutiliza los **errores frecuentes** como ítems de repaso (al menos 20 % de la ficha) y no repitas frases de fichas recientes.
-4. Para formas flexivas, `recursos/tablas-gramaticales.md`.
+3. `ERRORES.md`: los errores `activo` relacionados con el tema son ítems de repaso obligatorios (al menos 20 % de la ficha); si sobra sitio, algún `vigilando`. Mira también las últimas 5 entradas de `HISTORIAL_TAREAS.md` para no repetir frases de fichas recientes.
+4. `METODO.md` (reconocer antes de producir, rondas mixtas con vocabulario antiguo, sin verbos que no haya estudiado) y `vocabulario/<NIVEL>.md` para usar solo léxico que ya conoce o glosarlo.
+5. Para formas flexivas, `recursos/tablas-gramaticales.md`.
 
 ## 3. Reglas de contenido
 
@@ -37,6 +38,7 @@ Si la ficha necesita audio, imagen o PDF, crea carpeta en lugar de archivo:
 ## 5. Guarda y registra
 
 1. Ruta: `fichas/<NIVEL>/<tipo>/AAAA-MM-DD-slug.md` (fecha de hoy, slug sin tildes).
-2. Marca como `[~] (AAAA-MM-DD)` los objetivos trabajados que estuvieran `[ ]`.
-3. Añade la ficha a la entrada de hoy en `HISTORIAL_TAREAS.md` (usa la skill `registrar-sesion`; si la entrada existe, amplíala).
-4. Muestra al usuario solo el enunciado (sin solucionario) y la ruta.
+2. Marca como `[~] (en curso desde AAAA-MM · repasar AAAA-MM-DD)` los objetivos trabajados que estuvieran `[ ]`.
+3. Si la ficha no se hace en el momento, añádela a `PENDIENTES.md`.
+4. Añade la ficha a la entrada de hoy en `HISTORIAL_TAREAS.md` (usa la skill `registrar-sesion`; si la entrada existe, amplíala).
+5. Muestra al usuario solo el enunciado (sin solucionario) y la ruta.

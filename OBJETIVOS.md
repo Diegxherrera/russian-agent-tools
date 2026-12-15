@@ -2,7 +2,9 @@
 
 Hoja de ruta milimétrica. Cada objetivo tiene un **ID** (`NIVEL-ÁREA-NN`) que citan las fichas y el historial.
 
-**Estado:** `[ ]` pendiente · `[~]` en curso (anota fecha) · `[x]` dominado (anota fecha)
+**Estado:** `[ ]` pendiente · `[~]` en curso `(en curso desde AAAA-MM · repasar AAAA-MM-DD)` · `[x]` dominado `(dominado AAAA-MM-DD)`
+**Repaso:** tras cada sesión que trabaja un objetivo `[~]`, su fecha de repaso pasa a hoy + 7 días si sacó ≥ 80 %, o hoy + 3 días si no. La skill `ruso` propone primero los objetivos con fecha de repaso vencida.
+**Estado inicial (2026-12-15):** marcado de forma retroactiva a partir de las sesiones de septiembre a diciembre de 2026 (ver el historial). `retro` = dominado antes de existir el repositorio.
 **Regla de dominio:** ≥ 80 % en ejercicios del objetivo en **dos días distintos**, al menos una vez en producción.
 
 **Áreas:** `FON` fonética y ortografía · `GRA` gramática · `LEX` léxico · `LEC` comprensión lectora · `AUD` comprensión auditiva · `ESC` expresión escrita · `ORA` expresión e interacción oral · `CUL` cultura y sociolingüística · `HITO` prueba de cierre de nivel.
@@ -43,28 +45,28 @@ Umbral habitual: ~66 % en cada subtest (comprobar la normativa de la convocatori
 ## A0 — Preparación: alfabeto, sonido y escritura
 
 ### Fonética y ortografía
-- [ ] `A0-FON-01` Reconocer y leer las 33 letras en imprenta, en orden alfabético (А Б В Г Д Е Ё Ж З И Й К Л М Н О П Р С Т У Ф Х Ц Ч Ш Щ Ъ Ы Ь Э Ю Я).
-- [ ] `A0-FON-02` Identificar los «falsos amigos» gráficos: В=[v], Н=[n], Р=[r], С=[s], У=[u], Х=[x], Е=[je], Я=[ja].
+- [x] `A0-FON-01` Reconocer y leer las 33 letras en imprenta, en orden alfabético (А Б В Г Д Е Ё Ж З И Й К Л М Н О П Р С Т У Ф Х Ц Ч Ш Щ Ъ Ы Ь Э Ю Я). (dominado, retro 2026-09)
+- [x] `A0-FON-02` Identificar los «falsos amigos» gráficos: В=[v], Н=[n], Р=[r], С=[s], У=[u], Х=[x], Е=[je], Я=[ja]. (dominado, retro 2026-09)
 - [ ] `A0-FON-03` Escribir las 33 letras en **cursiva manuscrita** (прописные и строчные), distinguiendo т/m, и/u, д/g, ш/щ, л/м.
 - [ ] `A0-FON-04` Leer cursiva manuscrita de otra persona: 10 palabras sin error.
-- [ ] `A0-FON-05` Teclear con la distribución ЙЦУКЕН (o fonética) a ≥ 15 palabras por minuto.
+- [~] `A0-FON-05` Teclear con la distribución ЙЦУКЕН (o fonética) a ≥ 15 palabras por minuto. (en curso desde 2026-09 · repasar 2027-01-15)
 - [ ] `A0-FON-06` Pares de vocales: serie dura а э ы о у ↔ serie blanda я е и ё ю, y su efecto sobre la consonante anterior.
 - [ ] `A0-FON-07` Consonantes duras/blandas en pares (бы/би, ма/мя, ту/тю, лы/ли) — producir y discriminar de oído.
 - [ ] `A0-FON-08` Consonantes siempre duras (ж, ш, ц) y siempre blandas (ч, щ, й): pronunciar жи, ши, це como [жы], [шы], [цэ].
 - [ ] `A0-FON-09` Funciones de **ь** (blandura: брат/брать; separación: семья) y **ъ** (separación: подъезд, объект).
 - [ ] `A0-FON-10` Sonidos sin equivalente en español: [ы], [ш], [ж], [щ], [х] ruso, la «л» dura velar, la «р» vibrante.
 - [ ] `A0-FON-11` Acento: libre y móvil; ё siempre tónica; leer palabras con acento marcado poniendo la fuerza en la sílaba correcta.
-- [ ] `A0-FON-12` **Reducción vocálica** (аканье): о átona → [а]/[ə] (молоко [məlaˈko]); е, я átonas tras blanda → [ɪ] (иканье: язык, тепло).
+- [~] `A0-FON-12` **Reducción vocálica** (аканье): о átona → [а]/[ə] (молоко [məlaˈko]); е, я átonas tras blanda → [ɪ] (иканье: язык, тепло). (en curso desde 2026-09 · repasar 2026-12-20)
 - [ ] `A0-FON-13` Ensordecimiento final (хлеб [xlʲep], город [ˈgorət]) y asimilación de sonoridad (водка [ˈvotkə], сделать [ˈzʲdʲelətʲ]).
-- [ ] `A0-FON-14` Grupos especiales: что [што], конечно [kaˈnʲeʂnə], сегодня [sʲɪˈvodnʲə], его [jɪˈvo], -ться/-тся [tsə], счастье (сч = [ɕː], como щ).
-- [ ] `A0-FON-15` Reglas ortográficas: de las 7 letras (г к х ж ш щ ч + **и**, nunca ы), de las 5 (ж ш щ ч ц + **е** átona, no о), de las 8 (г к х ж ш щ ч ц + **а/у**, no я/ю).
+- [~] `A0-FON-14` Grupos especiales: что [што], конечно [kaˈnʲeʂnə], сегодня [sʲɪˈvodnʲə], его [jɪˈvo], -ться/-тся [tsə], счастье (сч = [ɕː], como щ). (en curso desde 2026-09 · repasar 2026-12-20)
+- [~] `A0-FON-15` Reglas ortográficas: de las 7 letras (г к х ж ш щ ч + **и**, nunca ы), de las 5 (ж ш щ ч ц + **е** átona, no о), de las 8 (г к х ж ш щ ч ц + **а/у**, no я/ю). (en curso desde 2026-10 · repasar 2026-12-18)
 - [ ] `A0-FON-16` Leer en voz alta un texto de 50 palabras con acentos marcados, sin errores de letra.
 
 ### Léxico de supervivencia
-- [ ] `A0-LEX-01` Saludos y despedidas: здравствуйте, привет, добрый день/утро/вечер, до свидания, пока.
-- [ ] `A0-LEX-02` Cortesía: спасибо, пожалуйста, извините, простите, да, нет, хорошо.
-- [ ] `A0-LEX-03` Presentarse: Меня зовут… Я из Испании. Очень приятно.
-- [ ] `A0-LEX-04` Números 0–20.
+- [x] `A0-LEX-01` Saludos y despedidas: здравствуйте, привет, добрый день/утро/вечер, до свидания, пока. (dominado, retro 2026-09)
+- [x] `A0-LEX-02` Cortesía: спасибо, пожалуйста, извините, простите, да, нет, хорошо. (dominado, retro 2026-09)
+- [x] `A0-LEX-03` Presentarse: Меня зовут… Я из Испании. Очень приятно. (dominado, retro 2026-11)
+- [~] `A0-LEX-04` Números 0–20. (en curso desde 2026-10 · repasar 2026-12-19)
 
 ### HITO A0
 - [ ] `A0-HITO-01` Leer 100 palabras desconocidas con acento marcado y transcribir al dictado 20 palabras en cursiva sin errores de letra.
@@ -81,63 +83,63 @@ Umbral habitual: ~66 % en cada subtest (comprobar la normativa de la convocatori
 - [ ] `A1-FON-05` Leer con fluidez textos A1 sin pausas dentro del sintagma.
 
 ### Gramática — sustantivo
-- [ ] `A1-GRA-01` Género por terminación: m. (consonante, -й, -ь), f. (-а, -я, -ь), n. (-о, -е, -ё, -мя). Excepciones: папа, мужчина, дядя (m.); кофе (m.).
+- [~] `A1-GRA-01` Género por terminación: m. (consonante, -й, -ь), f. (-а, -я, -ь), n. (-о, -е, -ё, -мя). Excepciones: папа, мужчина, дядя (m.); кофе (m.). (en curso desde 2026-09 · repasar 2026-12-22)
 - [ ] `A1-GRA-02` Sustantivos en -ь: memorizar el género de los 50 más frecuentes (словарь m., тетрадь f., день m., ночь f.).
-- [ ] `A1-GRA-03` Plural en nominativo: -ы/-и (regla de las 7), -а/-я (n.); irregulares: дома, города, глаза, друзья, братья, стулья, люди, дети, деревья.
-- [ ] `A1-GRA-04` Sustantivos indeclinables: кафе, метро, кино, пальто, радио, такси.
-- [~] `A1-GRA-05` **Preposicional singular**: о + prep. (о брате); в/на + prep. de lugar (в школе, на работе); -у locativo: в саду, в лесу, на мосту, в аэропорту, на полу, в шкафу. (en curso 2026-12-15)
-- [ ] `A1-GRA-06` в vs на: **на** con работа, почта, вокзал, стадион, улица, площадь, концерт, урок, этаж, север/юг, Кавказ, Урал, Кубе.
-- [ ] `A1-GRA-07` **Acusativo singular**: objeto directo (inanimado = nom.; f. -у/-ю; animado m. = gen.); в/на + acus. de dirección (иду в школу).
-- [~] `A1-GRA-08` **Genitivo singular**: posesión (книга брата), у меня есть / у меня нет + gen., negación (нет времени), procedencia из/с/от + gen. (en curso 2026-12-15)
-- [ ] `A1-GRA-09` Números + sustantivo: 1 → nom. sg.; 2–4 → gen. sg.; 5–20 → gen. pl. con los sustantivos más frecuentes (год/года/лет, час/часа/часов, рубль/рубля/рублей).
-- [~] `A1-GRA-10` **Dativo singular**: destinatario (звонить маме), edad (Мне двадцать лет), мне нравится, мне надо/нужно/можно/нельзя, к + dat. (en curso 2026-12-15)
-- [~] `A1-GRA-11` **Instrumental singular**: с + instr. (кофе с молоком, с другом), заниматься + instr., быть/работать + instr. de profesión (работать врачом). (en curso 2026-12-15)
+- [~] `A1-GRA-03` Plural en nominativo: -ы/-и (regla de las 7), -а/-я (n.); irregulares: дома, города, глаза, друзья, братья, стулья, люди, дети, деревья. (en curso desde 2026-09 · repasar 2026-12-18)
+- [~] `A1-GRA-04` Sustantivos indeclinables: кафе, метро, кино, пальто, радио, такси. (en curso desde 2026-12 · repasar 2026-12-22)
+- [~] `A1-GRA-05` **Preposicional singular**: о + prep. (о брате); в/на + prep. de lugar (в школе, на работе); -у locativo: в саду, в лесу, на мосту, в аэропорту, на полу, в шкафу. (en curso desde 2026-09 · repasar 2026-12-22)
+- [~] `A1-GRA-06` в vs на: **на** con работа, почта, вокзал, стадион, улица, площадь, концерт, урок, этаж, север/юг, Кавказ, Урал, Кубе. (en curso desde 2026-09 · repasar 2026-12-18)
+- [~] `A1-GRA-07` **Acusativo singular**: objeto directo (inanimado = nom.; f. -у/-ю; animado m. = gen.); в/на + acus. de dirección (иду в школу). (en curso desde 2026-09 · repasar 2026-12-17)
+- [~] `A1-GRA-08` **Genitivo singular**: posesión (книга брата), у меня есть / у меня нет + gen., negación (нет времени), procedencia из/с/от + gen. (en curso desde 2026-10 · repasar 2026-12-22)
+- [~] `A1-GRA-09` Números + sustantivo: 1 → nom. sg.; 2–4 → gen. sg.; 5–20 → gen. pl. con los sustantivos más frecuentes (год/года/лет, час/часа/часов, рубль/рубля/рублей). (en curso desde 2026-10 · repasar 2026-12-17)
+- [~] `A1-GRA-10` **Dativo singular**: destinatario (звонить маме), edad (Мне двадцать лет), мне нравится, мне надо/нужно/можно/нельзя, к + dat. (en curso desde 2026-10 · repasar 2026-12-18)
+- [~] `A1-GRA-11` **Instrumental singular**: с + instr. (кофе с молоком, с другом), заниматься + instr., быть/работать + instr. de profesión (работать врачом). (en curso desde 2026-09 · repasar 2026-12-22)
 
 ### Gramática — adjetivo y pronombre
-- [~] `A1-GRA-12` Pronombres personales en nominativo, acusativo, genitivo (у меня/тебя/него…) y dativo. (en curso 2026-12-15)
-- [ ] `A1-GRA-13` Posesivos мой, твой, наш, ваш (concordancia) y invariables его, её, их.
-- [ ] `A1-GRA-14` Это (presentativo: Это книга) vs этот/эта/это/эти (demostrativo).
-- [ ] `A1-GRA-15` Adjetivo en nominativo sg./pl.: duro (новый), blando (синий), tónico (большой), con regla de las 7 (русский, хороший).
-- [ ] `A1-GRA-16` Interrogativos: кто, что, где, куда, откуда, когда, как, какой, чей, сколько, почему, зачем.
+- [~] `A1-GRA-12` Pronombres personales en nominativo, acusativo, genitivo (у меня/тебя/него…) y dativo. (en curso desde 2026-10 · repasar 2026-12-22)
+- [~] `A1-GRA-13` Posesivos мой, твой, наш, ваш (concordancia) y invariables его, её, их. (en curso desde 2026-09 · repasar 2026-12-17)
+- [~] `A1-GRA-14` Это (presentativo: Это книга) vs этот/эта/это/эти (demostrativo). (en curso desde 2026-11 · repasar 2026-12-22)
+- [~] `A1-GRA-15` Adjetivo en nominativo sg./pl.: duro (новый), blando (синий), tónico (большой), con regla de las 7 (русский, хороший). (en curso desde 2026-11 · repasar 2026-12-18)
+- [~] `A1-GRA-16` Interrogativos: кто, что, где, куда, откуда, когда, как, какой, чей, сколько, почему, зачем. (en curso desde 2026-11 · repasar 2026-12-22)
 
 ### Gramática — verbo
-- [ ] `A1-GRA-17` Presente 1.ª conjugación: -ать/-ять (читать, гулять), -еть (уметь), -овать/-евать → -ую (рисовать → рисую), -авать → -аю (давать → даю, вставать → встаю).
-- [ ] `A1-GRA-18` Presente 2.ª conjugación: -ить (говорить), -еть (смотреть), alternancias en 1.ª pers. (любить → люблю, видеть → вижу, сидеть → сижу, ходить → хожу).
-- [ ] `A1-GRA-19` Irregulares básicos: быть, жить, хотеть, мочь, есть, пить, дать, идти, ехать, писать, брать, спать.
-- [ ] `A1-GRA-20` Verbos reflexivos -ся/-сь: заниматься, учиться, нравиться, называться.
-- [ ] `A1-GRA-21` Pasado: -л/-ла/-ло/-ли; irregulares шёл/шла, мог/могла, ел/ела.
-- [ ] `A1-GRA-22` Futuro compuesto: буду + infinitivo imperfectivo.
-- [ ] `A1-GRA-23` Aspecto (introducción): 15 pares básicos (делать/сделать, читать/прочитать, писать/написать, смотреть/посмотреть, покупать/купить, говорить/сказать…); proceso vs resultado en pasado.
-- [~] `A1-GRA-24` Verbos de movimiento I: идти/ходить, ехать/ездить en presente y pasado (Куда ты идёшь? Вчера я ходил в кино). (en curso 2026-12-15)
+- [~] `A1-GRA-17` Presente 1.ª conjugación: -ать/-ять (читать, гулять), -еть (уметь), -овать/-евать → -ую (рисовать → рисую), -авать → -аю (давать → даю, вставать → встаю). (en curso desde 2026-11 · repasar 2026-12-18)
+- [~] `A1-GRA-18` Presente 2.ª conjugación: -ить (говорить), -еть (смотреть), alternancias en 1.ª pers. (любить → люблю, видеть → вижу, сидеть → сижу, ходить → хожу). (en curso desde 2026-11 · repasar 2026-12-18)
+- [~] `A1-GRA-19` Irregulares básicos: быть, жить, хотеть, мочь, есть, пить, дать, идти, ехать, писать, брать, спать. (en curso desde 2026-11 · repasar 2026-12-18)
+- [~] `A1-GRA-20` Verbos reflexivos -ся/-сь: заниматься, учиться, нравиться, называться. (en curso desde 2026-11 · repasar 2026-12-20)
+- [~] `A1-GRA-21` Pasado: -л/-ла/-ло/-ли; irregulares шёл/шла, мог/могла, ел/ела. (en curso desde 2026-11 · repasar 2026-12-17)
+- [~] `A1-GRA-22` Futuro compuesto: буду + infinitivo imperfectivo. (en curso desde 2026-11 · repasar 2026-12-20)
+- [~] `A1-GRA-23` Aspecto (introducción): 15 pares básicos (делать/сделать, читать/прочитать, писать/написать, смотреть/посмотреть, покупать/купить, говорить/сказать…); proceso vs resultado en pasado. (en curso desde 2026-11 · repasar 2026-12-20)
+- [~] `A1-GRA-24` Verbos de movimiento I: идти/ходить, ехать/ездить en presente y pasado (Куда ты идёшь? Вчера я ходил в кино). (en curso desde 2026-12 · repasar 2026-12-17)
 - [ ] `A1-GRA-25` Imperativo de uso diario: скажите, покажите, дайте, повторите, читайте, извините, подождите.
 
 ### Gramática — sintaxis y expresiones
-- [ ] `A1-GRA-26` Conjunciones: и, а, но, или, потому что, поэтому; subordinadas con что, где, куда, когда (Я знаю, что…).
-- [ ] `A1-GRA-27` Hora: Который час? / Сколько времени? Сейчас три часа. В котором часу? — В пять часов.
-- [ ] `A1-GRA-28` Fecha y tiempo: días (в понедельник — acus.), meses (в январе — prep.), partes del día (утром, днём, вечером, ночью), сегодня/вчера/завтра.
-- [ ] `A1-GRA-29` Numerales cardinales 0–1 000 (nom.) y ordinales 1–31 (nom.).
-- [ ] `A1-GRA-30` Negación con не y нет; posición de не ante lo negado.
+- [~] `A1-GRA-26` Conjunciones: и, а, но, или, потому что, поэтому; subordinadas con что, где, куда, когда (Я знаю, что…). (en curso desde 2026-11 · repasar 2026-12-17)
+- [~] `A1-GRA-27` Hora: Который час? / Сколько времени? Сейчас три часа. В котором часу? — В пять часов. (en curso desde 2026-09 · repasar 2026-12-20)
+- [~] `A1-GRA-28` Fecha y tiempo: días (в понедельник — acus.), meses (в январе — prep.), partes del día (утром, днём, вечером, ночью), сегодня/вчера/завтра. (en curso desde 2026-10 · repasar 2026-12-19)
+- [~] `A1-GRA-29` Numerales cardinales 0–1 000 (nom.) y ordinales 1–31 (nom.). (en curso desde 2026-10 · repasar 2026-12-19)
+- [~] `A1-GRA-30` Negación con не y нет; posición de не ante lo negado. (en curso desde 2026-11 · repasar 2026-12-19)
 
 ### Léxico (~780 palabras)
-- [ ] `A1-LEX-01` Yo y mi familia: miembros, edad, estado civil, nacionalidades e idiomas (по-русски, по-испански).
-- [ ] `A1-LEX-02` Profesiones y estudios: 30 profesiones, lugar de trabajo, asignaturas.
-- [ ] `A1-LEX-03` Casa y ciudad: habitaciones, muebles, edificios, orientación (направо, налево, прямо).
-- [ ] `A1-LEX-04` Comida y bebida: 60 alimentos, restaurante/кафе, pedir y pagar.
+- [~] `A1-LEX-01` Yo y mi familia: miembros, edad, estado civil, nacionalidades e idiomas (по-русски, по-испански). (en curso desde 2026-09 · repasar 2026-12-18)
+- [~] `A1-LEX-02` Profesiones y estudios: 30 profesiones, lugar de trabajo, asignaturas. (en curso desde 2026-09 · repasar 2026-12-19)
+- [~] `A1-LEX-03` Casa y ciudad: habitaciones, muebles, edificios, orientación (направо, налево, прямо). (en curso desde 2026-09 · repasar 2026-12-18)
+- [~] `A1-LEX-04` Comida y bebida: 60 alimentos, restaurante/кафе, pedir y pagar. (en curso desde 2026-09 · repasar 2027-01-08)
 - [ ] `A1-LEX-05` Compras: tiendas, precios (Сколько стоит?), ropa y colores.
 - [ ] `A1-LEX-06` Tiempo libre: deportes, hobbies, música, cine (играть в + acus. / на + prep.).
-- [~] `A1-LEX-07` Transporte: метро, автобус, такси, поезд; ехать на + prep. (en curso 2026-12-15)
-- [ ] `A1-LEX-08` Calendario, hora, tiempo meteorológico básico (тепло, холодно, идёт дождь/снег).
+- [~] `A1-LEX-07` Transporte: метро, автобус, такси, поезд; ехать на + prep. (en curso desde 2026-12 · repasar 2026-12-17)
+- [~] `A1-LEX-08` Calendario, hora, tiempo meteorológico básico (тепло, холодно, идёт дождь/снег). (en curso desde 2026-10 · repasar 2026-12-19)
 - [ ] `A1-LEX-09` Cuerpo y salud elemental: болит голова, у меня температура.
-- [ ] `A1-LEX-10` Fórmulas de comunicación: pedir repetir, no entender, dar las gracias, disculparse.
+- [~] `A1-LEX-10` Fórmulas de comunicación: pedir repetir, no entender, dar las gracias, disculparse. (en curso desde 2026-11 · repasar 2026-12-19)
 
 ### Destrezas
 - [ ] `A1-LEC-01` Leer carteles, menús, horarios, anuncios simples y extraer datos concretos.
-- [ ] `A1-LEC-02` Comprender un texto adaptado de ~300 palabras sobre la vida de una persona (biografía, día típico).
+- [~] `A1-LEC-02` Comprender un texto adaptado de ~300 palabras sobre la vida de una persona (biografía, día típico). (en curso desde 2026-11 · repasar 2026-12-21)
 - [ ] `A1-AUD-01` Entender diálogos breves de situaciones cotidianas (tienda, cafetería, estación) con habla lenta.
 - [ ] `A1-AUD-02` Entender números, precios, horas y fechas al oído.
 - [ ] `A1-ESC-01` Rellenar un formulario (анкета): nombre, apellido, fecha de nacimiento, dirección, profesión.
-- [ ] `A1-ESC-02` Escribir una nota o mensaje breve (5–7 frases) sobre uno mismo, su familia o su día.
-- [ ] `A1-ORA-01` Presentarse en ~10 frases: nombre, origen, edad, trabajo/estudios, familia, aficiones.
+- [~] `A1-ESC-02` Escribir una nota o mensaje breve (5–7 frases) sobre uno mismo, su familia o su día. (en curso desde 2026-11 · repasar 2026-12-21)
+- [~] `A1-ORA-01` Presentarse en ~10 frases: nombre, origen, edad, trabajo/estudios, familia, aficiones. (en curso desde 2026-11 · repasar 2026-12-21)
 - [ ] `A1-ORA-02` Mantener diálogos de supervivencia: comprar, pedir en un café, preguntar una dirección, comprar un billete.
 - [ ] `A1-ORA-03` Hacer y responder preguntas personales simples.
 
@@ -162,11 +164,11 @@ Umbral habitual: ~66 % en cada subtest (comprobar la normativa de la convocatori
 - [ ] `A2-GRA-01` Los 6 casos del sustantivo **en plural**.
 - [ ] `A2-GRA-02` **Genitivo plural**: -ов/-ев/-ей; terminación cero (книг, мест, слов, недель, зданий); vocales móviles (окно → окон, девушка → девушек, сестра → сестёр, ложка → ложек).
 - [ ] `A2-GRA-03` Genitivo plural irregular: людей, детей, друзей, братьев, стульев, денег, лет, человек (с числами), раз, глаз, солдат, носков, яблок.
-- [ ] `A2-GRA-04` Acusativo animado plural = genitivo (вижу студентов, сестёр, людей).
+- [~] `A2-GRA-04` Acusativo animado plural = genitivo (вижу студентов, сестёр, людей). (en curso desde 2026-10 · repasar 2026-12-19)
 - [ ] `A2-GRA-05` Adjetivo en todos los casos sg. y pl. (duro, blando, mixto).
-- [~] `A2-GRA-06` Pronombres personales en todos los casos + **н-** tras preposición (к нему, с ней, у них, о нём). (en curso 2026-12-15)
-- [ ] `A2-GRA-07` Declinación de мой/твой/свой, наш/ваш, этот/тот, весь, чей, какой, который.
-- [ ] `A2-GRA-08` **Свой** vs его/её/их: Он взял свою книгу ≠ Он взял его книгу.
+- [~] `A2-GRA-06` Pronombres personales en todos los casos + **н-** tras preposición (к нему, с ней, у них, о нём). (en curso desde 2026-12 · repasar 2026-12-22)
+- [~] `A2-GRA-07` Declinación de мой/твой/свой, наш/ваш, этот/тот, весь, чей, какой, который. (en curso desde 2026-11 · repasar 2026-12-20)
+- [~] `A2-GRA-08` **Свой** vs его/её/их: Он взял свою книгу ≠ Он взял его книгу. (en curso desde 2026-11 · repasar 2026-12-17)
 - [ ] `A2-GRA-09` Себя en todos los casos (думать о себе, взять с собой).
 - [ ] `A2-GRA-10` Numerales + adjetivo + sustantivo: два новых стола, две новые (новых) книги, пять новых книг.
 - [ ] `A2-GRA-11` Ordinales y fechas: Какое сегодня число? — Девятое декабря. Когда? — Девятого декабря. Años: в 2026 году (в две тысячи двадцать шестом году), годы рождения.
@@ -186,15 +188,15 @@ Umbral habitual: ~66 % en cada subtest (comprobar la normativa de la convocatori
 - [ ] `A2-GRA-23` Rección de los verbos frecuentes (lista de 40): помогать кому, звонить кому, ждать кого/чего, бояться кого/чего, интересоваться чем, благодарить кого за что…
 
 ### Gramática — adjetivo, adverbio, sintaxis
-- [~] `A2-GRA-24` Comparativo sintético (-ее; irregulares лучше, хуже, больше, меньше, старше, младше, выше, ниже, дороже, дешевле, проще, легче, тише, громче, ближе, дальше) + чем / genitivo. (en curso 2026-12-15)
-- [ ] `A2-GRA-25` Superlativo con самый (самый интересный) y лучший/худший.
+- [x] `A2-GRA-24` Comparativo sintético (-ее; irregulares лучше, хуже, больше, меньше, старше, младше, выше, ниже, дороже, дешевле, проще, легче, тише, громче, ближе, дальше) + чем / genitivo. (dominado 2026-12-15)
+- [~] `A2-GRA-25` Superlativo con самый (самый интересный) y лучший/худший. (en curso desde 2026-11 · repasar 2026-12-20)
 - [ ] `A2-GRA-26` Adjetivos cortos de uso obligado: рад, должен, готов, занят, свободен, болен, нужен, согласен, прав.
-- [ ] `A2-GRA-27` Construcciones impersonales: мне холодно/скучно/интересно, мне хочется, мне надо/нужно, можно/нельзя + inf.
+- [~] `A2-GRA-27` Construcciones impersonales: мне холодно/скучно/интересно, мне хочется, мне надо/нужно, можно/нельзя + inf. (en curso desde 2026-11 · repasar 2026-12-20)
 - [ ] `A2-GRA-28` Relativo **который** en nominativo, acusativo y preposicional.
 - [ ] `A2-GRA-29` Subordinadas: чтобы + infinitivo (finalidad), если, когда, потому что, так как, хотя, что/чтобы con verbos de decir/querer.
 - [ ] `A2-GRA-30` Pronombres indefinidos -то/-нибудь (кто-то, что-нибудь, где-то, когда-нибудь) y su diferencia.
 - [ ] `A2-GRA-31` Negativos никто, ничто, никогда, нигде, никуда, никакой + doble negación; separación con preposición (ни с кем, ни о чём).
-- [ ] `A2-GRA-32` Expresiones de tiempo: через (через неделю), назад (неделю назад), за (за час), на (на неделю), с … до, по + dat. pl. (по понедельникам), каждый день, раз в неделю.
+- [~] `A2-GRA-32` Expresiones de tiempo: через (через неделю), назад (неделю назад), за (за час), на (на неделю), с … до, по + dat. pl. (по понедельникам), каждый день, раз в неделю. (en curso desde 2026-12 · repasar 2026-12-19)
 
 ### Léxico (~1 300 palabras)
 - [ ] `A2-LEX-01` Biografía: nacer, estudiar, terminar, casarse (жениться на + prep. / выйти замуж за + acus.), mudarse.

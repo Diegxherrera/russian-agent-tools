@@ -5,20 +5,27 @@ Todo vive aquí: objetivos, historial, skills, plantillas, fichas y recursos.
 
 ```
 russian-agent-tools/
-├── OBJETIVOS.md            # Hoja de ruta A0 → C1 con IDs y casillas
+├── OBJETIVOS.md            # Hoja de ruta A0 → C1 con IDs, casillas y fechas de repaso
 ├── HISTORIAL_TAREAS.md     # Log diario, dividido por años y meses
+├── ERRORES.md              # Banco de errores recurrentes (veces, fechas, estado)
+├── PENDIENTES.md           # Todo lo que queda abierto entre sesiones
+├── METODO.md               # Cómo aprende Diego y cómo corregirle
 ├── CLAUDE.md               # Instrucciones para agentes (AGENTS.md apunta aquí)
 ├── skills/                 # Skills de agente (también en .claude/skills)
 │   ├── ruso/               # Puerta de entrada global (instalar en ~/.claude/skills)
 │   ├── crear-ficha/
 │   ├── corregir-ficha/
 │   ├── registrar-sesion/
+│   ├── registrar-clase/
 │   └── evaluar-progreso/
+├── clases/                 # Un archivo por clase con la profesora (apuntes, vocabulario, ejercicios)
+├── vocabulario/            # Vocabulario acumulado por temas → mazos de BoostRussian
+├── scripts/                # exportar_boostrussian.py
 ├── plantillas/             # Modelos de actividad, uno por tipo de ficha
 ├── fichas/                 # Los "reportes": fichas generadas, por nivel y tipo
 │   ├── A1/ A2/ B1/ B2/ C1/
 │   │   └── gramatica/ vocabulario/ lectura/ audicion/ escritura/ conversacion/ pronunciacion/
-└── recursos/               # Enlaces, bibliografía y tablas de consulta
+└── recursos/               # Enlaces, tablas, índice de chuletas y prompts de Claude Design
 ```
 
 ## Uso rápido (Claude Code)

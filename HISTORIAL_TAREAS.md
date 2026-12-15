@@ -30,7 +30,59 @@ Lo escribe la skill `registrar-sesion`; nunca se borran entradas, se corrigen co
 
 ## 2026
 
+### Septiembre – noviembre (resumen retroactivo)
+
+Resumen escrito el 2026-12-15 a partir de las sesiones con el agente anteriores al repositorio. Sirve de **estado inicial**: con él se marcaron los objetivos en `OBJETIVOS.md` y los errores de `ERRORES.md`. El detalle de cada clase está en [clases/](clases/README.md).
+
+#### 2026-09 (septiembre)
+
+- **Tipo:** gramatica, vocabulario
+- **Clases:** Урок 2-8 con la profesora (alfabeto, posesivos мой/моя/моё/мои, acusativo animado e inanimado, в / на, habitación y muebles, familia y clima, profesiones en instrumental).
+- **Hecho:** Maratón de fin de semana (5-7 sep) sobre el acusativo animado hasta dominar брата / друга / соседа y el caso especial папу / дядю / дедушку. Plan inicial A1 → B1 y primeros mazos de BoostRussian (786 lemas A1 verificados contra listas de frecuencia).
+- **Errores frecuentes:** мою usado para cualquier acusativo; университет con на; аканье al escribir (мая por моя).
+- **Notas:** Diego decide que el temario lo lleve la profesora y que el sistema repase y corrija.
+
+#### 2026-10 (octubre)
+
+- **Tipo:** gramatica, vocabulario
+- **Clases:** Урок 9-11 (plurales, horas, instrumental de tiempo, días, у + genitivo, edad con dativo, descripción física; ejercicios de la Clase 11 el 13 oct).
+- **Hecho:** Horas construidas paso a paso (час / часа / часов, четверть, половина, без четверти, утра / дня / вечера / ночи); números 1-12 de 0 a 12/12; repaso en 9 bloques del 26 al 30 oct (vocabulario 12/15, números 12/12, horas 4/4 en el retry, plurales, моего / мою frente a моим / моей).
+- **Errores frecuentes:** без четверти + ordinal; в половина; plurales en -ья (сынья, учетля); брату por брата; с моего брата.
+- **Notas:** Huecos de 4-11 días entre sesiones; es lo que más retención cuesta.
+
+#### 2026-11 (noviembre)
+
+- **Tipo:** gramatica, vocabulario, escritura, lectura
+- **Clases:** Урок 14, 15, 16, 17, 19 y 20 (descripción física, comparativos, personalidad, futuro con быть, conectores, rutina y reflexivos).
+- **Hecho:** в / на con -е para «estoy» (2 nov); profesiones en instrumental 4/4; не / нет; adjetivos de personalidad; drill «boss mode» de casos (8 nov, ronda 1: 3/10); conjugación de los básicos (хотеть, мочь, знать…); pronombres en dativo para la edad (19 nov: 1/10 → 6/10); vocabulario en rondas mixtas (26 nov: 14 → 17 → 16 de 20); lectura «Андрей и его жизнь»; tema de redacción «Мой лучший друг».
+- **Errores frecuentes:** edad con sujeto en nominativo (Мой папа ему 50 лет); 2-4 + plural; нет + есть juntos; старый por старший; adjetivo sin concordar en femenino; comas.
+- **Notas:** Lo que mejor funciona: reconocer antes de producir y rondas que mezclan palabras nuevas y antiguas (ver `METODO.md`).
+
 ### Diciembre
+
+#### 2026-12-01 (martes)
+
+- **Duración:** —
+- **Tipo:** gramatica
+- **Objetivos:** A1-GRA-05, A1-GRA-10, A1-GRA-13, A2-GRA-06
+- **Fichas:** [clase Урок 22](clases/2026-12-01-urok-22.md)
+- **Resultado:** Ej. 2 y 3 sin errores; Ej. 4 17/19 en gramática.
+- **Hecho:** О + preposicional (моём, моей, моих; о / об / обо) y dativo con к y по.
+- **Errores frecuentes:** нет время → нет времени · 23:00 «ночи» → вечера · с её → со своей · comas.
+- **Notas:** El mejor bloque hasta entonces: los casos salen casi automáticos.
+- **Próximo paso:** 14 frases de о / к / по.
+
+#### 2026-12-08 (martes)
+
+- **Duración:** —
+- **Tipo:** gramatica, vocabulario
+- **Objetivos:** A1-GRA-24, A1-LEX-03, A1-LEX-07
+- **Fichas:** [clase Урок 24](clases/2026-12-08-urok-24.md)
+- **Resultado:** —
+- **Hecho:** Vocabulario de ciudad y transporte, идти / ходить y ехать / ездить, pedir el camino. Tabla maestra de declinación (4 tipos × 6 casos) y del posesivo, con disparadores por caso.
+- **Errores frecuentes:** часто entendido como «normalmente».
+- **Notas:** Diego dice que declinar en general se le da mal, no solo con el movimiento.
+- **Próximo paso:** Declinar мой брат / моя мама de memoria y drill de la Урок 24.
 
 #### 2026-12-09 (miércoles)
 
@@ -47,16 +99,20 @@ Lo escribe la skill `registrar-sesion`; nunca se borran entradas, se corrigen co
 
 #### 2026-12-15 (martes)
 
-- **Duración:** — (clase Урок 25 con Sonia + corrección con Claude)
+- **Duración:** — (clase Урок 25 con la profesora + corrección con Claude)
 - **Tipo:** gramatica
 - **Objetivos:** A1-GRA-05, A1-GRA-08, A1-GRA-10, A1-GRA-11, A1-GRA-12, A1-GRA-24, A1-LEX-07, A2-GRA-06, A2-GRA-24
 - **Fichas:** [2026-12-15-urok-25-preposiciones-casos](fichas/A1/gramatica/2026-12-15-urok-25-preposiciones-casos.md)
+
+> Corrección 2026-12-15: la ficha se movió a [clases/2026-12-15-urok-25.md](clases/2026-12-15-urok-25.md) al crear la carpeta de clases.
+
 - **Resultado:** 34/39 (87 %) en los ítems hechos. Ej. 1 (caso tras preposición) 15/15 · Ej. 2 (pronombres dativo/genitivo) 7/7 · Ej. 3 (comparativo simple) 6/6 · Ej. 4 (traducción) 6/11, con 14 frases sin hacer.
 - **Hecho:** Ejercicios de la Урок 25: declinar tras preposiciones de los cuatro casos (без, возле, до, от, недалеко от / к, по / между, под / о, об, на + transporte), pronombres en dativo (edad) y genitivo (у + pron.), comparativo simple (моложе него, выше неё, жарче, хуже, дальше, строже) y 11 traducciones de ciudad y transporte. La corrección sistematiza qué preposición pide cada caso, на + prep. para transporte, о → об ante vocal, н- en pronombres tras preposición e идти/ехать (ahora) vs. ходить/ездить (habitual).
 - **Errores frecuentes:** «жарче чем там» → «жарче, чем там» (coma antes de чем / потому что / пожалуйста, 6 veces) · «Ты идёшь в библиотеку редко» → «Ты редко ходишь в библиотеку» (habitual → ходить) · «все понедельники» → «каждый понедельник / по понедельникам» · «где станция… садиться на поезд» → «где вокзал… сесть на поезд» · «на право» → «направо».
 - **Vocabulario nuevo:** —
 - **Notas:** Primera vez que declinar tras preposición sale perfecto (15/15), cuando la semana anterior declinar era el punto más débil. El fallo ya no es el caso, sino la puntuación y la elección ahora/habitual en los verbos de movimiento.
 - **Próximo paso:** Traducir las frases 12-25 del Ej. 4 de la Урок 25 y corregirlas; después, ficha de refuerzo de идти/ходить y ехать/ездить con marcadores de frecuencia (часто, редко, каждый день) y comas con чем / потому что.
+- **Sistema:** Reestructuración del repositorio: banco de errores (`ERRORES.md`), pendientes (`PENDIENTES.md`), método (`METODO.md`), carpeta `clases/` con las lecciones 14-25, vocabulario acumulado (`vocabulario/A1.md`, 129 tarjetas) y exportador a BoostRussian, índice de chuletas y prompts, estado inicial en `OBJETIVOS.md` (6 dominados, 50 en curso, cada uno con fecha de repaso) y resumen retroactivo de septiembre a noviembre en este historial.
 
 ---
 

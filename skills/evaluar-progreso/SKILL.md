@@ -16,7 +16,7 @@ description: Evalúa el nivel de ruso del usuario frente a OBJETIVOS.md y HISTOR
 ## Modo B — Informe de progreso
 
 1. Cuenta en `OBJETIVOS.md`, por nivel y por área, `[x]`, `[~]` y `[ ]`.
-2. Lee el historial del periodo (por defecto, último mes): horas, sesiones, fichas, resultados medios y errores repetidos.
+2. Lee el historial del periodo (por defecto, último mes): horas, sesiones, fichas y resultados medios. Los errores repetidos salen de `ERRORES.md` (filas `activo` y su columna «Veces»), y lo abierto, de `PENDIENTES.md`.
 3. Compara con las metas de volumen de la sección 0.3 de `OBJETIVOS.md`.
 4. Entrega en el chat:
 
@@ -29,3 +29,4 @@ Plan próximas 2 semanas: 1) … 2) … 3) …
 ```
 
 5. Registra el informe resumido en la entrada de hoy del historial (skill `registrar-sesion`).
+6. Revisa el banco de errores: pasa a `vigilando` o `superado` lo que corresponda según las reglas de `ERRORES.md`.

@@ -20,7 +20,11 @@ if [ -d "$REPO/.git" ]; then git -C "$REPO" pull --ff-only; else gh repo clone D
 ## 2. Lee el contexto
 
 1. `CLAUDE.md` del repo (reglas, tipografía rusa, regla de dominio).
-2. Últimas 5 entradas de `HISTORIAL_TAREAS.md` para saber dónde se quedó.
+2. `METODO.md`: cómo hay que enseñar y corregir a Diego.
+3. Últimas 5 entradas de `HISTORIAL_TAREAS.md` para saber dónde se quedó.
+4. `ERRORES.md`: filas en estado `activo` (y `vigilando` si la sesión es de repaso).
+5. `PENDIENTES.md`: sección «Prioridad» y lo más antiguo sin cerrar.
+6. `OBJETIVOS.md`: objetivos `[~]` con fecha de **repasar** igual o anterior a hoy (`grep -n 'repasar' OBJETIVOS.md`).
 
 ## 3. Enruta a la skill interna
 
@@ -32,14 +36,16 @@ Lee y sigue al pie de la letra `skills/<nombre>/SKILL.md` del repo:
 | Entrega respuestas, pega un texto en ruso, «corrígeme» | `corregir-ficha` |
 | «Apunta», «registra», «hoy he hecho…» | `registrar-sesion` |
 | Prueba de nivel, «¿cómo voy?», «¿qué me falta para…?», cierre de mes | `evaluar-progreso` |
+| Pega apuntes o ejercicios de una clase con la profesora («Урок 26», «clase de hoy») | `registrar-clase` (y `corregir-ficha` si trae respuestas) |
+| «Pásame el vocabulario a BoostRussian», «exporta el mazo» | `python3 scripts/exportar_boostrussian.py` (ver `vocabulario/README.md`) |
 
 Si pide varias cosas, encadénalas en ese orden. Si no encaja en ninguna (dudas sueltas de gramática, traducción), respóndela usando `recursos/tablas-gramaticales.md` y regístrala igualmente como sesión breve.
 
-Sin tema concreto («vamos con el ruso»): mira el **Próximo paso** de la última entrada del historial y propónlo.
+Sin tema concreto («vamos con el ruso», «¿qué repasamos?»): propón, en este orden, (1) los objetivos con repaso vencido, (2) los errores `activo`, (3) la sección «Prioridad» de `PENDIENTES.md` y (4) el **Próximo paso** de la última entrada. Preséntalo como tabla con tiempos antes de empezar.
 
 ## 4. Cierra siempre
 
-1. Entrada del día en `HISTORIAL_TAREAS.md` (`registrar-sesion`), aunque la sesión haya sido corta.
+1. Entrada del día en `HISTORIAL_TAREAS.md` (`registrar-sesion`), aunque la sesión haya sido corta. Esa skill actualiza también `ERRORES.md`, `PENDIENTES.md`, las fechas de repaso de `OBJETIVOS.md` y `vocabulario/`.
 2. Commit y push:
 
 ```bash
