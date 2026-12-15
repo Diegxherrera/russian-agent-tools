@@ -9,6 +9,7 @@ russian-agent-tools/
 ├── HISTORIAL_TAREAS.md     # Log diario, dividido por años y meses
 ├── CLAUDE.md               # Instrucciones para agentes (AGENTS.md apunta aquí)
 ├── skills/                 # Skills de agente (también en .claude/skills)
+│   ├── ruso/               # Puerta de entrada global (instalar en ~/.claude/skills)
 │   ├── crear-ficha/
 │   ├── corregir-ficha/
 │   ├── registrar-sesion/
@@ -21,6 +22,14 @@ russian-agent-tools/
 ```
 
 ## Uso rápido (Claude Code)
+
+Instala la skill global `ruso` una vez y pide cualquier cosa de ruso desde cualquier sesión; clona/sincroniza este repo en `~/Documents/russian-agent-tools`, aplica la skill que toque y hace push:
+
+```bash
+mkdir -p ~/.claude/skills/ruso && curl -fsSL https://raw.githubusercontent.com/Diegxherrera/russian-agent-tools/main/skills/ruso/SKILL.md -o ~/.claude/skills/ruso/SKILL.md
+```
+
+Dentro del repo, además:
 
 Abre Claude Code en esta carpeta; las skills se cargan solas desde `.claude/skills`.
 
