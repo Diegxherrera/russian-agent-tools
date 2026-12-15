@@ -30,11 +30,15 @@ russian-agent-tools/
 
 ## Uso rápido (Claude Code)
 
-Instala la skill global `ruso` una vez y pide cualquier cosa de ruso desde cualquier sesión; clona/sincroniza este repo en `~/Documents/russian-agent-tools`, aplica la skill que toque y hace push:
+El repositorio es **privado**. Instala la skill global `ruso` una vez y pide cualquier cosa de ruso desde cualquier sesión; sincroniza este repo en `~/Documents/russian-agent-tools`, aplica la skill que toque y hace push. Se instala desde el clon local con un enlace simbólico, así cada `pull` la actualiza:
 
 ```bash
-mkdir -p ~/.claude/skills/ruso && curl -fsSL https://raw.githubusercontent.com/Diegxherrera/russian-agent-tools/main/skills/ruso/SKILL.md -o ~/.claude/skills/ruso/SKILL.md
+gh auth status || gh auth login        # una vez, para poder clonar el repo privado
+[ -d ~/Documents/russian-agent-tools/.git ] || gh repo clone Diegxherrera/russian-agent-tools ~/Documents/russian-agent-tools
+mkdir -p ~/.claude/skills && rm -rf ~/.claude/skills/ruso && ln -s ~/Documents/russian-agent-tools/skills/ruso ~/.claude/skills/ruso
 ```
+
+Para los chats de claude.ai, guarda `skills/ruso/SKILL.md` como skill de la cuenta (y vuelve a guardarla cuando cambie).
 
 Dentro del repo, además:
 

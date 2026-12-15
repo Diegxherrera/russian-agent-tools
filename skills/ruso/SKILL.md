@@ -7,13 +7,18 @@ description: Puerta de entrada al sistema de estudio de ruso de Diego (repositor
 
 ## 1. Ubica y sincroniza el repositorio
 
-Ruta por defecto: `~/Documents/russian-agent-tools` (si el usuario indica otra, úsala).
+El repositorio `Diegxherrera/russian-agent-tools` es **privado**: hace falta acceso autenticado a GitHub para clonarlo y para hacer push. Según dónde corra la sesión:
+
+**A. En el Mac de Diego (Claude Code o una shell con su Git):** ruta `~/Documents/russian-agent-tools` (si el usuario indica otra, úsala).
 
 ```bash
 REPO=~/Documents/russian-agent-tools
 if [ -d "$REPO/.git" ]; then git -C "$REPO" pull --ff-only; else gh repo clone Diegxherrera/russian-agent-tools "$REPO"; fi
 ```
 
+**B. En una sesión en la nube (claude.ai, Claude Code web) sin esa carpeta:** si existe la herramienta para añadir repositorios a la sesión (`add_repo`), añade `Diegxherrera/russian-agent-tools` con acceso de escritura (`push`), clónalo con el comando que devuelva y trabaja en ese clon. Si no existe, intenta `gh repo clone Diegxherrera/russian-agent-tools`.
+
+- Si el clon o el `pull` fallan por autenticación (404, 403, «Repository not found»), no es que no exista: falta acceso. Pide a Diego que ejecute `gh auth login` en su Mac o que conecte GitHub en Ajustes → Conectores de claude.ai, y sigue con lo que se pueda hacer sin el repo, guardando lo hecho para registrarlo después.
 - Si `pull` falla por cambios locales, **no los descartes**: enséñale al usuario `git status` y pregunta.
 - Si la sesión no está ya en esa carpeta, muévete a ella (herramienta de cambio de directorio si existe) o trabaja con rutas absolutas.
 
@@ -61,13 +66,19 @@ Mensajes: `ficha: B1 gramatica verbos de movimiento (2026-12-15)`, `correccion: 
 ## Reglas
 
 - Responde en español; el ruso solo dentro del material, con **ё** y acentos (A1–B1).
-- El repositorio es **público**: no guardes en él datos personales que no sean del estudio (direcciones, teléfonos, nombres de terceros).
+- El repositorio es **privado**, pero es material de estudio: nada de contraseñas, tokens, direcciones, teléfonos ni datos personales ajenos al ruso. Nombrar a la profesora o a compañeros de práctica está bien.
 - No inventes formas rusas; ante duda, compruébalo o cambia la frase.
 
 ## Instalación
 
-Esta skill vive en `skills/ruso/` del repo. Para usarla desde cualquier sesión:
+Esta skill vive en `skills/ruso/` del repo. Como el repo es privado, no se puede descargar con `curl` desde `raw.githubusercontent.com`: se instala desde el clon local.
+
+**Claude Code en el Mac** (enlace simbólico: cada `pull` del repo actualiza la skill sola):
 
 ```bash
-mkdir -p ~/.claude/skills/ruso && cp ~/Documents/russian-agent-tools/skills/ruso/SKILL.md ~/.claude/skills/ruso/
+gh auth status || gh auth login        # una vez, para poder clonar el repo privado
+[ -d ~/Documents/russian-agent-tools/.git ] || gh repo clone Diegxherrera/russian-agent-tools ~/Documents/russian-agent-tools
+mkdir -p ~/.claude/skills && rm -rf ~/.claude/skills/ruso && ln -s ~/Documents/russian-agent-tools/skills/ruso ~/.claude/skills/ruso
 ```
+
+**claude.ai (chats en la web, el escritorio o el móvil):** guarda este `SKILL.md` como skill de la cuenta. Esa copia no se actualiza sola: cuando cambie este archivo, vuelve a guardarla. Necesita GitHub conectado en claude.ai para poder añadir el repo a la sesión (paso 1.B).

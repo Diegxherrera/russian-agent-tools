@@ -1,6 +1,6 @@
 # Método: cómo aprende Diego
 
-Lo que ha funcionado y lo que no en las sesiones desde septiembre de 2026. Cualquier agente lo lee antes de preparar o corregir material. Solo método: nada personal (el repositorio es público).
+Lo que ha funcionado y lo que no en las sesiones desde septiembre de 2026. Cualquier agente lo lee antes de preparar o corregir material. Solo método: lo personal ajeno al estudio no va aquí.
 
 ## Estilo de corrección
 
