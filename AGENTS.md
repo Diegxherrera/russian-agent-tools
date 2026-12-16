@@ -16,6 +16,7 @@ No es código: son Markdown que lees, generas y actualizas. Responde siempre en 
 | `vocabulario/<NIVEL>.md` | Vocabulario acumulado por temas; fuente de los mazos de BoostRussian | Lo amplían `registrar-clase` y `registrar-sesion`; se exporta con `scripts/exportar_boostrussian.py` |
 | `plantillas/*.md` | Estructura obligatoria de cada tipo de ficha | Cambiar solo si el usuario lo pide |
 | `fichas/<NIVEL>/<tipo>/` | Fichas generadas (los "reportes") | Las crean las skills |
+| `recursos/requisitos/` | Qué hay que dominar exactamente en A2 y B1: umbrales, reglas, criterios y diagnóstico, con fuentes | Léelo al crear fichas o evaluar esos niveles; cambia un dato oficial solo con fuente |
 | `recursos/` | Enlaces, bibliografía, tablas, índice de chuletas (`cheatsheets.md`) y prompts de diseño (`prompts/`) | Ampliar cuando aparezca algo útil; guarda cada prompt nuevo en `prompts/` |
 
 ## Regla de dominio de un objetivo

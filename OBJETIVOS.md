@@ -155,6 +155,8 @@ Umbral habitual: ~66 % en cada subtest (comprobar la normativa de la convocatori
 
 ## A2 — Базовый уровень (ТБУ)
 
+> Requisitos detallados, umbrales del examen y prueba diagnóstica: [recursos/requisitos/A2.md](recursos/requisitos/A2.md).
+
 ### Fonética
 - [ ] `A2-FON-01` **ИК-5** (valoración exclamativa): Какая погода! Как хорошо!
 - [ ] `A2-FON-02` Acento móvil en plural: город → города, дом → дома, рука → руки (acus. руку), окно → окна, сестра → сёстры.
@@ -233,6 +235,8 @@ Umbral habitual: ~66 % en cada subtest (comprobar la normativa de la convocatori
 ---
 
 ## B1 — Первый уровень (ТРКИ-1)
+
+> Requisitos detallados, umbrales del examen y prueba diagnóstica: [recursos/requisitos/B1.md](recursos/requisitos/B1.md).
 
 > Nivel exigido para entrar en universidades rusas y para la ciudadanía. Aquí se consolida toda la morfología.
 

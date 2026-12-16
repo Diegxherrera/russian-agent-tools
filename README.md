@@ -25,7 +25,7 @@ russian-agent-tools/
 ├── fichas/                 # Los "reportes": fichas generadas, por nivel y tipo
 │   ├── A1/ A2/ B1/ B2/ C1/
 │   │   └── gramatica/ vocabulario/ lectura/ audicion/ escritura/ conversacion/ pronunciacion/
-└── recursos/               # Enlaces, tablas, índice de chuletas y prompts de diseño
+└── recursos/               # Enlaces, tablas, requisitos de A2 y B1, índice de chuletas y prompts de diseño
 ```
 
 ## Uso rápido
