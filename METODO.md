@@ -36,4 +36,5 @@ Lo que ha funcionado y lo que no en las sesiones desde septiembre de 2026. Cualq
 - El temario lo marca la profesora en clase; el sistema repasa, corrige y rellena huecos.
 - Le gusta tener la tabla de lo que se va a repasar antes de empezar, con tiempos.
 - Material impreso: chuletas A4/A5 densas pero legibles, que resuelvan una duda en 5 segundos.
+- Reparto de las chuletas: ni todo amontonado en dos caras ni una idea suelta por página. Unas 2 secciones por página A5 con ritmo regular, y las excepciones en recuadros «Ojo» de obligada lectura. Estilo sobrio: tinta sobre blanco, color solo en el caso y la terminación (diciembre de 2026).
 - Escribe a mano en una libreta; las redacciones se hacen en papel y se pasan para corregir.
