@@ -1,6 +1,6 @@
 # Prompt: preguntar y responder (A5, 1 cara)
 
-Para Claude Design. Creado el 2026-11-27.
+Prompt de diseño. Creado el 2026-11-27.
 
 ```
 Crea una ficha imprimible en A5 vertical, 1 página, titulada "Preguntar y responder en ruso". Idioma de las explicaciones: español. Nivel A1. Estilo coherente con mis cheatsheets anteriores: limpio, tipografía sans con soporte de cirílico, buen contraste para imprimir en color y en blanco y negro. Sin decoración innecesaria.

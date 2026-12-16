@@ -1,6 +1,6 @@
 # Prompt: chuleta de casos + práctica diaria (A5, 2 caras)
 
-Para Claude Design. Creado el 2026-12-14.
+Prompt de diseño. Creado el 2026-12-14.
 
 > Versión 2026-12-16: el mismo contenido repartido en 4 páginas A5 (p. 1 disparadores y terminaciones; p. 2 posesivos, pronombres y trampas; p. 3 rejilla y banco de palabras; p. 4 plantillas), con las excepciones en recuadros «Ojo» y las trampas de E26, E28 y E30 añadidas. Estilo sobrio: tinta sobre blanco, color solo en el caso y la terminación.
 

@@ -1,6 +1,6 @@
 # Prompt: los 100 verbos más usados, conjugados (A4, 3 páginas)
 
-Para Claude Design. Creado el 2026-11-08; revisado el 2026-12-15 para quitar verbos repetidos entre bloques (жить, нравиться, ждать). Al recibir el PDF, revisar a mano las conjugaciones irregulares.
+Prompt de diseño. Creado el 2026-11-08; revisado el 2026-12-15 para quitar verbos repetidos entre bloques (жить, нравиться, ждать). Al recibir el PDF, revisar a mano las conjugaciones irregulares.
 
 ```
 Crea un cheatsheet imprimible de los 100 verbos más usados del ruso, conjugados en presente (o futuro simple si es perfectivo), en formato A4 vertical, 2 páginas (50 verbos por página), en cuadrícula de alta densidad pero legible. Idioma de las explicaciones: español. Público: hispanohablante, nivel A1-A2. Estilo coherente con mis cheatsheets anteriores: limpio, tipografía sans con soporte de cirílico, buen contraste para imprimir en color y en blanco y negro.

@@ -1,6 +1,6 @@
 # russian-agent-tools
 
-Caja de herramientas en Markdown para aprender ruso de A0 a C1 con ayuda de agentes (Claude Code u otros).
+Caja de herramientas en Markdown para aprender ruso de A0 a C1 con ayuda de agentes.
 Todo vive aquí: objetivos, historial, skills, plantillas, fichas y recursos.
 
 ```
@@ -10,9 +10,9 @@ russian-agent-tools/
 ├── ERRORES.md              # Banco de errores recurrentes (veces, fechas, estado)
 ├── PENDIENTES.md           # Todo lo que queda abierto entre sesiones
 ├── METODO.md               # Cómo aprende Diego y cómo corregirle
-├── CLAUDE.md               # Instrucciones para agentes (AGENTS.md apunta aquí)
-├── skills/                 # Skills de agente (también en .claude/skills)
-│   ├── ruso/               # Puerta de entrada global (instalar en ~/.claude/skills)
+├── AGENTS.md               # Instrucciones para agentes
+├── skills/                 # Skills de agente
+│   ├── ruso/               # Puerta de entrada global (instalar en la carpeta de skills del agente)
 │   ├── crear-ficha/
 │   ├── corregir-ficha/
 │   ├── registrar-sesion/
@@ -25,24 +25,25 @@ russian-agent-tools/
 ├── fichas/                 # Los "reportes": fichas generadas, por nivel y tipo
 │   ├── A1/ A2/ B1/ B2/ C1/
 │   │   └── gramatica/ vocabulario/ lectura/ audicion/ escritura/ conversacion/ pronunciacion/
-└── recursos/               # Enlaces, tablas, índice de chuletas y prompts de Claude Design
+└── recursos/               # Enlaces, tablas, índice de chuletas y prompts de diseño
 ```
 
-## Uso rápido (Claude Code)
+## Uso rápido
 
 El repositorio es **privado**. Instala la skill global `ruso` una vez y pide cualquier cosa de ruso desde cualquier sesión; sincroniza este repo en `~/Documents/russian-agent-tools`, aplica la skill que toque y hace push. Se instala desde el clon local con un enlace simbólico, así cada `pull` la actualiza:
 
 ```bash
 gh auth status || gh auth login        # una vez, para poder clonar el repo privado
 [ -d ~/Documents/russian-agent-tools/.git ] || gh repo clone Diegxherrera/russian-agent-tools ~/Documents/russian-agent-tools
-mkdir -p ~/.claude/skills && rm -rf ~/.claude/skills/ruso && ln -s ~/Documents/russian-agent-tools/skills/ruso ~/.claude/skills/ruso
+SKILLS=<carpeta de skills del agente>
+mkdir -p "$SKILLS" && ln -sfn ~/Documents/russian-agent-tools/skills/ruso "$SKILLS/ruso"
 ```
 
-Para los chats de claude.ai, guarda `skills/ruso/SKILL.md` como skill de la cuenta (y vuelve a guardarla cuando cambie).
+Para los chats en la web o el móvil, guarda `skills/ruso/SKILL.md` como skill de la cuenta (y vuelve a guardarla cuando cambie).
 
 Dentro del repo, además:
 
-Abre Claude Code en esta carpeta; las skills se cargan solas desde `.claude/skills`.
+Abre el agente en esta carpeta y pide lo que necesites:
 
 - «Hazme una ficha de B1 sobre verbos de movimiento con prefijos» → `crear-ficha`
 - «Corrige mis respuestas de la ficha de ayer» → `corregir-ficha`

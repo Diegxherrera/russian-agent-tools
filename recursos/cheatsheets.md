@@ -1,6 +1,6 @@
 # Chuletas (cheatsheets)
 
-Índice de las chuletas impresas y de los prompts de Claude Design que las generan, para poder regenerarlas o actualizarlas.
+Índice de las chuletas impresas y de los prompts de diseño que las generan, para poder regenerarlas o actualizarlas.
 Los PDF viven en el Mac de Diego, en `~/Documents/Idiomas/Русский/Cheatsheets/` (no se suben aquí).
 
 ## Hechas

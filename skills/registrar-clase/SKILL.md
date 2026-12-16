@@ -34,7 +34,7 @@ fecha: AAAA-MM-DD
 
 - Copia los apuntes y respuestas de Diego **tal cual** en «Ejercicios»; las correcciones van aparte.
 - Si sus apuntes tienen un error (significado, ortografía, regla), corrígelo en «Conceptos» y anótalo en una lista «Notas de la corrección».
-- Acentos (U+0301) y ё en todo el ruso que escribas tú, como dice `CLAUDE.md`.
+- Acentos (U+0301) y ё en todo el ruso que escribas tú, como dice `AGENTS.md`.
 
 ## 3. Actualiza el resto
 

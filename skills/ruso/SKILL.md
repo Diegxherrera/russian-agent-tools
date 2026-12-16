@@ -9,22 +9,22 @@ description: Puerta de entrada al sistema de estudio de ruso de Diego (repositor
 
 El repositorio `Diegxherrera/russian-agent-tools` es **privado**: hace falta acceso autenticado a GitHub para clonarlo y para hacer push. Según dónde corra la sesión:
 
-**A. En el Mac de Diego (Claude Code o una shell con su Git):** ruta `~/Documents/russian-agent-tools` (si el usuario indica otra, úsala).
+**A. En el Mac de Diego (una shell con su Git):** ruta `~/Documents/russian-agent-tools` (si el usuario indica otra, úsala).
 
 ```bash
 REPO=~/Documents/russian-agent-tools
 if [ -d "$REPO/.git" ]; then git -C "$REPO" pull --ff-only; else gh repo clone Diegxherrera/russian-agent-tools "$REPO"; fi
 ```
 
-**B. En una sesión en la nube (claude.ai, Claude Code web) sin esa carpeta:** si existe la herramienta para añadir repositorios a la sesión (`add_repo`), añade `Diegxherrera/russian-agent-tools` con acceso de escritura (`push`), clónalo con el comando que devuelva y trabaja en ese clon. Si no existe, intenta `gh repo clone Diegxherrera/russian-agent-tools`.
+**B. En una sesión en la nube (web o móvil) sin esa carpeta:** si existe la herramienta para añadir repositorios a la sesión (`add_repo`), añade `Diegxherrera/russian-agent-tools` con acceso de escritura (`push`), clónalo con el comando que devuelva y trabaja en ese clon. Si no existe, intenta `gh repo clone Diegxherrera/russian-agent-tools`.
 
-- Si el clon o el `pull` fallan por autenticación (404, 403, «Repository not found»), no es que no exista: falta acceso. Pide a Diego que ejecute `gh auth login` en su Mac o que conecte GitHub en Ajustes → Conectores de claude.ai, y sigue con lo que se pueda hacer sin el repo, guardando lo hecho para registrarlo después.
+- Si el clon o el `pull` fallan por autenticación (404, 403, «Repository not found»), no es que no exista: falta acceso. Pide a Diego que ejecute `gh auth login` en su Mac o que conecte GitHub en Ajustes → Conectores de la app, y sigue con lo que se pueda hacer sin el repo, guardando lo hecho para registrarlo después.
 - Si `pull` falla por cambios locales, **no los descartes**: enséñale al usuario `git status` y pregunta.
 - Si la sesión no está ya en esa carpeta, muévete a ella (herramienta de cambio de directorio si existe) o trabaja con rutas absolutas.
 
 ## 2. Lee el contexto
 
-1. `CLAUDE.md` del repo (reglas, tipografía rusa, regla de dominio).
+1. `AGENTS.md` del repo (reglas, tipografía rusa, regla de dominio).
 2. `METODO.md`: cómo hay que enseñar y corregir a Diego.
 3. Últimas 5 entradas de `HISTORIAL_TAREAS.md` para saber dónde se quedó.
 4. `ERRORES.md`: filas en estado `activo` (y `vigilando` si la sesión es de repaso).
@@ -73,12 +73,13 @@ Mensajes: `ficha: B1 gramatica verbos de movimiento (2026-12-15)`, `correccion: 
 
 Esta skill vive en `skills/ruso/` del repo. Como el repo es privado, no se puede descargar con `curl` desde `raw.githubusercontent.com`: se instala desde el clon local.
 
-**Claude Code en el Mac** (enlace simbólico: cada `pull` del repo actualiza la skill sola):
+**En el Mac** (enlace simbólico: cada `pull` del repo actualiza la skill sola):
 
 ```bash
 gh auth status || gh auth login        # una vez, para poder clonar el repo privado
 [ -d ~/Documents/russian-agent-tools/.git ] || gh repo clone Diegxherrera/russian-agent-tools ~/Documents/russian-agent-tools
-mkdir -p ~/.claude/skills && rm -rf ~/.claude/skills/ruso && ln -s ~/Documents/russian-agent-tools/skills/ruso ~/.claude/skills/ruso
+SKILLS=<carpeta de skills del agente>
+mkdir -p "$SKILLS" && ln -sfn ~/Documents/russian-agent-tools/skills/ruso "$SKILLS/ruso"
 ```
 
-**claude.ai (chats en la web, el escritorio o el móvil):** guarda este `SKILL.md` como skill de la cuenta. Esa copia no se actualiza sola: cuando cambie este archivo, vuelve a guardarla. Necesita GitHub conectado en claude.ai para poder añadir el repo a la sesión (paso 1.B).
+**Chats en la web, el escritorio o el móvil:** guarda este `SKILL.md` como skill de la cuenta. Esa copia no se actualiza sola: cuando cambie este archivo, vuelve a guardarla. Necesita GitHub conectado en la app para poder añadir el repo a la sesión (paso 1.B).

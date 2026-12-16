@@ -91,7 +91,7 @@ Resumen escrito el 2026-12-15 a partir de las sesiones con el agente anteriores 
 - **Objetivos:** —
 - **Fichas:** —
 - **Resultado:** —
-- **Hecho:** Creación del repositorio `russian-agent-tools`: `OBJETIVOS.md` (hoja de ruta A0 → C1 con IDs), este historial, `CLAUDE.md`, skills (`crear-ficha`, `corregir-ficha`, `registrar-sesion`, `evaluar-progreso`), plantillas por tipo de actividad, carpetas de fichas por nivel y tipo, y `recursos/` (enlaces + tablas gramaticales).
+- **Hecho:** Creación del repositorio `russian-agent-tools`: `OBJETIVOS.md` (hoja de ruta A0 → C1 con IDs), este historial, `AGENTS.md`, skills (`crear-ficha`, `corregir-ficha`, `registrar-sesion`, `evaluar-progreso`), plantillas por tipo de actividad, carpetas de fichas por nivel y tipo, y `recursos/` (enlaces + tablas gramaticales).
 - **Errores frecuentes:** —
 - **Vocabulario nuevo:** —
 - **Notas:** Pendiente decidir cómo gestionar los assets (audios, imágenes, PDFs) de las fichas.
@@ -99,7 +99,7 @@ Resumen escrito el 2026-12-15 a partir de las sesiones con el agente anteriores 
 
 #### 2026-12-15 (martes)
 
-- **Duración:** — (clase Урок 25 con la profesora + corrección con Claude)
+- **Duración:** — (clase Урок 25 con la profesora + corrección con el agente)
 - **Tipo:** gramatica
 - **Objetivos:** A1-GRA-05, A1-GRA-08, A1-GRA-10, A1-GRA-11, A1-GRA-12, A1-GRA-24, A1-LEX-07, A2-GRA-06, A2-GRA-24
 - **Fichas:** [2026-12-15-urok-25-preposiciones-casos](fichas/A1/gramatica/2026-12-15-urok-25-preposiciones-casos.md)

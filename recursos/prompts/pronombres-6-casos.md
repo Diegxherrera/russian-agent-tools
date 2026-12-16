@@ -1,6 +1,6 @@
 # Prompt: pronombres personales en los 6 casos (A4 horizontal)
 
-Para Claude Design. Creado el 2026-11-08.
+Prompt de diseño. Creado el 2026-11-08.
 
 ```
 Crea un cheatsheet imprimible (A4 horizontal, 1 página, alta densidad pero legible) titulado "Pronombres personales rusos: los 6 casos". Idioma de la explicación: español. Público: hispanohablante, nivel A1-A2. Estilo coherente con mis cheatsheets anteriores (limpio, tipografía sans con soporte de cirílico, una paleta de un color por caso, buen contraste para imprimir en color y en blanco y negro).
