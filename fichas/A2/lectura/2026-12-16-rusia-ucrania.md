@@ -10,3 +10,13 @@
 Rusia y Ucrania son dos países. Entre ellos hay una frontera. Rusia dice: «Es nuestra seguridad». Ucrania dice: «Es nuestra tierra». La gente quiere paz, pero la guerra sigue.
 
 </details>
+
+## Corrección 2026-12-16
+
+**3,5/6 (58 %)**, traducción ruso → español por frases.
+
+- «son estos dos países» → «son dos países»: en «X — э́то Y», э́то une, no significa «estos» (E31).
+- «habla de: …» (2 veces) → «dice: …»: говори́т + cita = «dice»; «habla de» = говори́т о + prep. (E32).
+- земля́ = tierra: no la recordaba.
+- Лю́ди хотя́т ми́ра = «La gente quiere paz»: sin traducir.
+- Bien: страна́, грани́ца, безопа́сность, война́ идёт.

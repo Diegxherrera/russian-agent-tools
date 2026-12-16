@@ -120,11 +120,11 @@ Resumen escrito el 2026-12-15 a partir de las sesiones con el agente anteriores 
 - **Tipo:** vocabulario, lectura
 - **Objetivos:** —
 - **Fichas:** [2026-12-16-rusia-ucrania](fichas/A2/lectura/2026-12-16-rusia-ucrania.md)
-- **Resultado:** —
+- **Resultado:** mini lectura, traducción ruso → español: 3,5/6 (58 %)
 - **Hecho:** Sesión breve de chat. Diego pregunta en ruso por la guerra de Ucrania y se corrigen sus frases (между + instrumental, futuro con будет, до + genitivo). Explicación de скорее всего / всего. Texto en español con 15 palabras rusas de actualidad y mini lectura de 5 frases.
-- **Errores frecuentes:** «между Украина и Россия» → «между Украиной и Россией» · «о нет?» → «или нет?» · «это слов» → «это слово».
-- **Vocabulario nuevo:** 15 palabras en `vocabulario/A2.md`, tema «Actualidad».
-- **Notas:** Las palabras se han presentado, todavía no se han practicado.
+- **Errores frecuentes:** «между Украина и Россия» → «между Украиной и Россией» · «о нет?» → «или нет?» · «это слов» → «это слово» · «X — э́то Y» leído como «estos» · говори́т: «…» traducido como «habla de».
+- **Vocabulario nuevo:** 17 palabras en `vocabulario/A2.md`, tema «Actualidad».
+- **Notas:** Reconoce страна́, грани́ца, безопа́сность y война́; no recordaba земля́ ni sacó «Лю́ди хотя́т ми́ра».
 - **Próximo paso:** Repasar las 15 palabras en tandas de 5 y seguir con las frases 12-25 del Ej. 4 de la Урок 25.
 
 ---
