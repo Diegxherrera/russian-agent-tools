@@ -131,6 +131,19 @@ Resumen escrito el 2026-12-15 a partir de las sesiones con el agente anteriores 
 - **Clases antiguas:** [Урок 2](clases/2026-09-urok-02.md), [Урок 3-4](clases/2026-09-urok-03-04.md), [Урок 6](clases/2026-09-urok-06.md), [Урок 7](clases/2026-09-urok-07.md), [Урок 8](clases/2026-09-urok-08.md), [Урок 9](clases/2026-10-urok-09.md). Diego pega sus apuntes y ejercicios de septiembre y octubre; se archivan ordenados y corregidos. Resultados: Урок 2, traducción 6/6 en casos · Урок 3-4, 0/2 (26 frases sin hacer) · Урок 6, 8/8 · Урок 8, 8/8 y 6/6 · Урок 9, plurales 8/10. Errores repetidos: и por а, с её ма́мой por со свое́й, comas y nombres propios (E35-E38 nuevos). Vocabulario básico añadido a `vocabulario/A1.md`. Corregido el acento de прямы́е, que estaba mal en el vocabulario y en la Урок 14.
 - **Requisitos A2 y B1:** creados [A2](recursos/requisitos/A2.md) y [B1](recursos/requisitos/B1.md) a partir del estándar oficial y de modelos de examen: umbrales, reglas, criterio de dominio, orden de estudio y prueba diagnóstica de 30 ítems. Versión 1.1: cotejados con el texto completo del estándar y de la orden 255. El A2 exige 5 prefijos de movimiento, no 12, y la nota de corte es el 66 %. `OBJETIVOS.md` ajustado.
 
+#### 2026-12-17 (jueves)
+
+- **Duración:** —
+- **Tipo:** gramatica (material)
+- **Objetivos:** B1-GRA-26; repasa A1-GRA-05, A1-GRA-06, A1-GRA-07, A1-GRA-08, A1-GRA-10, A1-GRA-11 y A2-GRA-06
+- **Fichas:** [2026-12-17-preposiciones-chuleta](fichas/B1/gramatica/2026-12-17-preposiciones-chuleta/ficha.md)
+- **Resultado:** — (chuleta de consulta, sin ejercicios)
+- **Hecho:** Chuleta A5 de preposiciones, 4 páginas (2 hojas a doble cara): el trío ¿dónde? / ¿adónde? / ¿de dónde? (в / на / у, в / на / к, из / с / от); preposiciones con varios casos (в, на, за, под, с, о, по); y una lista por caso (25 de genitivo, 6 de dativo, 11 de acusativo, 9 de instrumental y 5 de preposicional), cada una con significado y ejemplo acentuado. Las de nivel B1 van marcadas. Recuadros «Ojo»: во, со, ко, об, обо; для frente a что́бы; «durante»; на / за / че́рез неде́лю; н- tras preposición. «Mis trampas» con E03, E12, E13, E14, E21, E28, E34 y E38.
+- **Errores frecuentes:** —
+- **Vocabulario nuevo:** —
+- **Notas:** Diego pidió que el repositorio se trabaje siempre primero en su copia local del Mac y después se suba a GitHub.
+- **Próximo paso:** Ficha de práctica de preposiciones + caso (producción, sin la chuleta delante) para empezar B1-GRA-26 y repasar A1-GRA-06 (в / на, E12).
+
 ---
 
 ## 2027

@@ -1,0 +1,57 @@
+/* Preposiciones — chuleta A5, 4 páginas. Hereda base.css (chuleta de casos). */
+.page{height:190mm;}
+.mast .ttl span{font-size:6.6pt;}
+.leyenda{margin:3px 0 0;font-size:6.1pt;color:var(--ink-muted);display:flex;gap:9px;flex-wrap:wrap;align-items:center;}
+.leyenda .cs{font-size:5.6pt;}
+.lv{display:inline-block;font-weight:700;font-size:5pt;letter-spacing:.04em;color:var(--ink-muted);border:.6px solid var(--line-strong);border-radius:2px;padding:0 2px;line-height:1.35;vertical-align:1px;margin-left:3px;}
+
+/* Encabezado de sección con el caso */
+.sec-h .t .cs{font-size:6.8pt;letter-spacing:.07em;}
+.sec-h .t .cs::before{width:6px;height:6px;}
+.sec-h .t .q{margin-left:4px;}
+
+/* Lista de preposiciones */
+.pl td{padding-top:2.1px;padding-bottom:2.1px;line-height:1.18;}
+.pl td.p{font-weight:800;font-size:8.4pt;color:var(--c);padding-left:0;}
+.pl td.p small{font-weight:600;font-size:6.4pt;color:var(--c);}
+.pl td.s{font-size:6.5pt;color:var(--ink);}
+.pl td.e{font-size:8pt;font-weight:500;}
+.pl td.e .sep{color:var(--line-strong);margin:0 3px;font-weight:400;}
+.pl th{padding-left:4px;}
+.pl th:first-child{padding-left:0;}
+
+/* ¿Dónde? ¿Adónde? ¿De dónde? */
+.dad th{font-size:6.4pt;color:var(--ink);font-weight:800;padding-bottom:2.5px;}
+.dad th .cs{display:flex;margin-top:1.5px;font-size:5.6pt;}
+.dad td{font-size:8.6pt;font-weight:500;padding-top:3.2px;padding-bottom:3.2px;}
+.dad td.lab{font-size:6.3pt;color:var(--ink-muted);font-weight:500;}
+.dad td.lab b{color:var(--ink);font-weight:700;}
+.nalist{margin:3px 0 0;font-size:6.3pt;line-height:1.45;}
+.nalist .ru{font-size:7.6pt;}
+
+/* Una preposición, varios casos */
+.multi td{padding-top:1.9px;padding-bottom:1.9px;line-height:1.18;}
+.multi td.p{font-weight:800;font-size:9pt;padding-left:0;vertical-align:top;padding-top:3px;}
+.multi tr.first td{border-top:.8px solid var(--line-strong);}
+.multi tbody tr:first-child td{border-top:0;}
+.multi td.c .cs{font-size:5.6pt;}
+.multi td.s{font-size:6.4pt;}
+.multi td.e{font-size:8pt;font-weight:500;}
+.multi td.e .sep{color:var(--line-strong);margin:0 3px;font-weight:400;}
+
+.ojo .ru{font-size:7.8pt;}
+.ojo p.ex{font-size:7.8pt;font-weight:500;line-height:1.4;}
+.ojos2.eq{grid-template-columns:1fr 1fr;}
+.tiempo{display:grid;grid-template-columns:auto 1fr;gap:1.2mm 3mm;align-items:baseline;margin-top:.6mm;}
+.tiempo .ru{font-weight:600;white-space:nowrap;}
+.tiempo .es{font-size:6.3pt;color:var(--ink);}
+
+.foot{font-size:5.6pt;}
+.trampas{flex:none;}
+.trampas ul{justify-content:flex-start;}
+.trampas li{padding:1.6px 0;}
+.page.airy .pl td{padding-top:4.3px;padding-bottom:4.3px;}
+.page.airy .sec+.sec{margin-top:12px;}
+.page.airy .ojo{margin-top:4.5mm !important;}
+.page.airy .trampas{margin-top:3mm;}
+.page.airy .trampas li{padding:2.8px 0;}
