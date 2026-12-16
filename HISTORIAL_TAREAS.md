@@ -127,7 +127,7 @@ Resumen escrito el 2026-12-15 a partir de las sesiones con el agente anteriores 
 - **Vocabulario nuevo:** 17 palabras en `vocabulario/A2.md`, tema «Actualidad», y 41 en el tema «Móvil».
 - **Notas:** Reconoce страна́, грани́ца, безопа́сность y война́; no recordaba земля́ ni sacó «Лю́ди хотя́т ми́ра».
 - **Próximo paso:** Traducir y corregir la mini lectura del móvil. Repasar las 15 palabras en tandas de 5 y seguir con las frases 12-25 del Ej. 4 de la Урок 25.
-- **Material:** Chuleta «Casos rusos: chuleta + práctica diaria» rehecha en A5, 4 páginas (2 hojas a doble cara): disparadores y terminaciones; posesivos, pronombres y trampas; rejilla y banco de palabras; plantillas. Excepciones en recuadros «Ojo» y tres trampas nuevas de `ERRORES.md` (E26, E28, E30). PDF entregado en el chat.
+- **Material:** Chuleta «Casos rusos: chuleta + práctica diaria» rehecha en A5, 4 páginas (2 hojas a doble cara): disparadores y terminaciones; posesivos, pronombres y trampas; rejilla y banco de palabras; plantillas. Excepciones en recuadros «Ojo» y tres trampas nuevas de `ERRORES.md` (E26, E28, E30). PDF entregado en el chat. Después, a petición de Diego, vuelta a A5 de 2 caras sin la sección «¿Qué hay en la frase?» (hay que repensar su estructura), manteniendo los recuadros «Ojo» y las trampas nuevas.
 
 ---
 

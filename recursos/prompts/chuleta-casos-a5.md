@@ -2,7 +2,9 @@
 
 Para Claude Design. Creado el 2026-12-14.
 
-> Versión 2026-12-16: el mismo contenido repartido en 4 páginas A5 (p. 1 disparadores y terminaciones; p. 2 posesivos, pronombres y trampas; p. 3 rejilla y banco de palabras; p. 4 plantillas), con las excepciones en recuadros «Ojo» y las trampas de E26, E28 y E30 añadidas. Estilo sobrio: tinta sobre blanco, color solo en el caso y la terminación. Cara A: chuleta por disparadores. Cara B: rejilla y plantillas reutilizables (funda de plástico + rotulador de pizarra).
+> Versión 2026-12-16: el mismo contenido repartido en 4 páginas A5 (p. 1 disparadores y terminaciones; p. 2 posesivos, pronombres y trampas; p. 3 rejilla y banco de palabras; p. 4 plantillas), con las excepciones en recuadros «Ojo» y las trampas de E26, E28 y E30 añadidas. Estilo sobrio: tinta sobre blanco, color solo en el caso y la terminación.
+
+> Versión vigente 2026-12-16: vuelta a A5 de 2 caras, **sin** el bloque 1 «¿Qué hay en la frase?» (su estructura está por repensar). Cara A: terminaciones, posesivos, pronombres y trampas, con las excepciones en recuadros «Ojo». Cara B sin cambios. Cara A: chuleta por disparadores. Cara B: rejilla y plantillas reutilizables (funda de plástico + rotulador de pizarra).
 
 ```
 Crea un imprimible A5 vertical, 2 páginas (cara A y cara B, para imprimir a doble cara), titulado "Casos rusos: chuleta + práctica diaria". Idioma de las explicaciones: español. Nivel A1-A2. Estilo coherente con mis cheatsheets anteriores: limpio, tipografía sans con soporte de cirílico, un color por caso usado de forma consistente en las dos caras, buen contraste para imprimir en color y en blanco y negro. Nada de teoría ni párrafos: solo tablas, terminaciones y ejemplos cortos. Las palabras rusas más grandes que el español. Resalta en negrita/color la terminación que cambia.
