@@ -7,7 +7,7 @@ duracion_estimada: consulta
 assets: [assets/preposiciones-chuleta.pdf, assets/fuente/]
 ---
 
-# Preposiciones: chuleta — Предло́ги
+# Preposiciones y sus casos — Предло́ги
 
 > **Para qué:** saber en 5 segundos qué caso pide cada preposición. Es una chuleta de consulta, sin ejercicios: un acierto con ella delante no cuenta para la regla de dominio.
 
