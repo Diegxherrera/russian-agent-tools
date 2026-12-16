@@ -28,7 +28,7 @@ Hoja de ruta milimétrica. Cada objetivo tiene un **ID** (`NIVEL-ÁREA-NN`) que 
 ### 0.2 Estructura del examen ТРКИ (todos los niveles)
 
 Cinco subtests: **Лексика. Грамматика** · **Чтение** · **Аудирование** · **Письмо** · **Говорение**.
-Umbral habitual: ~66 % en cada subtest (comprobar la normativa de la convocatoria vigente). Diccionario permitido solo en ciertas partes de lectura/escritura.
+Umbral: ≥ 66 % en cada subtest; uno solo puede quedarse entre el 60 y el 66 % (comprobar la normativa de la convocatoria vigente). Diccionario permitido solo en ciertas partes de lectura/escritura.
 
 ### 0.3 Metas transversales de volumen
 
@@ -158,7 +158,7 @@ Umbral habitual: ~66 % en cada subtest (comprobar la normativa de la convocatori
 > Requisitos detallados, umbrales del examen y prueba diagnóstica: [recursos/requisitos/A2.md](recursos/requisitos/A2.md).
 
 ### Fonética
-- [ ] `A2-FON-01` **ИК-5** (valoración exclamativa): Какая погода! Как хорошо!
+- [ ] `A2-FON-01` **ИК-5** (valoración exclamativa): Какая погода! Как хорошо! *(Prioridad baja: solo figura en una de las dos redacciones del estándar.)*
 - [ ] `A2-FON-02` Acento móvil en plural: город → города, дом → дома, рука → руки (acus. руку), окно → окна, сестра → сёстры.
 - [ ] `A2-FON-03` Acento móvil en pasado: жил/жила/жили, был/была/было, начал/начала, дал/дала, взял/взяла.
 
@@ -171,21 +171,21 @@ Umbral habitual: ~66 % en cada subtest (comprobar la normativa de la convocatori
 - [~] `A2-GRA-06` Pronombres personales en todos los casos + **н-** tras preposición (к нему, с ней, у них, о нём). (en curso desde 2026-12 · repasar 2026-12-22)
 - [~] `A2-GRA-07` Declinación de мой/твой/свой, наш/ваш, этот/тот, весь, чей, какой, который. (en curso desde 2026-11 · repasar 2026-12-20)
 - [~] `A2-GRA-08` **Свой** vs его/её/их: Он взял свою книгу ≠ Он взял его книгу. (en curso desde 2026-11 · repasar 2026-12-17)
-- [ ] `A2-GRA-09` Себя en todos los casos (думать о себе, взять с собой).
-- [ ] `A2-GRA-10` Numerales + adjetivo + sustantivo: два новых стола, две новые (новых) книги, пять новых книг.
+- [ ] `A2-GRA-09` Себя en todos los casos (думать о себе, взять с собой). *(Anticipo: el estándar lo sitúa en el B1.)*
+- [ ] `A2-GRA-10` Numerales + adjetivo + sustantivo: два новых стола, две новые (новых) книги, пять новых книг. *(Con adjetivo, anticipo del B1.)*
 - [ ] `A2-GRA-11` Ordinales y fechas: Какое сегодня число? — Девятое декабря. Когда? — Девятого декабря. Años: в 2026 году (в две тысячи двадцать шестом году), годы рождения.
 
 ### Gramática — verbo
-- [ ] `A2-GRA-12` Formación del aspecto: prefijación (писать/написать, делать/сделать), sufijación (решать/решить, открывать/открыть, давать/дать, вставать/встать), supletivos (говорить/сказать, брать/взять, класть/положить, ловить/поймать, искать/найти).
+- [ ] `A2-GRA-12` Formación del aspecto: prefijación (писать/написать, делать/сделать), sufijación (решать/решить, открывать/открыть, давать/дать, вставать/встать), supletivos (говорить/сказать, брать/взять, класть/положить, ловить/поймать, находить/найти). Ojo: искать (buscar) no es el par de найти.
 - [ ] `A2-GRA-13` Aspecto en pasado: proceso/repetición (ipf.) vs resultado único (pf.); sucesión de acciones (pf.) vs simultaneidad (ipf.).
 - [ ] `A2-GRA-14` Aspecto en futuro: буду читать vs прочитаю.
 - [ ] `A2-GRA-15` Aspecto en infinitivo con начинать/кончать/продолжать (siempre ipf.), забыть, успеть (pf.).
-- [ ] `A2-GRA-16` Verbos de movimiento: los 8 pares básicos unidireccional/multidireccional: идти/ходить, ехать/ездить, бежать/бегать, лететь/летать, плыть/плавать, нести/носить, вести/водить, везти/возить.
+- [ ] `A2-GRA-16` Verbos de movimiento: los 8 pares básicos unidireccional/multidireccional: идти/ходить, ехать/ездить, бежать/бегать, лететь/летать, плыть/плавать, нести/носить, вести/водить, везти/возить. *(Obligatorios: идти, ехать, лететь, нести y везти; los otros tres son ampliación.)*
 - [ ] `A2-GRA-17` Ходил = fue y volvió (Вчера я ходил в театр = Вчера я был в театре).
 - [ ] `A2-GRA-18` Prefijo по- (пойти, поехать, побежать): inicio del movimiento; Я пошёл / Он поехал.
-- [ ] `A2-GRA-19` Prefijados básicos: при-/у-, в-/вы- (прийти, уйти, войти, выйти; приехать, уехать, въехать, выехать) y sus pares ipf. (приходить, приезжать).
+- [ ] `A2-GRA-19` Prefijados básicos: при-/у-, в-/вы- (прийти, уйти, войти, выйти; приехать, уехать, въехать, выехать) y sus pares ipf. (приходить, приезжать). *(Con по- son los 5 prefijos oficiales del A2.)*
 - [ ] `A2-GRA-20` Imperativo completo: formación (-й, -и, -ь), aspecto básico, давай(те) + infinitivo / 1.ª pl. pf. (Давай поговорим).
-- [ ] `A2-GRA-21` Condicional: если + futuro (real); если бы + pasado, бы (irreal).
+- [ ] `A2-GRA-21` Condicional: если + futuro (real); если бы + pasado, бы (irreal). *(El irreal es anticipo del B1.)*
 - [ ] `A2-GRA-22` Verbos reflexivos: reflexivo, recíproco (встречаться), sin objeto (начинаться), solo con -ся (бояться, смеяться, надеяться).
 - [ ] `A2-GRA-23` Rección de los verbos frecuentes (lista de 40): помогать кому, звонить кому, ждать кого/чего, бояться кого/чего, интересоваться чем, благодарить кого за что…
 
@@ -196,7 +196,7 @@ Umbral habitual: ~66 % en cada subtest (comprobar la normativa de la convocatori
 - [~] `A2-GRA-27` Construcciones impersonales: мне холодно/скучно/интересно, мне хочется, мне надо/нужно, можно/нельзя + inf. (en curso desde 2026-11 · repasar 2026-12-20)
 - [ ] `A2-GRA-28` Relativo **который** en nominativo, acusativo y preposicional.
 - [ ] `A2-GRA-29` Subordinadas: чтобы + infinitivo (finalidad), если, когда, потому что, так как, хотя, что/чтобы con verbos de decir/querer.
-- [ ] `A2-GRA-30` Pronombres indefinidos -то/-нибудь (кто-то, что-нибудь, где-то, когда-нибудь) y su diferencia.
+- [ ] `A2-GRA-30` Pronombres indefinidos -то/-нибудь (кто-то, что-нибудь, где-то, когда-нибудь) y su diferencia. *(Anticipo: el estándar lo sitúa en el B1.)*
 - [ ] `A2-GRA-31` Negativos никто, ничто, никогда, нигде, никуда, никакой + doble negación; separación con preposición (ни с кем, ни о чём).
 - [~] `A2-GRA-32` Expresiones de tiempo: через (через неделю), назад (неделю назад), за (за час), на (на неделю), с … до, по + dat. pl. (по понедельникам), каждый день, раз в неделю. (en curso desde 2026-12 · repasar 2026-12-19)
 
@@ -229,7 +229,7 @@ Umbral habitual: ~66 % en cada subtest (comprobar la normativa de la convocatori
 - [ ] `A2-CUL-03` 10 películas o dibujos animados soviéticos/rusos clásicos vistos (p. ej. «Ну, погоди!», «Ирония судьбы»).
 
 ### HITO A2
-- [ ] `A2-HITO-01` Simulacro de ТБУ completo con ≥ 66 % en cada subtest.
+- [ ] `A2-HITO-01` Simulacro de ТБУ completo con ≥ 66 % en cada subtest. *(O uno al 60 % y los otros cuatro ≥ 66 %.)*
 - [ ] `A2-HITO-02` Llamada telefónica de 10 minutos con un nativo sobre temas cotidianos.
 
 ---
@@ -238,7 +238,7 @@ Umbral habitual: ~66 % en cada subtest (comprobar la normativa de la convocatori
 
 > Requisitos detallados, umbrales del examen y prueba diagnóstica: [recursos/requisitos/B1.md](recursos/requisitos/B1.md).
 
-> Nivel exigido para entrar en universidades rusas y para la ciudadanía. Aquí se consolida toda la morfología.
+> Nivel exigido para entrar en universidades rusas. Para la ciudadanía, en 2014 bastaba el A2; la norma actual está sin verificar. Aquí se consolida toda la morfología.
 
 ### Fonética
 - [ ] `B1-FON-01` Entonación de enumeraciones, contraste (ИК-3/ИК-4 en series) y oraciones compuestas.
@@ -247,7 +247,7 @@ Umbral habitual: ~66 % en cada subtest (comprobar la normativa de la convocatori
 
 ### Gramática — morfología
 - [ ] `B1-GRA-01` Sustantivos irregulares en todos los casos: время/имя (-мя), мать/дочь (-ер-), путь, церковь, любовь, сосед (pl. blando), хозяин/хозяева, господин/господа.
-- [ ] `B1-GRA-02` Declinación de numerales cardinales en todos los casos (о двух, с тремя, пятью, к сорока, ста), оба/обе.
+- [ ] `B1-GRA-02` Declinación de numerales cardinales en todos los casos (о двух, с тремя, пятью, к сорока, ста), оба/обе. *(Ampliación: el estándar no pide declinar los cardinales.)*
 - [ ] `B1-GRA-03` Colectivos двое, трое, четверо… con personas (двое детей, трое друзей) y pluralia tantum (двое суток, трое ножниц).
 - [ ] `B1-GRA-04` Sustantivos pluralia tantum: деньги, часы, очки, ножницы, брюки, джинсы, сутки, выборы, каникулы, ворота, сани.
 - [ ] `B1-GRA-05` Adjetivos cortos: formación, uso predicativo, diferencias (он болен / больной человек), formas con vocal móvil (полон, умён, болен).
@@ -256,7 +256,7 @@ Umbral habitual: ~66 % en cada subtest (comprobar la normativa de la convocatori
 ### Gramática — verbo
 - [ ] `B1-GRA-07` Aspecto en el imperativo: invitación cortés ipf. (Садитесь! Берите!) vs petición concreta pf. (Возьмите эту книгу).
 - [ ] `B1-GRA-08` Aspecto con negación: не надо / не нужно + ipf.; нельзя + pf. (imposible) vs нельзя + ipf. (prohibido); Не забудь! (pf.) / Не опаздывай! (ipf.).
-- [ ] `B1-GRA-09` **Verbos de movimiento con todos los prefijos**: в-, вы-, при-, у-, под-, от-, за-, пере-, про-, до-, об-/обо-, вз-/вс-/взо-, с-/со-, с-…-ся, раз-/рас-…-ся, y las preposiciones que rigen.
+- [ ] `B1-GRA-09` **Verbos de movimiento con todos los prefijos**: в-, вы-, при-, у-, под-, от-, за-, пере-, про-, до-, об-/обо-, вз-/вс-/взо-, с-/со-, с-…-ся, раз-/рас-…-ся, y las preposiciones que rigen. *(Oficiales: в-, вы-, у-, по-, при-, пере-, про-, о-, за-, под-, до-, от-; el resto es ampliación.)*
 - [ ] `B1-GRA-10` Pares ipf. irregulares: -езжать (приезжать), -плывать (приплывать), -бегать (прибегать); ходить → -ходить.
 - [ ] `B1-GRA-11` Movimiento transitivo: нести/носить, вести/водить, везти/возить + prefijos (принести, отвезти, привести, унести).
 - [ ] `B1-GRA-12` Usos figurados: идёт дождь, фильм идёт, время идёт, тебе идёт, речь идёт о.
@@ -289,18 +289,18 @@ Umbral habitual: ~66 % en cada subtest (comprobar la normativa de la convocatori
 - [ ] `B1-LEX-08` Formación de palabras II: -ение/-ание, -ство, -ость, -щик/-чик, -ист; prefijos verbales (пере-, до-, недо-, вы-).
 - [ ] `B1-LEX-09` Diminutivos y aumentativos: -ик, -чик, -очк-, -еньк-, -ищ-.
 - [ ] `B1-LEX-10` Conectores del discurso: во-первых, во-вторых, кроме того, однако, таким образом, например, в общем, кстати.
-- [ ] `B1-LEX-11` 50 expresiones idiomáticas de alta frecuencia (ни пуха ни пера, вешать лапшу на уши, бить баклуши, как дважды два).
+- [ ] `B1-LEX-11` 50 expresiones idiomáticas de alta frecuencia (ни пуха ни пера, вешать лапшу на уши, бить баклуши, как дважды два). *(Prioridad baja: no figura en el estándar.)*
 
 ### Destrezas
 - [ ] `B1-LEC-01` Leer textos auténticos de ~1 000 palabras (periodismo divulgativo, blogs) con ≥ 80 % de comprensión de detalle.
 - [ ] `B1-LEC-02` Leer 3 relatos sin adaptar (p. ej. «Денискины рассказы» de Драгунский, Зощенко).
 - [ ] `B1-LEC-03` Distinguir hechos, opiniones y argumentos en un texto.
-- [ ] `B1-AUD-01` Entender noticias de radio/TV con apoyo visual y entrevistas a velocidad normal (idea principal + 70 % del detalle).
+- [ ] `B1-AUD-01` Entender noticias de radio/TV con apoyo visual y entrevistas a velocidad normal (idea principal + 70 % del detalle). Entrenar con **una sola** audición, como en el examen.
 - [ ] `B1-AUD-02` Seguir una película rusa con subtítulos en ruso.
-- [ ] `B1-ESC-01` Carta informal y formal de ~200 palabras (solicitud de información, queja, recomendación).
-- [ ] `B1-ESC-02` Exposición escrita sobre un texto leído (изложение) de ~200 palabras.
-- [ ] `B1-ESC-03` Texto de opinión breve (~200 palabras) con estructura introducción-argumentos-conclusión.
-- [ ] `B1-ORA-01` Monólogo de 3–4 minutos sobre un tema social con opinión argumentada.
+- [ ] `B1-ESC-01` Carta informal y formal de ≥ 20 oraciones (~200 palabras) (solicitud de información, queja, recomendación).
+- [ ] `B1-ESC-02` Exposición escrita sobre un texto leído (изложение) de ≥ 20 oraciones (~200 palabras).
+- [ ] `B1-ESC-03` Texto de opinión breve (≥ 20 oraciones, ~200 palabras) con estructura introducción-argumentos-conclusión.
+- [ ] `B1-ORA-01` Monólogo de 3–4 minutos y ≥ 25 frases sobre un tema social con opinión argumentada.
 - [ ] `B1-ORA-02` Debate breve: expresar acuerdo/desacuerdo (Я согласен / Я не согласен с тем, что…), interrumpir y matizar.
 - [ ] `B1-ORA-03` Contar una anécdota o película con secuencia temporal clara.
 - [ ] `B1-ORA-04` Resolver trámites por teléfono (cita, reclamación, reserva).
@@ -311,7 +311,7 @@ Umbral habitual: ~66 % en cada subtest (comprobar la normativa de la convocatori
 - [ ] `B1-CUL-03` Registro: cuándo usar nombre + patronímico, tuteo en entornos laborales, formas de dirigirse (девушка, молодой человек).
 
 ### HITO B1
-- [ ] `B1-HITO-01` Simulacro completo de ТРКИ-1 con ≥ 66 % en cada subtest.
+- [ ] `B1-HITO-01` Simulacro completo de ТРКИ-1 con ≥ 66 % en cada subtest. *(O uno al 60 % y los otros cuatro ≥ 66 %.)*
 - [ ] `B1-HITO-02` Examen oficial ТРКИ-1 aprobado (opcional, recomendado).
 - [ ] `B1-HITO-03` Ver una película rusa entera con subtítulos en ruso y resumirla oralmente en 3 minutos.
 
