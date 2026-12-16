@@ -13,6 +13,7 @@ Todo lo que queda abierto entre sesiones. El «próximo paso» del historial dic
 
 ## Ejercicios abiertos
 
+- [ ] (2026-12-16) Repasar en tandas de 5 las 15 palabras de «Actualidad», primero ruso → español y luego al revés — [vocabulario](vocabulario/A2.md)
 - [ ] (2026-12-03) Drill heavy de traducción (10 frases con pasado, comparativos, о / к / по): hecha la 1, faltan 2-10
 - [ ] (2026-12-01) 14 frases de о + preposicional, к + dativo y по + dativo — [clase](clases/2026-12-01-urok-22.md)
 - [ ] (2026-11-28) Traducir las frases 10-17 de la Урок 20 (pasado, ayudar + dativo, раньше всех) — [clase](clases/2026-11-28-urok-20.md)

@@ -114,6 +114,19 @@ Resumen escrito el 2026-12-15 a partir de las sesiones con el agente anteriores 
 - **Próximo paso:** Traducir las frases 12-25 del Ej. 4 de la Урок 25 y corregirlas; después, ficha de refuerzo de идти/ходить y ехать/ездить con marcadores de frecuencia (часто, редко, каждый день) y comas con чем / потому что.
 - **Sistema:** Reestructuración del repositorio: banco de errores (`ERRORES.md`), pendientes (`PENDIENTES.md`), método (`METODO.md`), carpeta `clases/` con las lecciones 14-25, vocabulario acumulado (`vocabulario/A1.md`, 129 tarjetas) y exportador a BoostRussian, índice de chuletas y prompts, estado inicial en `OBJETIVOS.md` (6 dominados, 50 en curso, cada uno con fecha de repaso) y resumen retroactivo de septiembre a noviembre en este historial.
 
+#### 2026-12-16 (miércoles)
+
+- **Duración:** —
+- **Tipo:** vocabulario, lectura
+- **Objetivos:** —
+- **Fichas:** [2026-12-16-rusia-ucrania](fichas/A2/lectura/2026-12-16-rusia-ucrania.md)
+- **Resultado:** —
+- **Hecho:** Sesión breve de chat. Diego pregunta en ruso por la guerra de Ucrania y se corrigen sus frases (между + instrumental, futuro con будет, до + genitivo). Explicación de скорее всего / всего. Texto en español con 15 palabras rusas de actualidad y mini lectura de 5 frases.
+- **Errores frecuentes:** «между Украина и Россия» → «между Украиной и Россией» · «о нет?» → «или нет?» · «это слов» → «это слово».
+- **Vocabulario nuevo:** 15 palabras en `vocabulario/A2.md`, tema «Actualidad».
+- **Notas:** Las palabras se han presentado, todavía no se han practicado.
+- **Próximo paso:** Repasar las 15 palabras en tandas de 5 y seguir con las frases 12-25 del Ej. 4 de la Урок 25.
+
 ---
 
 ## 2027

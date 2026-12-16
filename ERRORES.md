@@ -25,9 +25,9 @@ Errores recurrentes de Diego, acumulados entre sesiones. Es la memoria de fallos
 | E14 | Días: во / в y acusativo de los femeninos | в вторник · во понедельник · в пятница → во вто́рник · в понеде́льник · в пя́тницу | caso | A1-GRA-28 | 4 | 2026-10-27 | 2026-10-27 | vigilando |
 | E15 | Idiomas con -ий en lugar de -и | по-русский → по-ру́сски | ortografía | A1-LEX-01 | 3 | 2026-11-02 | 2026-11-10 | vigilando |
 | E16 | старый / маленький para hermanos | моя старая сестра · мой маленький брат → моя́ **ста́ршая** сестра́ · мой **мла́дший** брат | léxico | A1-LEX-01 | 2 | 2026-11-22 | 2026-12-03 | activo |
-| E17 | его / её en lugar de свой cuando el dueño es el sujeto | живёт в городе с её мамой → живёт в го́роде **со свое́й** ма́мой | caso | A2-GRA-08 | 2 | 2026-11-22 | 2026-12-01 | activo |
+| E17 | его / её en lugar de свой cuando el dueño es el sujeto | живёт в городе с её мамой → живёт в го́роде **со свое́й** ма́мой | caso | A2-GRA-08 | 2 | 2026-11-22 | 2026-12-01 | vigilando |
 | E18 | El adjetivo no concuerda con un sustantivo femenino | Моя мама щедрый → Моя́ ма́ма **ще́драя** | concordancia | A1-GRA-15 | 2 | 2026-11-26 | 2026-11-26 | vigilando |
-| E19 | время / час, y genitivo de время | нет время → нет **вре́мени** · «hora» = **час** | léxico | A1-LEX-08 | 3 | 2026-11-26 | 2026-12-01 | activo |
+| E19 | время / час, y genitivo de время | нет время → нет **вре́мени** · «hora» = **час** | léxico | A1-LEX-08 | 3 | 2026-11-26 | 2026-12-01 | vigilando |
 | E20 | Parte del día para las 23:00 | одиннадцать часов ночи → одиннадцать часо́в **ве́чера** | léxico | A1-GRA-27 | 1 | 2026-12-01 | 2026-12-01 | vigilando |
 | E21 | Horas: в половине, без четверти + número normal, nunca в + сейчас | в половина восьмого · в без четверти восемь → в полови́не восьмо́го · без че́тверти во́семь | caso | A1-GRA-27 | 7 | 2026-10 | 2026-11-28 | vigilando |
 | E22 | Plurales irregulares en -ья y учителя | сынья · учетля · кроватя → сыновья́ · учителя́ · крова́ти | ortografía | A1-GRA-03 | 6 | 2026-10-27 | 2026-12-01 | vigilando |
@@ -36,6 +36,9 @@ Errores recurrentes de Diego, acumulados entre sesiones. Es la memoria de fallos
 | E25 | Pares de vocabulario que se cruzan | рот ↔ губы · официант ↔ продавец · длинные ↔ короткие | léxico | A1-LEX-01 | 5 | 2026-10-26 | 2026-11-26 | vigilando |
 | E26 | «Todos los lunes» con все | все понедельники → ка́ждый понеде́льник / по понеде́льникам | léxico | A2-GRA-32 | 1 | 2026-12-15 | 2026-12-15 | activo |
 | E27 | Estación de tren y aspecto tras надо | где станция… садиться на поезд → где вокза́л… сесть на по́езд | léxico | A1-LEX-07 | 1 | 2026-12-15 | 2026-12-15 | activo |
+| E28 | Nominativo tras между | между Украина и Россия → ме́жду **Украи́ной** и **Росси́ей** | caso | A1-GRA-11 | 1 | 2026-12-16 | 2026-12-16 | activo |
+| E29 | о («sobre») por или («o») | о нет? → **и́ли** нет? | léxico | — | 1 | 2026-12-16 | 2026-12-16 | activo |
+| E30 | Genitivo plural en lugar de nominativo singular | это слов → э́то **сло́во** | caso | — | 1 | 2026-12-16 | 2026-12-16 | activo |
 
 ## Recaídas
 
