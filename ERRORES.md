@@ -41,6 +41,7 @@ Errores recurrentes de Diego, acumulados entre sesiones. Es la memoria de fallos
 | E30 | Genitivo plural en lugar de nominativo singular | это слов → э́то **сло́во** | caso | — | 1 | 2026-12-16 | 2026-12-16 | activo |
 | E31 | э́то de unión («X — э́то Y») leído como «este/estos» | Росси́я и Украи́на — э́то две страны́: «son estos dos países» → «**son** dos países» | léxico | — | 1 | 2026-12-16 | 2026-12-16 | activo |
 | E32 | говори́т + cita («dice») confundido con говори́т о («habla de») | Росси́я говори́т: «…»: «habla de» → «**dice**» | rección | — | 2 | 2026-12-16 | 2026-12-16 | activo |
+| E33 | на́до con acusativo y verbo conjugado | Меня надо знаю → **Мне** на́до **знать** | caso | A1-GRA-10 | 1 | 2026-12-15 | 2026-12-15 | activo |
 
 ## Recaídas
 

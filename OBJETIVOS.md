@@ -207,7 +207,7 @@ Umbral habitual: ~66 % en cada subtest (comprobar la normativa de la convocatori
 - [ ] `A2-LEX-06` Carácter y aspecto físico: 40 adjetivos.
 - [ ] `A2-LEX-07` Fiestas, regalos, felicitaciones (Поздравляю с днём рождения!).
 - [ ] `A2-LEX-08` Naturaleza y clima, estaciones (весной, летом, осенью, зимой).
-- [ ] `A2-LEX-09` Medios y tecnología: móvil, internet, redes, mensajes.
+- [~] `A2-LEX-09` Medios y tecnología: móvil, internet, redes, mensajes. (en curso desde 2026-12 · repasar 2026-12-19)
 - [ ] `A2-LEX-10` Formación de palabras I: -тель, -ник, -ница, -ка (nacionalidades: испанец/испанка), -ость.
 
 ### Destrezas

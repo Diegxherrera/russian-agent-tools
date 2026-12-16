@@ -13,6 +13,7 @@ Todo lo que queda abierto entre sesiones. El «próximo paso» del historial dic
 
 ## Ejercicios abiertos
 
+- [ ] (2026-12-16) Traducir la mini lectura «El móvil en ruso» (14 frases, 3 tandas) y corregirla — [ficha](fichas/A2/lectura/2026-12-16-movil-en-ruso.md)
 - [ ] (2026-12-16) Repasar en tandas de 5 las 15 palabras de «Actualidad», primero ruso → español y luego al revés — [vocabulario](vocabulario/A2.md)
 - [ ] (2026-12-03) Drill heavy de traducción (10 frases con pasado, comparativos, о / к / по): hecha la 1, faltan 2-10
 - [ ] (2026-12-01) 14 frases de о + preposicional, к + dativo y по + dativo — [clase](clases/2026-12-01-urok-22.md)
@@ -27,6 +28,7 @@ Todo lo que queda abierto entre sesiones. El «próximo paso» del historial dic
 
 ## Escritura y producción
 
+- [ ] (2026-12-15) Redacción «Мой телефо́н сошёл с ума́» (4 escenas de 4-5 frases en pasado, con el vocabulario del tema «Móvil»)
 - [ ] (2026-11-27) Redacción «Я и моя семья», 6 párrafos (quién soy, familia, cómo son, comparaciones, mi día, futuro) — párrafo 1 a medias
 - [ ] (2026-12-01) Redacción a mano «Мой лучший друг» (12-15 frases, checklist de estructuras)
 - [ ] (2026-11-30) Lectura «Андрей и его жизнь»: preguntas de comprensión y caza de casos

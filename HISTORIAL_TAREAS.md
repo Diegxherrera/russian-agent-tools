@@ -113,19 +113,20 @@ Resumen escrito el 2026-12-15 a partir de las sesiones con el agente anteriores 
 - **Notas:** Primera vez que declinar tras preposición sale perfecto (15/15), cuando la semana anterior declinar era el punto más débil. El fallo ya no es el caso, sino la puntuación y la elección ahora/habitual en los verbos de movimiento.
 - **Próximo paso:** Traducir las frases 12-25 del Ej. 4 de la Урок 25 y corregirlas; después, ficha de refuerzo de идти/ходить y ехать/ездить con marcadores de frecuencia (часто, редко, каждый день) y comas con чем / потому что.
 - **Sistema:** Reestructuración del repositorio: banco de errores (`ERRORES.md`), pendientes (`PENDIENTES.md`), método (`METODO.md`), carpeta `clases/` con las lecciones 14-25, vocabulario acumulado (`vocabulario/A1.md`, 129 tarjetas) y exportador a BoostRussian, índice de chuletas y prompts, estado inicial en `OBJETIVOS.md` (6 dominados, 50 en curso, cada uno con fecha de repaso) y resumen retroactivo de septiembre a noviembre en este historial.
+- **Además (chat, noche):** Diego pone el móvil en ruso. Vocabulario de la interfaz (botones, permisos, ajustes, apps), consigna de redacción «Мой телефо́н сошёл с ума́» (sin entregar) y dudas sueltas: доба́вить, име́ющийся, е́хать / е́здить, дое́хать / прие́хать. Error: «Меня надо знаю» → «Мне на́до знать».
 
 #### 2026-12-16 (miércoles)
 
 - **Duración:** —
 - **Tipo:** vocabulario, lectura
-- **Objetivos:** —
-- **Fichas:** [2026-12-16-rusia-ucrania](fichas/A2/lectura/2026-12-16-rusia-ucrania.md)
-- **Resultado:** mini lectura, traducción ruso → español: 3,5/6 (58 %)
-- **Hecho:** Sesión breve de chat. Diego pregunta en ruso por la guerra de Ucrania y se corrigen sus frases (между + instrumental, futuro con будет, до + genitivo). Explicación de скорее всего / всего. Texto en español con 15 palabras rusas de actualidad y mini lectura de 5 frases.
+- **Objetivos:** A2-LEX-09
+- **Fichas:** [2026-12-16-rusia-ucrania](fichas/A2/lectura/2026-12-16-rusia-ucrania.md), [2026-12-16-movil-en-ruso](fichas/A2/lectura/2026-12-16-movil-en-ruso.md)
+- **Resultado:** mini lectura, traducción ruso → español: 3,5/6 (58 %); mini lectura del móvil, pendiente de responder
+- **Hecho:** Sesión breve de chat. Diego pregunta en ruso por la guerra de Ucrania y se corrigen sus frases (между + instrumental, futuro con будет, до + genitivo). Explicación de скорее всего / всего. Texto en español con 15 palabras rusas de actualidad y mini lectura de 5 frases. Después, mini lectura «El móvil en ruso» para traducir (14 frases en 3 tandas).
 - **Errores frecuentes:** «между Украина и Россия» → «между Украиной и Россией» · «о нет?» → «или нет?» · «это слов» → «это слово» · «X — э́то Y» leído como «estos» · говори́т: «…» traducido como «habla de».
-- **Vocabulario nuevo:** 17 palabras en `vocabulario/A2.md`, tema «Actualidad».
+- **Vocabulario nuevo:** 17 palabras en `vocabulario/A2.md`, tema «Actualidad», y 41 en el tema «Móvil».
 - **Notas:** Reconoce страна́, грани́ца, безопа́сность y война́; no recordaba земля́ ni sacó «Лю́ди хотя́т ми́ра».
-- **Próximo paso:** Repasar las 15 palabras en tandas de 5 y seguir con las frases 12-25 del Ej. 4 de la Урок 25.
+- **Próximo paso:** Traducir y corregir la mini lectura del móvil. Repasar las 15 palabras en tandas de 5 y seguir con las frases 12-25 del Ej. 4 de la Урок 25.
 
 ---
 
