@@ -15,7 +15,7 @@ Todo lo que queda abierto entre sesiones. El «próximo paso» del historial dic
 
 - [ ] (2026-12-16) Repensar la estructura del bloque «¿Qué hay en la frase?» (disparadores) de la chuleta de casos y volver a meterlo — [prompt](recursos/prompts/chuleta-casos-a5.md)
 
-- [ ] (2026-12-16) Traducir la mini lectura «El móvil en ruso» (14 frases, 3 tandas) y corregirla — [ficha](fichas/A2/lectura/2026-12-16-movil-en-ruso.md)
+- [ ] (2026-12-16) Traducir la mini lectura «El móvil en ruso» (14 frases, 3 tandas) y corregirla — [ficha](fichas/A2/lectura/movil-en-ruso.md)
 - [ ] (2026-12-16) Repasar en tandas de 5 las 15 palabras de «Actualidad», primero ruso → español y luego al revés — [vocabulario](vocabulario/A2.md)
 - [ ] (2026-12-03) Drill heavy de traducción (10 frases con pasado, comparativos, о / к / по): hecha la 1, faltan 2-10
 - [ ] (2026-12-01) 14 frases de о + preposicional, к + dativo y по + dativo — [clase](clases/2026-12-01-urok-22.md)

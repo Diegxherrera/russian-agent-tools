@@ -11,7 +11,7 @@ description: Evalúa el nivel de ruso del usuario frente a OBJETIVOS.md y HISTOR
 2. Añade una tarea de producción: escribir 5–8 frases sobre sí mismo y, si es posible, una grabación o conversación breve.
 3. Corrige (criterios de la skill `corregir-ficha`).
 4. Marca `[x]` los objetivos de los niveles superados con holgura y `[~]` los del nivel frontera que acierta parcialmente. Anota `(prueba de nivel AAAA-MM-DD)`.
-5. Guarda la prueba como ficha en `fichas/<NIVEL-frontera>/gramatica/AAAA-MM-DD-prueba-de-nivel.md`.
+5. Guarda la prueba como ficha en `fichas/<NIVEL-frontera>/gramatica/prueba-de-nivel.md` (sin fecha en el nombre; si ya hay una, `prueba-de-nivel-2.md`).
 
 ## Modo B — Informe de progreso
 

@@ -7,7 +7,7 @@ description: Corrige las respuestas del usuario a una ficha de ruso o a un texto
 
 ## 1. Localiza la ficha
 
-Busca en `fichas/` (o en `clases/` si son ejercicios de clase) la ficha que corresponde, por nombre, fecha o tema. Si es texto libre sin ficha, corrige igualmente y deduce nivel y objetivos de `OBJETIVOS.md`.
+Busca en `fichas/` (o en `clases/` si son ejercicios de clase) la ficha que corresponde, por nombre o tema (los nombres no llevan fecha; la fecha está dentro de la ficha). Si es texto libre sin ficha, corrige igualmente y deduce nivel y objetivos de `OBJETIVOS.md`.
 Antes de corregir, lee `METODO.md` (estilo de corrección) y las filas `activo` de `ERRORES.md`: si un fallo ya está en el banco, cítalo por su ID (`E07`).
 
 ## 2. Corrige

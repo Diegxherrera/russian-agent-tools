@@ -16,6 +16,8 @@ REPO=~/Documents/russian-agent-tools
 if [ -d "$REPO/.git" ]; then git -C "$REPO" pull --ff-only; else gh repo clone Diegxherrera/russian-agent-tools "$REPO"; fi
 ```
 
+**Siempre local primero, GitHub después.** Si la sesión está en la nube pero conectada al Mac de Diego (herramientas del dispositivo: shell en sus carpetas), trabaja en su copia `~/Documents/russian-agent-tools`: `pull` allí, cambios allí, commit allí, y solo después sube a GitHub. Si desde esa shell no hay credenciales de GitHub, haz el commit en el Mac, empaquétalo con `git bundle create .git/x.bundle origin/main..HEAD`, tráelo a la nube, haz `git fetch` del bundle y `push` desde allí (el commit es el mismo); luego borra el bundle y deja el Mac sincronizado. Usa la opción B solo si el Mac no está conectado, y avisa a Diego de que tendrá que hacer `git pull`.
+
 **B. En una sesión en la nube (web o móvil) sin esa carpeta:** si existe la herramienta para añadir repositorios a la sesión (`add_repo`), añade `Diegxherrera/russian-agent-tools` con acceso de escritura (`push`), clónalo con el comando que devuelva y trabaja en ese clon. Si no existe, intenta `gh repo clone Diegxherrera/russian-agent-tools`.
 
 - Si el clon o el `pull` fallan por autenticación (404, 403, «Repository not found»), no es que no exista: falta acceso. Pide a Diego que ejecute `gh auth login` en su Mac o que conecte GitHub en Ajustes → Conectores de la app, y sigue con lo que se pueda hacer sin el repo, guardando lo hecho para registrarlo después.
@@ -68,6 +70,7 @@ Mensajes: `ficha: B1 gramatica verbos de movimiento (2026-12-15)`, `correccion: 
 - Responde en español; el ruso solo dentro del material, con **ё** y acentos (A1–B1).
 - El repositorio es **privado**, pero es material de estudio: nada de contraseñas, tokens, direcciones, teléfonos ni datos personales ajenos al ruso. Nombrar a la profesora o a compañeros de práctica está bien.
 - No inventes formas rusas; ante duda, compruébalo o cambia la frase.
+- **Nombres sin fecha.** Fichas, carpetas y PDF con nombre simple que diga el tema (`fichas/B1/gramatica/preposiciones-y-sus-casos/` con `assets/preposiciones-y-sus-casos.pdf`), para encontrarlos y compartirlos tal cual. La fecha va dentro de la ficha y en el historial. Detalle en `AGENTS.md`, «Nombres de archivo».
 
 ## Instalación
 

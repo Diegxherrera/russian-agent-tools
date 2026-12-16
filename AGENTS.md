@@ -36,9 +36,12 @@ Están en `skills/`. Úsalas en lugar de improvisar:
 
 ## Nombres de archivo
 
-- Ficha simple: `fichas/B1/gramatica/2026-12-09-verbos-movimiento-prefijos.md`
+Nombres simples, **sin fecha**: el nombre dice qué es, para que se encuentre a simple vista y se pueda compartir tal cual. La fecha va dentro de la ficha (campo `fecha`) y en `HISTORIAL_TAREAS.md`, nunca en el nombre.
+
+- Ficha simple: `fichas/B1/gramatica/verbos-movimiento-prefijos.md`
 - Ficha con assets (audio, imagen, PDF): carpeta con el mismo nombre
-  `fichas/B1/audicion/2026-12-09-noticias-tiempo/ficha.md` + `assets/`.
+  `fichas/B1/audicion/noticias-tiempo/ficha.md` + `assets/`. El PDF o el audio principal se llama igual que la carpeta (`assets/noticias-tiempo.pdf`), para poder mandarlo sin renombrarlo.
+- Si ya existe una ficha con ese nombre: amplíala si es el mismo tema; si es otra, usa un nombre más concreto (`verbos-movimiento-prefijos-repaso`), nunca una fecha.
 - Slug en español, minúsculas, sin tildes, guiones.
 - Tipos válidos: `gramatica`, `vocabulario`, `lectura`, `audicion`, `escritura`, `conversacion`, `pronunciacion`.
 

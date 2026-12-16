@@ -4,14 +4,14 @@ tipo: gramatica
 objetivos: [B1-GRA-26, A1-GRA-05, A1-GRA-06, A1-GRA-07, A1-GRA-08, A1-GRA-10, A1-GRA-11, A2-GRA-06]
 fecha: 2026-12-17
 duracion_estimada: consulta
-assets: [assets/preposiciones-chuleta.pdf, assets/fuente/]
+assets: [assets/preposiciones-y-sus-casos.pdf, assets/fuente/]
 ---
 
 # Preposiciones y sus casos — Предло́ги
 
 > **Para qué:** saber en 5 segundos qué caso pide cada preposición. Es una chuleta de consulta, sin ejercicios: un acierto con ella delante no cuenta para la regla de dominio.
 
-- **PDF:** [assets/preposiciones-chuleta.pdf](assets/preposiciones-chuleta.pdf) (A5, 4 páginas = 2 hojas a doble cara, estilo sobrio de Азбука: el color es el caso).
+- **PDF:** [assets/preposiciones-y-sus-casos.pdf](assets/preposiciones-y-sus-casos.pdf) (A5, 4 páginas = 2 hojas a doble cara, estilo sobrio de Азбука: el color es el caso).
 
 ## Contenido
 
@@ -31,9 +31,9 @@ Las preposiciones marcadas **B1** son para más adelante: se reconocen, pero no 
 En `assets/fuente/`: `src.html` (contenido; un acento grave ` tras una vocal marca el acento tónico), `base.css` (diseño común con la chuleta de casos), `prep.css` (lo propio de esta), `tokens.css` (colores y fuentes de Азбука) y `fonts/` (Onest).
 
 ```bash
-cd fichas/B1/gramatica/2026-12-17-preposiciones-chuleta/assets/fuente
+cd fichas/B1/gramatica/preposiciones-y-sus-casos/assets/fuente
 pip install playwright && playwright install chromium   # una vez
-python3 render.py ../preposiciones-chuleta.pdf
+python3 render.py ../preposiciones-y-sus-casos.pdf
 rm -f ficha.html
 ```
 

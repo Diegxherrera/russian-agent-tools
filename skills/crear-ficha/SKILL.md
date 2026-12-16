@@ -33,11 +33,11 @@ Necesitas **nivel**, **tipo** y **tema u objetivos**. Si falta algo:
 ## 4. Assets
 
 Si la ficha necesita audio, imagen o PDF, crea carpeta en lugar de archivo:
-`fichas/<NIVEL>/<tipo>/AAAA-MM-DD-slug/ficha.md` + `assets/`. Si no puedes generar el asset, deja en la ficha un bloque `> TODO asset:` describiendo exactamente qué hace falta (texto del audio incluido).
+`fichas/<NIVEL>/<tipo>/slug/ficha.md` + `assets/`, con el PDF o audio principal llamado igual que la carpeta (`assets/slug.pdf`). Si no puedes generar el asset, deja en la ficha un bloque `> TODO asset:` describiendo exactamente qué hace falta (texto del audio incluido).
 
 ## 5. Guarda y registra
 
-1. Ruta: `fichas/<NIVEL>/<tipo>/AAAA-MM-DD-slug.md` (fecha de hoy, slug sin tildes).
+1. Ruta: `fichas/<NIVEL>/<tipo>/slug.md`: nombre simple que diga el tema, **sin fecha** (la fecha va en el campo `fecha` y en el historial), slug sin tildes. Si ya existe ese nombre, amplía la ficha si es el mismo tema o usa un nombre más concreto (`slug-repaso`), nunca una fecha.
 2. Marca como `[~] (en curso desde AAAA-MM · repasar AAAA-MM-DD)` los objetivos trabajados que estuvieran `[ ]`.
 3. Si la ficha no se hace en el momento, añádela a `PENDIENTES.md`.
 4. Añade la ficha a la entrada de hoy en `HISTORIAL_TAREAS.md` (usa la skill `registrar-sesion`; si la entrada existe, amplíala).

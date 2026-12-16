@@ -120,14 +120,14 @@ Resumen escrito el 2026-12-15 a partir de las sesiones con el agente anteriores 
 - **Duración:** —
 - **Tipo:** vocabulario, lectura
 - **Objetivos:** A2-LEX-09
-- **Fichas:** [2026-12-16-rusia-ucrania](fichas/A2/lectura/2026-12-16-rusia-ucrania.md), [2026-12-16-movil-en-ruso](fichas/A2/lectura/2026-12-16-movil-en-ruso.md)
+- **Fichas:** [rusia-ucrania](fichas/A2/lectura/rusia-ucrania.md), [movil-en-ruso](fichas/A2/lectura/movil-en-ruso.md)
 - **Resultado:** mini lectura, traducción ruso → español: 3,5/6 (58 %); mini lectura del móvil, pendiente de responder
 - **Hecho:** Sesión breve de chat. Diego pregunta en ruso por la guerra de Ucrania y se corrigen sus frases (между + instrumental, futuro con будет, до + genitivo). Explicación de скорее всего / всего. Texto en español con 15 palabras rusas de actualidad y mini lectura de 5 frases. Después, mini lectura «El móvil en ruso» para traducir (14 frases en 3 tandas).
 - **Errores frecuentes:** «между Украина и Россия» → «между Украиной и Россией» · «о нет?» → «или нет?» · «это слов» → «это слово» · «X — э́то Y» leído como «estos» · говори́т: «…» traducido como «habla de».
 - **Vocabulario nuevo:** 17 palabras en `vocabulario/A2.md`, tema «Actualidad», 41 en el tema «Móvil» y 13 en «Recién descubiertas» (salidas de dudas sueltas y de dos frases de una canción).
 - **Notas:** Reconoce страна́, грани́ца, безопа́сность y война́; no recordaba земля́ ni sacó «Лю́ди хотя́т ми́ра».
 - **Próximo paso:** Traducir y corregir la mini lectura del móvil. Repasar las 15 palabras en tandas de 5 y seguir con las frases 12-25 del Ej. 4 de la Урок 25.
-- **Material:** Chuleta «Casos rusos: chuleta + práctica diaria» rehecha en A5, 4 páginas (2 hojas a doble cara): disparadores y terminaciones; posesivos, pronombres y trampas; rejilla y banco de palabras; plantillas. Excepciones en recuadros «Ojo» y tres trampas nuevas de `ERRORES.md` (E26, E28, E30). PDF entregado en el chat. Después, a petición de Diego, vuelta a A5 de 2 caras sin la sección «¿Qué hay en la frase?» (hay que repensar su estructura), manteniendo los recuadros «Ojo» y las trampas nuevas. Versión final del día: una sola cara A5 titulada «Casos gramaticales» (sin la cara de práctica), con «азбу́ка» y la bandera en la cabecera; guardada como ficha en [fichas/A1/gramatica/2026-12-16-casos-gramaticales-chuleta/](fichas/A1/gramatica/2026-12-16-casos-gramaticales-chuleta/ficha.md), con el PDF y la fuente en `assets/`.
+- **Material:** Chuleta «Casos rusos: chuleta + práctica diaria» rehecha en A5, 4 páginas (2 hojas a doble cara): disparadores y terminaciones; posesivos, pronombres y trampas; rejilla y banco de palabras; plantillas. Excepciones en recuadros «Ojo» y tres trampas nuevas de `ERRORES.md` (E26, E28, E30). PDF entregado en el chat. Después, a petición de Diego, vuelta a A5 de 2 caras sin la sección «¿Qué hay en la frase?» (hay que repensar su estructura), manteniendo los recuadros «Ojo» y las trampas nuevas. Versión final del día: una sola cara A5 titulada «Casos gramaticales» (sin la cara de práctica), con «азбу́ка» y la bandera en la cabecera; guardada como ficha en [fichas/A1/gramatica/casos-gramaticales/](fichas/A1/gramatica/casos-gramaticales/ficha.md), con el PDF y la fuente en `assets/`.
 - **Clases antiguas:** [Урок 2](clases/2026-09-urok-02.md), [Урок 3-4](clases/2026-09-urok-03-04.md), [Урок 6](clases/2026-09-urok-06.md), [Урок 7](clases/2026-09-urok-07.md), [Урок 8](clases/2026-09-urok-08.md), [Урок 9](clases/2026-10-urok-09.md). Diego pega sus apuntes y ejercicios de septiembre y octubre; se archivan ordenados y corregidos. Resultados: Урок 2, traducción 6/6 en casos · Урок 3-4, 0/2 (26 frases sin hacer) · Урок 6, 8/8 · Урок 8, 8/8 y 6/6 · Урок 9, plurales 8/10. Errores repetidos: и por а, с её ма́мой por со свое́й, comas y nombres propios (E35-E38 nuevos). Vocabulario básico añadido a `vocabulario/A1.md`. Corregido el acento de прямы́е, que estaba mal en el vocabulario y en la Урок 14.
 - **Requisitos A2 y B1:** creados [A2](recursos/requisitos/A2.md) y [B1](recursos/requisitos/B1.md) a partir del estándar oficial y de modelos de examen: umbrales, reglas, criterio de dominio, orden de estudio y prueba diagnóstica de 30 ítems. Versión 1.1: cotejados con el texto completo del estándar y de la orden 255. El A2 exige 5 prefijos de movimiento, no 12, y la nota de corte es el 66 %. `OBJETIVOS.md` ajustado.
 
@@ -136,13 +136,14 @@ Resumen escrito el 2026-12-15 a partir de las sesiones con el agente anteriores 
 - **Duración:** —
 - **Tipo:** gramatica (material)
 - **Objetivos:** B1-GRA-26; repasa A1-GRA-05, A1-GRA-06, A1-GRA-07, A1-GRA-08, A1-GRA-10, A1-GRA-11 y A2-GRA-06
-- **Fichas:** [2026-12-17-preposiciones-chuleta](fichas/B1/gramatica/2026-12-17-preposiciones-chuleta/ficha.md)
+- **Fichas:** [preposiciones-y-sus-casos](fichas/B1/gramatica/preposiciones-y-sus-casos/ficha.md)
 - **Resultado:** — (chuleta de consulta, sin ejercicios)
 - **Hecho:** Chuleta A5 de preposiciones, 4 páginas (2 hojas a doble cara): el trío ¿dónde? / ¿adónde? / ¿de dónde? (в / на / у, в / на / к, из / с / от); preposiciones con varios casos (в, на, за, под, с, о, по); y una lista por caso (25 de genitivo, 6 de dativo, 11 de acusativo, 9 de instrumental y 5 de preposicional), cada una con significado y ejemplo acentuado. Las de nivel B1 van marcadas. Recuadros «Ojo»: во, со, ко, об, обо; для frente a что́бы; «durante»; на / за / че́рез неде́лю; н- tras preposición. «Mis trampas» con E03, E12, E13, E14, E21, E28, E34 y E38.
 - **Errores frecuentes:** —
 - **Vocabulario nuevo:** —
 - **Notas:** Diego pidió que el repositorio se trabaje siempre primero en su copia local del Mac y después se suba a GitHub.
 - **Próximo paso:** Ficha de práctica de preposiciones + caso (producción, sin la chuleta delante) para empezar B1-GRA-26 y repasar A1-GRA-06 (в / на, E12).
+- **Sistema:** Diego pide nombres simples, sin fecha, para que las fichas se encuentren y se compartan fácilmente. Renombradas las 4 fichas que la llevaban (`casos-gramaticales`, `preposiciones-y-sus-casos`, `movil-en-ruso`, `rusia-ucrania`), con el PDF llamado igual que su carpeta. Regla añadida a `AGENTS.md`, `fichas/README.md` y a las skills `crear-ficha`, `corregir-ficha`, `evaluar-progreso` y `ruso` (en esta última, también «local primero, GitHub después»).
 
 ---
 
