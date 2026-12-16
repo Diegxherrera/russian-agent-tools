@@ -55,8 +55,3 @@
 .page.airy .ojo{margin-top:4.5mm !important;}
 .page.airy .trampas{margin-top:3mm;}
 .page.airy .trampas li{padding:2.8px 0;}
-
-/* Idioma sobre la bandera (por si un día hay азбука de ucraniano). Versalitas espaciadas como los títulos de sección.
-   padding-top: sin él, la breve de la Й y el acento caen en el margen superior y la impresión los recorta. */
-.mast .lf{flex:none;display:flex;flex-direction:column;align-items:stretch;gap:3px;width:84px;}
-.mast .lf .lang{font-weight:700;font-size:6.4pt;line-height:1.2;padding-top:3px;padding-left:.2em;letter-spacing:.2em;text-align:center;color:var(--ink);}
