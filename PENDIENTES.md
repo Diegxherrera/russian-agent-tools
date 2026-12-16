@@ -27,6 +27,7 @@ Todo lo que queda abierto entre sesiones. El «próximo paso» del historial dic
 - [ ] (2026-11-08) Posesivo plural: с моими друзьями, моих родителей, моим родителям (8 frases)
 - [ ] (2026-11-09) Retest sin tabla: хотим, могут, хочешь, могу
 - [ ] (2026-10-26) Números + sustantivo del 5 en adelante: пять котов, пять кошек
+- [ ] (2026-12-16) Урок 3-4: traducir las frases 3-30, «está en…» y «con mi…» (26 frases) — [clase](clases/2026-09-urok-03-04.md)
 
 ## Escritura y producción
 
