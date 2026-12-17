@@ -20,6 +20,7 @@ Los PDF viven en el Mac de Diego, en `~/Documents/Idiomas/Русский/Cheatsh
 |---|---|---|
 | Casos gramaticales: chuleta | A5, 1 cara · ficha en [fichas/A1/gramatica/casos-gramaticales/](../fichas/A1/gramatica/casos-gramaticales/ficha.md) | [chuleta-casos-a5](prompts/chuleta-casos-a5.md) |
 | Preposiciones y su caso: chuleta | A5, 4 páginas · ficha en [fichas/B1/gramatica/preposiciones-y-sus-casos/](../fichas/B1/gramatica/preposiciones-y-sus-casos/ficha.md) | sin prompt (fuente HTML en la ficha) |
+| Verbos de movimiento | A5, 4 páginas · ficha en [fichas/A1/gramatica/verbos-de-movimiento/](../fichas/A1/gramatica/verbos-de-movimiento/ficha.md) | sin prompt (fuente HTML en la ficha) |
 | Preguntar y responder | A5, 1 cara | [preguntas-respuestas-a5](prompts/preguntas-respuestas-a5.md) |
 | Pronombres en los 6 casos | A4 horizontal | [pronombres-6-casos](prompts/pronombres-6-casos.md) |
 | Los 100 verbos más usados | A4, 3 páginas | [100-verbos](prompts/100-verbos.md) |
