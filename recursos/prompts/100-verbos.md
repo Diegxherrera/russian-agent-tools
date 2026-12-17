@@ -1,5 +1,7 @@
 # Prompt: los 100 verbos más usados, conjugados (A4, 3 páginas)
 
+> **Hecha (2026-12-17):** el PDF que salió de este prompt (Vol. 1, 08/11/2026) se pasó al sistema de chuletas Азбука: [ficha](../../fichas/A1/gramatica/100-verbos/ficha.md). Los datos de los 100 verbos están en `fichas/A1/gramatica/100-verbos/assets/fuente/verbos.txt`; para corregir un verbo, cámbialo allí y regenera. Corregido al pasarlo: la pareja perfectiva de зака́нчиваться es зако́нчиться (no «зако́нчится»).
+
 Prompt de diseño. Creado el 2026-11-08; revisado el 2026-12-15 para quitar verbos repetidos entre bloques (жить, нравиться, ждать). Al recibir el PDF, revisar a mano las conjugaciones irregulares.
 
 ```

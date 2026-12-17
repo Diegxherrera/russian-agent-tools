@@ -1,0 +1,147 @@
+/* Азбука — generated from tokens.json */
+:root, [data-theme="light"] {
+  --paper: #FBF8F3;
+  --paper-raised: #FFFFFF;
+  --paper-sunk: #F3EEE6;
+  --birch: #F3EEE6;
+  --line: #DDD6CB;
+  --line-strong: #8E8679;
+  --ink: #1B1E28;
+  --ink-muted: #555B6B;
+  --brand: #0039A6;
+  --brand-soft: #E6EBF6;
+  --on-brand: #FFFFFF;
+  --accent: #C62A1F;
+  --accent-soft: #F9EAE9;
+  --on-accent: #FFFFFF;
+  --gold: #E0A526;
+  --gold-soft: #F9EFD8;
+  --on-gold: #1B1E28;
+  --flag-white: #FFFFFF;
+  --flag-blue: #0039A6;
+  --flag-red: #D52B1E;
+  --case-nom: #4A5060;
+  --case-nom-soft: #E9EAEC;
+  --case-gen: #A3164A;
+  --case-gen-soft: #F4E3E9;
+  --case-dat: #1D6B3F;
+  --case-dat-soft: #E4EDE8;
+  --case-acu: #A04800;
+  --case-acu-soft: #F4E9E0;
+  --case-ins: #00707C;
+  --case-ins-soft: #E0EEEF;
+  --case-pre: #6B3D9E;
+  --case-pre-soft: #EDE8F3;
+  --on-case: #FFFFFF;
+  --correct: var(--brand);
+  --correct-soft: var(--brand-soft);
+  --wrong: var(--accent);
+  --wrong-soft: var(--accent-soft);
+  --trap: var(--gold);
+  --trap-ink: #7A5300;
+  --trap-soft: var(--gold-soft);
+  --focus-ring: var(--brand);
+  --shadow-card: 0 1px 2px rgba(27,30,40,0.06), 0 6px 16px rgba(27,30,40,0.07);
+  --shadow-press: 0 3px 0 #1B1E28;
+}
+[data-theme="dark"] {
+  --paper: #13151C;
+  --paper-raised: #1C1F28;
+  --paper-sunk: #0E1015;
+  --birch: #F3EEE6;
+  --line: #323746;
+  --line-strong: #6E7486;
+  --ink: #F2EFE9;
+  --ink-muted: #A8AEBD;
+  --brand: #8DB0FF;
+  --brand-soft: #272E40;
+  --on-brand: #0E1015;
+  --accent: #FF7B70;
+  --accent-soft: #392529;
+  --on-accent: #0E1015;
+  --gold: #E8B84A;
+  --gold-soft: #312C22;
+  --on-gold: #0E1015;
+  --flag-white: #FFFFFF;
+  --flag-blue: #0039A6;
+  --flag-red: #D52B1E;
+  --case-nom: #AEB5C6;
+  --case-nom-soft: #2C2F37;
+  --case-gen: #F27BA3;
+  --case-gen-soft: #372532;
+  --case-dat: #6FCB91;
+  --case-dat-soft: #22322F;
+  --case-acu: #F2A162;
+  --case-acu-soft: #372B27;
+  --case-ins: #56C8D3;
+  --case-ins-soft: #1E3239;
+  --case-pre: #BB9CF2;
+  --case-pre-soft: #2E2B3E;
+  --on-case: #0E1015;
+  --correct: var(--brand);
+  --correct-soft: var(--brand-soft);
+  --wrong: var(--accent);
+  --wrong-soft: var(--accent-soft);
+  --trap: var(--gold);
+  --trap-ink: #E8B84A;
+  --trap-soft: var(--gold-soft);
+  --focus-ring: var(--brand);
+  --shadow-card: 0 1px 2px rgba(0,0,0,0.4), 0 6px 16px rgba(0,0,0,0.35);
+  --shadow-press: 0 3px 0 #000000;
+}
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+  --icon-size: 24px;
+  --icon-stroke: 1.75;
+  --font-display: "Russo One", "Onest", system-ui, sans-serif;
+  --font-sans: "Onest", system-ui, sans-serif;
+  --font-serif: "PT Serif", Georgia, serif;
+  --font-hand: "Bad Script", "Onest", cursive;
+}
+.display-xl { font-family: var(--font-display); font-size: 56px; line-height: 60px; font-weight: 400; }
+.display-l { font-family: var(--font-display); font-size: 40px; line-height: 44px; font-weight: 400; }
+.title { font-family: var(--font-display); font-size: 26px; line-height: 32px; font-weight: 400; }
+.h2 { font-family: var(--font-sans); font-size: 20px; line-height: 26px; font-weight: 800; }
+.h3 { font-family: var(--font-sans); font-size: 16px; line-height: 22px; font-weight: 700; }
+.body { font-family: var(--font-sans); font-size: 15px; line-height: 23px; font-weight: 400; }
+.body-sm { font-family: var(--font-sans); font-size: 13px; line-height: 19px; font-weight: 400; }
+.label { font-family: var(--font-sans); font-size: 11px; line-height: 14px; font-weight: 700; letter-spacing: 0.08em; }
+.ru-hero { font-family: var(--font-sans); font-size: 48px; line-height: 56px; font-weight: 800; }
+.ru-lg { font-family: var(--font-sans); font-size: 24px; line-height: 32px; font-weight: 700; }
+.ru-body { font-family: var(--font-sans); font-size: 18px; line-height: 26px; font-weight: 600; }
+.ru-table { font-family: var(--font-sans); font-size: 16px; line-height: 21px; font-weight: 500; }
+.reading { font-family: var(--font-serif); font-size: 19px; line-height: 31px; font-weight: 400; }
+.reading-gloss { font-family: var(--font-serif); font-size: 15px; line-height: 23px; font-weight: 400; font-style: italic; }
+.hand { font-family: var(--font-hand); font-size: 26px; line-height: 34px; font-weight: 400; }
+@font-face { font-family: "Russo One"; src: url("fonts/russo-one-cyrillic-400-normal.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Russo One"; src: url("fonts/russo-one-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Onest"; src: url("fonts/onest-cyrillic-400-normal.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Onest"; src: url("fonts/onest-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Onest"; src: url("fonts/onest-cyrillic-500-normal.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Onest"; src: url("fonts/onest-latin-500-normal.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Onest"; src: url("fonts/onest-cyrillic-600-normal.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Onest"; src: url("fonts/onest-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Onest"; src: url("fonts/onest-cyrillic-700-normal.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Onest"; src: url("fonts/onest-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Onest"; src: url("fonts/onest-cyrillic-800-normal.woff2") format("woff2"); font-weight: 800; font-style: normal; font-display: swap; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Onest"; src: url("fonts/onest-latin-800-normal.woff2") format("woff2"); font-weight: 800; font-style: normal; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "PT Serif"; src: url("fonts/pt-serif-cyrillic-400-normal.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "PT Serif"; src: url("fonts/pt-serif-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "PT Serif"; src: url("fonts/pt-serif-cyrillic-700-normal.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "PT Serif"; src: url("fonts/pt-serif-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "PT Serif"; src: url("fonts/pt-serif-cyrillic-400-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "PT Serif"; src: url("fonts/pt-serif-latin-400-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Bad Script"; src: url("fonts/bad-script-cyrillic-400-normal.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Bad Script"; src: url("fonts/bad-script-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }

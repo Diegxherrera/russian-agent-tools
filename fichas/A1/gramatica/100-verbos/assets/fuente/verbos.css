@@ -1,0 +1,112 @@
+/* Los 100 verbos más usados — A4. Hereda tokens.css y base.css (chuletas Азбука). */
+@page{size:A4;margin:10mm;}
+.page{height:277mm;}
+.mast h1{font-size:17pt;}
+.mast .logo{height:13px;}
+
+/* Leyenda */
+.vleg{margin:4px 0 0;gap:6px;font-size:6pt;}
+.vleg .sepl{width:1px;height:9px;background:var(--line);}
+.vleg .rc{margin:0;}
+
+/* Régimen: color del caso */
+.rc{display:inline-block;font-weight:700;font-size:5.6pt;line-height:1.35;padding:.2px 3.5px;border-radius:2px;margin:0 3px 1.5px 0;color:var(--c);background:var(--c-soft);white-space:nowrap;}
+.rc.acu{--c-soft:var(--case-acu-soft)} .rc.dat{--c-soft:var(--case-dat-soft)} .rc.gen{--c-soft:var(--case-gen-soft)}
+.rc.ins{--c-soft:var(--case-ins-soft)} .rc.pre{--c-soft:var(--case-pre-soft)}
+.rc.otro{--c:var(--ink-muted);--c-soft:transparent;box-shadow:inset 0 0 0 .6px var(--line-strong);}
+.rc.libre{white-space:normal;font-weight:600;color:var(--ink);box-shadow:none;padding-left:0;}
+.rcw{font-weight:800;color:var(--c);}
+
+/* Consonante que cambia */
+b.ch{font-weight:inherit;background:var(--gold-soft);box-shadow:inset 0 -2px 0 var(--gold);border-radius:1px;padding:0 .3px;}
+
+/* Etiquetas */
+.tg{display:inline-block;flex:none;font-weight:800;font-size:4.9pt;letter-spacing:.05em;line-height:1.3;padding:0 2.5px;border-radius:2px;border:.6px solid currentColor;white-space:nowrap;}
+.tg.uni{color:var(--brand);} .tg.multi{color:var(--accent);} .tg.pf{color:var(--ink-muted);}
+
+/* Secciones y rejilla */
+.page>.sec:first-of-type{margin-top:5px;}
+.sec{margin-top:6px;}
+.sec-h{margin-bottom:0;}
+.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));column-gap:7px;}
+.vb{min-width:0;padding:3.6px 0 3.8px;border-bottom:.5px solid var(--line);}
+.vb .hd{display:flex;align-items:baseline;gap:3px;flex-wrap:wrap;line-height:1.15;}
+.vb .num{font-size:5pt;font-weight:700;color:var(--ink-muted);min-width:8px;}
+.vb .inf{font-weight:800;font-size:8.4pt;}
+.vb .mn{font-size:5.8pt;color:var(--ink-muted);flex:1;min-width:0;}
+.vb .hd .tg{align-self:center;}
+.vb .cj{display:grid;grid-template-columns:auto minmax(0,1fr) auto minmax(0,1fr);column-gap:2.5px;margin-top:2px;font-size:6.6pt;line-height:1.28;font-weight:500;}
+.vb .cj .p{font-size:5pt;color:var(--ink-muted);text-align:right;align-self:baseline;}
+.vb .cj .x{white-space:nowrap;overflow:hidden;text-overflow:clip;}
+.vb .nt{font-size:5.5pt;color:var(--ink-muted);line-height:1.25;margin-top:1.2px;min-height:6.9px;}
+.vb .rx{margin-top:1.6px;line-height:1;}
+.vb .ex{font-size:6.5pt;font-weight:500;line-height:1.25;margin-top:.8px;}
+.vb .es{display:block;font-size:5.5pt;line-height:1.2;}
+
+/* ----- Página 3: resumen ----- */
+.res .sec-h{margin-bottom:3px;}
+.res p.lead{margin:3px 0 0;font-size:7pt;}
+.res p.lead .ru{font-size:7.6pt;}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:5mm;}
+.term{width:100%;border-collapse:collapse;table-layout:fixed;}
+.term th{font-size:6pt;font-weight:800;text-align:left;padding:0 3px 2px;border-bottom:.8px solid var(--line-strong);vertical-align:bottom;}
+.term th small{display:block;font-weight:600;color:var(--ink-muted);font-size:5.6pt;}
+.term td{font-size:7.8pt;font-weight:500;padding:1.6px 3px;border-bottom:.5px solid var(--line);}
+.term td.p{font-size:5.8pt;color:var(--ink-muted);width:22px;}
+.term td i{font-style:normal;color:var(--brand);font-weight:700;}
+.term tr.nota td{font-size:5.8pt;color:var(--ink-muted);border-bottom:0;padding-top:2.5px;line-height:1.3;}
+.res .nalist{font-size:6.6pt;line-height:1.45;margin:2.4mm 0 0;}
+.res .nalist .ru{font-size:7.4pt;}
+.pat{width:100%;border-collapse:collapse;}
+.pat td{font-size:6.6pt;padding:2.4px 3px 2.4px 0;border-bottom:.5px solid var(--line);vertical-align:top;line-height:1.3;}
+.pat td:first-child{font-weight:800;width:36%;}
+.pat td .ru{font-size:7.6pt;}
+.irr{width:100%;border-collapse:collapse;table-layout:fixed;}
+.irr th{font-size:7.6pt;font-weight:800;text-align:left;padding:0 2px 2px;border-bottom:.8px solid var(--line-strong);}
+.irr th small{display:block;font-size:5.2pt;font-weight:600;color:var(--ink-muted);}
+.irr td{font-size:7.4pt;font-weight:500;padding:1.7px 2px;border-bottom:.5px solid var(--line);white-space:nowrap;}
+.irr td.p{font-size:5.6pt;color:var(--ink-muted);width:20px;}
+.tr2{display:grid;grid-template-columns:1fr 1fr;column-gap:5mm;}
+.tr2 div{display:flex;gap:5px;align-items:baseline;padding:2.6px 0;border-bottom:.5px solid var(--line);font-size:6.4pt;line-height:1.25;}
+.tr2 div .ru.v{font-weight:800;font-size:7.6pt;white-space:nowrap;}
+.tr2 div .es{flex:1;font-size:6pt;}
+.tr2 div .ru.e{font-size:7.4pt;white-space:nowrap;}
+.ley{display:grid;grid-template-columns:1fr 1fr;column-gap:5mm;}
+.ley div{font-size:6.3pt;padding:2.2px 0;border-bottom:.5px solid var(--line);line-height:1.3;}
+.ley .rc,.ley .tg{margin-right:4px;}
+.res .trampas{flex:none;margin-top:4mm;}
+.res .trampas ul{justify-content:flex-start;}
+.res .trampas li{padding:2.6px 0;}
+
+/* Ajuste de alto: 50 verbos por página */
+@page{size:A4;margin:8mm 9mm;}
+.page{height:281mm;}
+.page>.vleg{margin-top:3px;}
+.sec{margin-top:4px;}
+.vb{padding:2.4px 0 2.6px;}
+.vb .inf{font-size:8.2pt;}
+.vb .hd .tg{font-size:4.6pt;}
+.vb .cj{margin-top:1.2px;font-size:6.5pt;line-height:1.17;}
+.vb .nt{font-size:5.3pt;line-height:1.18;margin-top:.8px;min-height:0;}
+.vb .nt.vac{display:none;}
+.vb .rx{margin-top:1.4px;}
+.rc{font-size:5.3pt;line-height:1.3;margin-bottom:1px;}
+.vb .ex{font-size:6.2pt;line-height:1.16;margin-top:.4px;}
+.vb .es{font-size:5.2pt;line-height:1.15;}
+.vb .mn{min-width:auto;flex:1 1 auto;}
+.vb.l12 .cj{font-size:6.05pt;} .vb.l13 .cj{font-size:5.7pt;} .vb.l14 .cj{font-size:5.4pt;} .vb.l15 .cj{font-size:5.05pt;}
+.vb .cj{column-gap:2px;}
+.vb.l12 .cj{font-size:5.8pt;} .vb.l13 .cj{font-size:5.45pt;} .vb.l14 .cj{font-size:5.2pt;} .vb.l15 .cj{font-size:4.9pt;}
+.vb.l12 .cj{font-size:5.68pt;}
+/* Página 3 con más aire */
+.res .sec{margin-top:6.5mm;}
+.res .term td{padding:3.2px 3px;font-size:8.4pt;}
+.res .pat td{padding:4.4px 3px 4.4px 0;font-size:7pt;}
+.res .pat td .ru{font-size:8pt;}
+.res .irr td{padding:3.4px 2px;font-size:8pt;}
+.res .tr2 div{padding:4.4px 0;}
+.res .ley div{padding:4px 0;font-size:6.8pt;}
+.res .trampas li{padding:4.4px 0;}
+.res .trampas{margin-top:6.5mm;}
+.vb.l11 .cj{font-size:6.25pt;}
+.term td.p,.irr td.p{width:27px;white-space:nowrap;}
