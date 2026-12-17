@@ -1,0 +1,34 @@
+/* Verbos de A1 y A2 — lista A4 en flujo. Hereda tokens.css y base.css (chuletas Азбука). */
+@page{size:A4;margin:9mm 9mm 13mm;}
+.flujo{display:block;}
+.mast h1{font-size:17pt;}
+.mast .logo{height:13px;}
+.resumen{margin:6px 0 0;font-size:7pt;line-height:1.55;}
+.resumen .leg{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px;margin-top:2px;font-size:6.2pt;color:var(--ink-muted);}
+.resumen .sepl{width:1px;height:8px;background:var(--line);margin:0 2px;}
+.colh{display:flex;gap:0;margin-top:6px;padding:2px 0;border-bottom:1.2px solid var(--ink);font-size:6pt;font-weight:800;text-transform:uppercase;letter-spacing:.06em;}
+.colh span{flex:none;padding:0 4px;}
+.colh span:first-child{padding-left:0;}
+.colh .fx{flex:1;}
+.sec{margin-top:7px;break-inside:auto;}
+.sec-h{break-after:avoid;margin-bottom:0;}
+.vl{width:100%;border-collapse:collapse;table-layout:fixed;}
+.vl tr{break-inside:avoid;}
+.vl td{padding:2.4px 4px;border-bottom:.5px solid var(--line);vertical-align:baseline;font-size:7.1pt;line-height:1.25;}
+.vl td:first-child{padding-left:0;}
+.vl td.ru{font-size:8pt;font-weight:500;}
+.vl td.ru b{font-weight:800;}
+.vl td.s{font-size:7pt;}
+.vl td.r{font-size:6.6pt;color:var(--ink);}
+.vl .na{color:var(--ink-muted);}
+.rcw{font-weight:800;color:var(--c);}
+.lvl{display:inline-block;font-weight:800;font-size:5.6pt;padding:0 3px;border-radius:2px;line-height:1.35;border:.6px solid currentColor;}
+.lvl.a1{color:var(--brand);} .lvl.a2{color:var(--ink);} .lvl.b1{color:var(--ink-muted);}
+.vs{display:inline-block;font-weight:700;font-size:5.4pt;line-height:1.35;padding:0 2.5px;margin-right:2px;border-radius:2px;color:var(--ink-muted);background:var(--case-nom-soft);}
+.nuevo{display:inline-block;font-weight:800;font-size:5.6pt;line-height:1.35;padding:0 3px;border-radius:2px;color:#fff;background:var(--accent);letter-spacing:.03em;}
+.vl tr.new td.i,.vl tr.new td.f{color:var(--ink);}
+.vl tr.new{background:linear-gradient(90deg,var(--accent-soft) 0,transparent 40%);}
+.vl td.v{white-space:nowrap;}
+.colh span{box-sizing:border-box;}
+.vl td{padding-top:1.5px;padding-bottom:1.5px;line-height:1.2;}
+.sec{margin-top:5px;}

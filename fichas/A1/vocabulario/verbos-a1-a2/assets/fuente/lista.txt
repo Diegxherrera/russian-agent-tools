@@ -1,0 +1,237 @@
+# Básicos
+быть | — | ser, estar (en presente no se usa) | где? | A1
+име́ть | — | tener (formal); lo normal es у меня́ есть | + acus. | A2
+мочь | смочь | poder | + inf. | A1
+хоте́ть | захоте́ть | querer | + acus., + inf. | A1
+уме́ть | суме́ть | saber (hacer algo) | + inf. | A1
+знать | узна́ть | saber, conocer (узна́ть: enterarse) | + acus., о + prep. | A1
+понима́ть | поня́ть | entender | + acus. | A1
+де́лать | сде́лать | hacer | + acus. | A1
+зна́чить | — | significar | + acus. | A1
+означа́ть | — | significar | + acus. | A2
+звать | позва́ть | llamar (a alguien); Меня́ зову́т… | + acus. | A1
+называ́ть | назва́ть | llamar, poner nombre | + acus. + instr. | A2
+называ́ться | — | llamarse (cosas) | + nom. | A1
+жить | — | vivir | где? | A1
+рожда́ться | роди́ться | nacer | где? когда́? | A1
+умира́ть | умере́ть | morir | — | A2
+станови́ться | стать | llegar a ser, hacerse | + instr. | A2
+каза́ться | показа́ться | parecer; мне ка́жется | + dat. + instr. | A2
+
+# Hablar y comunicarse
+говори́ть | сказа́ть | hablar; decir | с + instr., о + prep.; + dat. | A1
+расска́зывать | рассказа́ть | contar | + dat., о + prep. | A1
+спра́шивать | спроси́ть | preguntar | + acus., о + prep. | A1
+отвеча́ть | отве́тить | responder | + dat., на + acus. | A1
+проси́ть | попроси́ть | pedir | + acus. + inf., о + prep. | A1
+повторя́ть | повтори́ть | repetir | + acus. | A1
+объясня́ть | объясни́ть | explicar | + dat. + acus. | A2
+переводи́ть | перевести́ | traducir | + acus. с … на … | A2
+произноси́ть | произнести́ | pronunciar | + acus. | A2
+разгова́ривать | — | conversar, charlar | с + instr. | A2
+обсужда́ть | обсуди́ть | hablar de, comentar | + acus. | A2
+сове́товать | посове́товать | aconsejar | + dat. + inf. | A2
+обеща́ть | пообеща́ть | prometer | + dat. | A2
+здоро́ваться | поздоро́ваться | saludar | с + instr. | A2
+проща́ться | попроща́ться | despedirse | с + instr. | A2
+благодари́ть | поблагодари́ть | dar las gracias | + acus. за + acus. | A2
+поздравля́ть | поздра́вить | felicitar | + acus. с + instr. | A2
+шути́ть | пошути́ть | bromear | — | A2
+спо́рить | поспо́рить | discutir | с + instr. | A2
+
+# Escribir y leer
+писа́ть | написа́ть | escribir | + acus. + dat. | A1
+чита́ть | прочита́ть | leer | + acus. | A1
+звони́ть | позвони́ть | llamar (por teléfono) | + dat. | A1
+посыла́ть | посла́ть | enviar | + acus. + dat. | A2
+подпи́сывать | подписа́ть | firmar | + acus. | A2
+
+# El móvil y el ordenador
+отправля́ть | отпра́вить | enviar (un mensaje) | + acus. + dat. | A2
+включа́ть | включи́ть | encender | + acus. | A2
+выключа́ть | вы́ключить | apagar | + acus. | A2
+загружа́ть | загрузи́ть | descargar; subir | + acus. | A2
+сохраня́ть | сохрани́ть | guardar | + acus. | A2
+удаля́ть | удали́ть | borrar | + acus. | A2
+обновля́ть | обнови́ть | actualizar | + acus. | A2
+копи́ровать | скопи́ровать | copiar | + acus. | A2
+вставля́ть | вста́вить | pegar, insertar | + acus. | A2
+добавля́ть | доба́вить | añadir | + acus. | A2
+отменя́ть | отмени́ть | cancelar | + acus. | A2
+дели́ться | подели́ться | compartir | + instr. с + instr. | A2
+разреша́ть | разреши́ть | permitir | + dat. + inf. | A2
+запреща́ть | запрети́ть | prohibir | + dat. + inf. | A2
+изменя́ть | измени́ть | cambiar, modificar | + acus. | A2
+
+# Estudiar y trabajar
+учи́ть | вы́учить | aprender (memorizar); enseñar | + acus. | A1
+учи́ться | научи́ться | estudiar (en un sitio); aprender a | где?, + inf. | A1
+изуча́ть | изучи́ть | estudiar (una materia) | + acus. | A1
+занима́ться | позанима́ться | estudiar un rato; dedicarse a | + instr. | A1
+рабо́тать | — | trabajar | + instr., где? | A1
+отдыха́ть | отдохну́ть | descansar | где? | A1
+по́мнить | — | recordar | + acus., о + prep. | A1
+забыва́ть | забы́ть | olvidar | + acus., + inf. | A1
+запомина́ть | запо́мнить | memorizar | + acus. | A2
+реша́ть | реши́ть | decidir; resolver | + acus., + inf. | A2
+ошиба́ться | ошиби́ться | equivocarse | — | A2
+проверя́ть | прове́рить | comprobar, revisar | + acus. | A2
+задава́ть | зада́ть | hacer (una pregunta), poner (deberes) | + acus. + dat. | A2
+сдава́ть | сдать | hacer un examen (сдать: aprobarlo) | + acus. | A2
+гото́виться | подгото́виться | prepararse | к + dat. | A2
+зараба́тывать | зарабо́тать | ganar (dinero) | + acus. | A2
+опа́здывать | опозда́ть | llegar tarde | на + acus. | A2
+успева́ть | успе́ть | llegar a tiempo | на + acus., + inf. | A2
+
+# Percibir, sentir, pensar
+ви́деть | уви́деть | ver | + acus. | A1
+смотре́ть | посмотре́ть | mirar, ver (la tele) | + acus., на + acus. | A1
+слы́шать | услы́шать | oír | + acus. | A1
+слу́шать | послу́шать | escuchar | + acus. | A1
+ду́мать | поду́мать | pensar | о + prep. | A1
+ждать | подожда́ть | esperar | + acus. / gen. | A1
+люби́ть | полюби́ть | querer, encantar (полюби́ть: enamorarse) | + acus., + inf. | A1
+нра́виться | понра́виться | gustar | + dat. | A1
+ве́рить | пове́рить | creer | + dat., в + acus. | A2
+чу́вствовать | почу́вствовать | sentir | + acus.; себя́ + adv. | A2
+наде́яться | — | esperar (confiar) | на + acus. | A2
+боя́ться | — | tener miedo | + gen. | A2
+смея́ться | засмея́ться | reír(se) | над + instr. | A2
+пла́кать | запла́кать | llorar | — | A2
+интересова́ться | заинтересова́ться | interesarse | + instr. | A2
+ра́доваться | обра́доваться | alegrarse | + dat. | A2
+волнова́ться | — | preocuparse, estar nervioso | — | A2
+серди́ться | рассерди́ться | enfadarse | на + acus. | A2
+мечта́ть | — | soñar (con) | о + prep. | A2
+жела́ть | пожела́ть | desear | + dat. + gen. | A2
+устава́ть | уста́ть | cansarse | — | A2
+боле́ть | заболе́ть | estar enfermo; doler (у меня́ боли́т) | + instr. | A2
+
+# Rutina y casa
+просыпа́ться | просну́ться | despertarse | — | A1
+встава́ть | встать | levantarse | — | A1
+умыва́ться | умы́ться | lavarse (la cara) | — | A1
+мы́ться | помы́ться | lavarse, ducharse | — | A1
+принима́ть | приня́ть | tomar (душ, лека́рство) | + acus. | A2
+бри́ться | побри́ться | afeitarse | — | A2
+одева́ться | оде́ться | vestirse | — | A1
+раздева́ться | разде́ться | desvestirse | — | A2
+надева́ть | наде́ть | ponerse (ropa) | + acus. | A2
+снима́ть | снять | quitarse; alquilar; fotografiar | + acus. | A2
+ложи́ться | лечь | acostarse | в / на + acus. | A1
+спать | поспа́ть | dormir | — | A1
+мыть | помы́ть | lavar (algo) | + acus. | A1
+убира́ть | убра́ть | recoger, limpiar | + acus. | A2
+стира́ть | постира́ть | lavar (la ropa) | + acus. | A2
+гото́вить | пригото́вить | cocinar, preparar | + acus. | A1
+открыва́ть | откры́ть | abrir | + acus. | A1
+закрыва́ть | закры́ть | cerrar | + acus. | A1
+лома́ть | слома́ть | romper | + acus. | A2
+чини́ть | почини́ть | arreglar | + acus. | A2
+па́дать | упа́сть | caer(se) | — | A2
+
+# Comer y beber
+есть | съесть / пое́сть | comer (пое́сть: comer algo, un poco) | + acus. | A1
+пить | вы́пить | beber | + acus. | A1
+за́втракать | поза́втракать | desayunar | — | A1
+обе́дать | пообе́дать | comer (al mediodía) | — | A1
+у́жинать | поу́жинать | cenar | — | A1
+про́бовать | попро́бовать | probar | + acus. | A2
+зака́зывать | заказа́ть | pedir (en un bar, por internet) | + acus. | A2
+
+# Comprar, dar, buscar
+покупа́ть | купи́ть | comprar | + acus. + dat. | A1
+плати́ть | заплати́ть | pagar | за + acus. | A1
+сто́ить | — | costar | — | A1
+продава́ть | прода́ть | vender | + acus. | A2
+тра́тить | потра́тить | gastar | + acus. на + acus. | A2
+дава́ть | дать | dar | + dat. + acus. | A1
+брать | взять | coger, tomar | + acus. | A1
+дари́ть | подари́ть | regalar | + dat. + acus. | A1
+получа́ть | получи́ть | recibir | + acus. от + gen. | A1
+приноси́ть | принести́ | traer | + acus. + dat. | A2
+пока́зывать | показа́ть | mostrar, enseñar | + dat. + acus. | A2
+помога́ть | помо́чь | ayudar | + dat. | A1
+меша́ть | помеша́ть | molestar, estorbar | + dat. | A2
+иска́ть | — | buscar (no es el par de найти́) | + acus. | A1
+находи́ть | найти́ | encontrar | + acus. | A1
+находи́ться | — | estar situado | где? | A2
+теря́ть | потеря́ть | perder | + acus. | A2
+выбира́ть | вы́брать | elegir | + acus. | A2
+меня́ть | поменя́ть | cambiar (algo por algo) | + acus. | A2
+ворова́ть | — | robar | + acus. | A2
+
+# Moverse sin prefijo
+идти́ / ходи́ть | пойти́ | ir a pie (ahora / costumbre) | в / на + acus., к + dat. | A1
+е́хать / е́здить | пое́хать | ir en transporte (ahora / costumbre) | в / на + acus., на + prep. | A1
+лете́ть / лета́ть | полете́ть | volar | в / на + acus. | A2
+бежа́ть / бе́гать | побежа́ть | correr | в / на + acus., по + dat. | A2
+плыть / пла́вать | поплы́ть | nadar | — | A2
+нести́ / носи́ть | понести́ | llevar a pie; носи́ть: llevar puesto | + acus. | A2
+везти́ / вози́ть | повезти́ | llevar en vehículo | + acus. | A2
+вести́ / води́ть | повести́ | llevar a alguien; води́ть маши́ну: conducir | + acus. | A2
+гуля́ть | погуля́ть | pasear | по + dat., где? | A1
+возвраща́ться | верну́ться | volver | в / на + acus., домо́й | A2
+
+# Moverse con prefijo
+приходи́ть | прийти́ | llegar (a pie) | в / на + acus., к + dat. | A2
+приезжа́ть | прие́хать | llegar (en transporte) | в / на + acus., к + dat. | A2
+уходи́ть | уйти́ | irse (a pie) | из / с + gen., от + gen. | A2
+уезжа́ть | уе́хать | irse (en transporte) | из / с + gen. | A2
+входи́ть | войти́ | entrar (a pie) | в + acus. | A2
+въезжа́ть | въе́хать | entrar (en vehículo) | в + acus. | A2
+выходи́ть | вы́йти | salir; bajarse | из + gen. | A2
+выезжа́ть | вы́ехать | salir (en vehículo) | из + gen. | A2
+доходи́ть | дойти́ | llegar hasta (a pie) | до + gen. | B1
+доезжа́ть | дое́хать | llegar hasta (en transporte); Как дое́хать до…? | до + gen. | B1
+переходи́ть | перейти́ | cruzar | + acus. | B1
+переезжа́ть | перее́хать | mudarse; cruzar en vehículo | в + acus. | B1
+проходи́ть | пройти́ | pasar, atravesar | + acus., ми́мо + gen. | B1
+— | сходи́ть | ir y volver (a pie), una vez | в / на + acus. | B1
+— | съе́здить | ir y volver (en transporte), una vez | в / на + acus. | B1
+
+# Posición: estar y poner
+стоя́ть | постоя́ть | estar de pie | где? | A1
+сиде́ть | посиде́ть | estar sentado | где? | A1
+лежа́ть | полежа́ть | estar tumbado | где? | A1
+висе́ть | — | estar colgado | где? | A2
+ста́вить | поста́вить | poner (de pie) | + acus. куда́? | A2
+класть | положи́ть | poner (tumbado) | + acus. куда́? | A2
+ве́шать | пове́сить | colgar | + acus. куда́? | A2
+сади́ться | сесть | sentarse; subirse (a un bus) | в / на + acus. | A1
+
+# Gente y relaciones
+знако́миться | познако́миться | conocer(se) | с + instr. | A1
+встреча́ть | встре́тить | encontrar; ir a recibir | + acus. | A1
+встреча́ться | встре́титься | quedar, verse | с + instr. | A2
+приглаша́ть | пригласи́ть | invitar | + acus. в / на + acus. | A1
+дружи́ть | подружи́ться | ser amigos (подружи́ться: hacerse amigos) | с + instr. | A2
+жени́ться | — | casarse (él) | на + prep. | A2
+выходи́ть за́муж | вы́йти за́муж | casarse (ella) | за + acus. | A2
+целова́ть | поцелова́ть | besar | + acus. | A2
+обнима́ть | обня́ть | abrazar | + acus. | A2
+ссо́риться | поссо́риться | pelearse | с + instr. | A2
+
+# Tiempo libre
+игра́ть | сыгра́ть | jugar; tocar | в + acus.; на + prep. | A1
+танцева́ть | потанцева́ть | bailar | + acus. | A1
+петь | спеть | cantar | + acus. | A1
+рисова́ть | нарисова́ть | dibujar, pintar | + acus. | A1
+фотографи́ровать | сфотографи́ровать | fotografiar | + acus. | A2
+путеше́ствовать | — | viajar | по + dat. | A2
+по́льзоваться | воспо́льзоваться | usar | + instr. | A2
+увлека́ться | — | ser aficionado a | + instr. | A2
+уча́ствовать | — | participar | в + prep. | A2
+кури́ть | — | fumar | — | A2
+
+# Empezar, seguir, terminar
+начина́ть | нача́ть | empezar (algo) | + acus., + inf. ipf. | A1
+начина́ться | нача́ться | empezar (sin objeto): Уро́к начина́ется | — | A1
+продолжа́ть | продо́лжить | continuar | + acus., + inf. ipf. | A2
+конча́ть | ко́нчить | terminar (algo) | + acus., + inf. ipf. | A2
+зака́нчивать | зако́нчить | terminar (algo) | + acus. | A2
+зака́нчиваться | зако́нчиться | terminar(se) | — | A2
+перестава́ть | переста́ть | dejar de | + inf. ipf. | A2
+меня́ться | поменя́ться | cambiar(se) | — | A2
+пыта́ться | попыта́ться | intentar | + inf. | A2
+стара́ться | постара́ться | esforzarse, procurar | + inf. | A2

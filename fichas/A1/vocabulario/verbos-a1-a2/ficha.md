@@ -4,6 +4,7 @@ tipo: vocabulario
 objetivos: [A1-GRA-18, A1-GRA-23, A1-GRA-24, A2-GRA-12, A2-GRA-16, A2-GRA-19, A2-GRA-22, A2-GRA-23]
 fecha: 2026-12-17
 duracion_estimada: consulta
+assets: [assets/verbos-a1-a2.pdf, assets/fuente/]
 ---
 
 # Verbos de A1 y A2 — Глаго́лы A1-A2
@@ -12,11 +13,13 @@ duracion_estimada: consulta
 
 **208 verbos** (79 de A1, 122 de A2 y 7 de B1 que ya han salido en clase). **155 ya los has visto**; **53 son nuevos** (la columna «Visto» vacía; están juntos al final).
 
+- **PDF:** [assets/verbos-a1-a2.pdf](assets/verbos-a1-a2.pdf) (A4, 4 páginas = 2 hojas a doble cara; los nuevos llevan la etiqueta roja «nuevo»).
+
 ## Cómo leerla
 
 - **Imperfectivo / perfectivo:** la pareja de aspecto. «—» si no tiene pareja de uso corriente (быть, жить, сто́ить…) o si solo existe una forma.
-- **Nivel:** orientativo. Sale de los requisitos oficiales de [A2](../../../recursos/requisitos/A2.md) (17 grupos de conjugación, pares de aspecto, verbos de movimiento con 5 prefijos y régimen) y del vocabulario habitual de esos niveles. Los B1 solo están porque ya los has usado.
-- **Visto:** dónde ha salido. *clase* = clases, historial, errores, vocabulario o fichas; *mazo* = BoostRussian (`boostrussian_verbos_A1.json`, 121 verbos); *100 verbos* = [la chuleta](../gramatica/100-verbos/ficha.md).
+- **Nivel:** orientativo. Sale de los requisitos oficiales de [A2](../../../../recursos/requisitos/A2.md) (17 grupos de conjugación, pares de aspecto, verbos de movimiento con 5 prefijos y régimen) y del vocabulario habitual de esos niveles. Los B1 solo están porque ya los has usado.
+- **Visto:** dónde ha salido. *clase* = clases, historial, errores, vocabulario o fichas; *mazo* = BoostRussian (`boostrussian_verbos_A1.json`, 121 verbos); *100 verbos* = [la chuleta](../../gramatica/100-verbos/ficha.md).
 - **Régimen:** + acus. / + dat. / + gen. / + instr. / + prep., la preposición si la lleva, y + inf. si va con otro verbo.
 
 ## Básicos
@@ -308,3 +311,14 @@ duracion_estimada: consulta
 
 **A2 (52):** разгова́ривать (conversar, charlar), обсужда́ть / обсуди́ть (hablar de, comentar), сове́товать / посове́товать (aconsejar), обеща́ть / пообеща́ть (prometer), проща́ться / попроща́ться (despedirse), благодари́ть / поблагодари́ть (dar las gracias), шути́ть / пошути́ть (bromear), спо́рить / поспо́рить (discutir), проверя́ть / прове́рить (comprobar, revisar), сдава́ть / сдать (hacer un examen), гото́виться / подгото́виться (prepararse), зараба́тывать / зарабо́тать (ganar), опа́здывать / опозда́ть (llegar tarde), успева́ть / успе́ть (llegar a tiempo), ра́доваться / обра́доваться (alegrarse), волнова́ться (preocuparse, estar nervioso), серди́ться / рассерди́ться (enfadarse), мечта́ть (soñar), жела́ть / пожела́ть (desear), устава́ть / уста́ть (cansarse), боле́ть / заболе́ть (estar enfermo), принима́ть / приня́ть (tomar), надева́ть / наде́ть (ponerse), убира́ть / убра́ть (recoger, limpiar), стира́ть / постира́ть (lavar), чини́ть / почини́ть (arreglar), про́бовать / попро́бовать (probar), зака́зывать / заказа́ть (pedir), продава́ть / прода́ть (vender), тра́тить / потра́тить (gastar), меша́ть / помеша́ть (molestar, estorbar), меня́ть / поменя́ть (cambiar), нести́ / носи́ть / понести́ (llevar a pie), везти́ / вози́ть / повезти́ (llevar en vehículo), вести́ / води́ть / повести́ (llevar a alguien), висе́ть (estar colgado), ве́шать / пове́сить (colgar), встреча́ться / встре́титься (quedar, verse), дружи́ть / подружи́ться (ser amigos), целова́ть / поцелова́ть (besar), обнима́ть / обня́ть (abrazar), ссо́риться / поссо́риться (pelearse), фотографи́ровать / сфотографи́ровать (fotografiar), по́льзоваться / воспо́льзоваться (usar), увлека́ться (ser aficionado a), уча́ствовать (participar), кури́ть (fumar), конча́ть / ко́нчить (terminar), зака́нчивать / зако́нчить (terminar), перестава́ть / переста́ть (dejar de), пыта́ться / попыта́ться (intentar), стара́ться / постара́ться (esforzarse, procurar).
 
+## Regenerar el PDF
+
+En `assets/fuente/`: `lista.txt` (los verbos por temas: imperfectivo | perfectivo | significado | régimen | nivel), `vistos.txt` (dónde ha salido cada verbo), `build.py` (monta `src.html` y calcula «Visto»), `lista.css` (diseño), `base.css` y `tokens.css` (comunes con las otras chuletas) y `render_lista.py` (genera el PDF).
+
+```bash
+cd fichas/A1/vocabulario/verbos-a1-a2/assets/fuente
+python3 build.py && python3 render_lista.py ../verbos-a1-a2.pdf
+rm -f ficha.html
+```
+
+Si cambias un verbo en `lista.txt`, cambia también la tabla de arriba, o regenera las dos a la vez.
