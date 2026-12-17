@@ -88,11 +88,11 @@ Umbral: ≥ 66 % en cada subtest; uno solo puede quedarse entre el 60 y el 66 % 
 - [~] `A1-GRA-03` Plural en nominativo: -ы/-и (regla de las 7), -а/-я (n.); irregulares: дома, города, глаза, друзья, братья, стулья, люди, дети, деревья. (en curso desde 2026-09 · repasar 2026-12-18)
 - [~] `A1-GRA-04` Sustantivos indeclinables: кафе, метро, кино, пальто, радио, такси. (en curso desde 2026-12 · repasar 2026-12-22)
 - [~] `A1-GRA-05` **Preposicional singular**: о + prep. (о брате); в/на + prep. de lugar (в школе, на работе); -у locativo: в саду, в лесу, на мосту, в аэропорту, на полу, в шкафу. (en curso desde 2026-09 · repasar 2026-12-22)
-- [~] `A1-GRA-06` в vs на: **на** con работа, почта, вокзал, стадион, улица, площадь, концерт, урок, этаж, север/юг, Кавказ, Урал, Кубе. (en curso desde 2026-09 · repasar 2026-12-18)
-- [~] `A1-GRA-07` **Acusativo singular**: objeto directo (inanimado = nom.; f. -у/-ю; animado m. = gen.); в/на + acus. de dirección (иду в школу). (en curso desde 2026-09 · repasar 2026-12-17)
+- [~] `A1-GRA-06` в vs на: **на** con работа, почта, вокзал, стадион, улица, площадь, концерт, урок, этаж, север/юг, Кавказ, Урал, Кубе. (en curso desde 2026-09 · repasar 2026-12-19)
+- [~] `A1-GRA-07` **Acusativo singular**: objeto directo (inanimado = nom.; f. -у/-ю; animado m. = gen.); в/на + acus. de dirección (иду в школу). (en curso desde 2026-09 · repasar 2026-12-19)
 - [~] `A1-GRA-08` **Genitivo singular**: posesión (книга брата), у меня есть / у меня нет + gen., negación (нет времени), procedencia из/с/от + gen. (en curso desde 2026-10 · repasar 2026-12-22)
 - [~] `A1-GRA-09` Números + sustantivo: 1 → nom. sg.; 2–4 → gen. sg.; 5–20 → gen. pl. con los sustantivos más frecuentes (год/года/лет, час/часа/часов, рубль/рубля/рублей). (en curso desde 2026-10 · repasar 2026-12-17)
-- [~] `A1-GRA-10` **Dativo singular**: destinatario (звонить маме), edad (Мне двадцать лет), мне нравится, мне надо/нужно/можно/нельзя, к + dat. (en curso desde 2026-10 · repasar 2026-12-18)
+- [~] `A1-GRA-10` **Dativo singular**: destinatario (звонить маме), edad (Мне двадцать лет), мне нравится, мне надо/нужно/можно/нельзя, к + dat. (en curso desde 2026-10 · repasar 2026-12-19)
 - [~] `A1-GRA-11` **Instrumental singular**: с + instr. (кофе с молоком, с другом), заниматься + instr., быть/работать + instr. de profesión (работать врачом). (en curso desde 2026-09 · repasar 2026-12-22)
 
 ### Gramática — adjetivo y pronombre
@@ -110,7 +110,7 @@ Umbral: ≥ 66 % en cada subtest; uno solo puede quedarse entre el 60 y el 66 % 
 - [~] `A1-GRA-21` Pasado: -л/-ла/-ло/-ли; irregulares шёл/шла, мог/могла, ел/ела. (en curso desde 2026-11 · repasar 2026-12-17)
 - [~] `A1-GRA-22` Futuro compuesto: буду + infinitivo imperfectivo. (en curso desde 2026-11 · repasar 2026-12-20)
 - [~] `A1-GRA-23` Aspecto (introducción): 15 pares básicos (делать/сделать, читать/прочитать, писать/написать, смотреть/посмотреть, покупать/купить, говорить/сказать…); proceso vs resultado en pasado. (en curso desde 2026-11 · repasar 2026-12-20)
-- [~] `A1-GRA-24` Verbos de movimiento I: идти/ходить, ехать/ездить en presente y pasado (Куда ты идёшь? Вчера я ходил в кино). (en curso desde 2026-12 · repasar 2026-12-17)
+- [~] `A1-GRA-24` Verbos de movimiento I: идти/ходить, ехать/ездить en presente y pasado (Куда ты идёшь? Вчера я ходил в кино). (en curso desde 2026-12 · repasar 2026-12-23)
 - [ ] `A1-GRA-25` Imperativo de uso diario: скажите, покажите, дайте, повторите, читайте, извините, подождите.
 
 ### Gramática — sintaxis y expresiones

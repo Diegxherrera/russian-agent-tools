@@ -7,7 +7,8 @@ Todo lo que queda abierto entre sesiones. El «próximo paso» del historial dic
 
 ## Prioridad
 
-- [ ] (2026-12-15) Traducir las frases 12-25 del Ej. 4 de la Урок 25 y corregirlas — [clase](clases/2026-12-15-urok-25.md)
+- [ ] (2026-12-15) Ej. 4 de la Урок 25: hechas y corregidas 12-20 (2026-12-16); faltan **21-25** (la 21 a medias) y las frases de trampas fijas 26-27 — [clase](clases/2026-12-15-urok-25.md)
+- [ ] (2026-12-17) Vocabulario que no salió en la Урок 25, en tandas de 5 (reconocer y luego producir): ре́дко, си́льный, пожа́рный, худо́жник, суперма́ркет, остано́вка, бли́зко от, нетерпели́вый, ресни́ца, щека́, по́сле, по́зже, весно́й, здесь, ще́дрый
 - [ ] (2026-12-08) Declinar de memoria мой брат / моя мама en los 6 casos hasta que salga sin fallos (2.ª ronda pendiente) — E03, E09, E10
 - [ ] (2026-12-08) Drill de la Урок 24: declinar спортзал, библиотека, больница, Россия, кафе en где / куда / по / до / рядом с, y 10 frases — [clase](clases/2026-12-08-urok-24.md)
 
