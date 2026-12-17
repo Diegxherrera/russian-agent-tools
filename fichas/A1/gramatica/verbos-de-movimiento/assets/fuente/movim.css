@@ -64,24 +64,27 @@
 .frec p{font-size:8pt;line-height:1.55;}
 .conj td{padding-top:3.6px;padding-bottom:3.6px;}
 
-/* 7. Práctica */
-.prac{list-style:none;margin:0;padding:0;}
-.prac li{display:flex;align-items:baseline;gap:6px;padding:5.2px 0;border-bottom:.5px solid var(--line);font-size:8.6pt;font-weight:500;}
-.prac li .num{flex:none;width:12px;font-weight:800;font-size:7pt;color:var(--brand);}
-.prac li .ru{flex:1;min-width:0;}
-.prac li .tag{flex:none;font-size:6pt;color:var(--ink-muted);}
-.gap{display:inline-block;width:62px;border-bottom:.8px solid var(--ink);margin:0 2px;vertical-align:-1px;}
-.sol{margin:0 0 2px;transform:rotate(180deg);text-align:center;font-size:6.4pt;color:var(--ink-muted);word-spacing:1px;}
+.trampas li{padding:2.6px 0;}
+.frec p{line-height:1.9;}
+
+/* Páginas 1 y 2: espaciado */
 .elige td{padding-top:8.6px;padding-bottom:8.6px;}
-.frec p{line-height:1.78;}
 .frec h4{margin-bottom:3px;}
 .conj td{padding-top:5.4px;padding-bottom:5.4px;}
 .page:nth-of-type(2) .ojos2{margin-top:4.5mm !important;}
 .page:nth-of-type(2) .sec+.sec,.page:nth-of-type(2) .ojos2+.sec{margin-top:4.5mm;}
-.prac li{padding:6.6px 0;font-size:8.8pt;}
-.escribe p{margin:0 0 2.6mm;}
-.escribe .es{display:block;font-size:6.8pt;color:var(--ink-muted);margin-bottom:5.5mm;}
-.escribe .ln{display:block;border-bottom:.7px solid var(--line-strong);}
-.prac li{padding:7.8px 0;}
-.trampas li{padding:2.6px 0;}
-.frec p{line-height:1.9;}
+
+/* Páginas 3 y 4 con más aire */
+.page.airy .trans li{padding:8.6px 0;font-size:8.4pt;}
+.page.airy .trans li .es{font-size:6.6pt;}
+.page.airy .trans h4{margin-bottom:3.5px;}
+.page.airy .frases li{padding:10.5px 0;}
+.page.airy .pfx td{padding-top:12px;padding-bottom:12px;}
+.page.airy .pfx td.p{font-size:8.8pt;}
+.page.airy .pfx td.e{font-size:8.1pt;}
+.page.airy .pfx td.s{font-size:7pt;}
+.page.airy .sec+.sec,.page.airy .ojo+.sec{margin-top:6mm;}
+.page.airy .ojo{margin-top:6mm !important;}
+.page.airy .ojo .ex{font-size:8.4pt;}
+.page.airy .trampas{margin-top:5mm;}
+.page.airy .trampas li{padding:8px 0;}

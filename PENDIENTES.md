@@ -14,7 +14,6 @@ Todo lo que queda abierto entre sesiones. El «próximo paso» del historial dic
 
 ## Ejercicios abiertos
 
-- [ ] (2026-12-17) Verbos de movimiento, fase 1 (con la tabla): página 4 de la ficha, 10 huecos y 3 frases sobre ti. Después, otro día, el drill sin tabla de идти́ / ходи́ть — [ficha](fichas/A1/gramatica/verbos-de-movimiento/ficha.md)
 - [ ] (2026-12-16) Repensar la estructura del bloque «¿Qué hay en la frase?» (disparadores) de la chuleta de casos y volver a meterlo — [prompt](recursos/prompts/chuleta-casos-a5.md)
 
 - [ ] (2026-12-16) Traducir la mini lectura «El móvil en ruso» (14 frases, 3 tandas) y corregirla — [ficha](fichas/A2/lectura/movil-en-ruso.md)
@@ -53,4 +52,5 @@ Todo lo que queda abierto entre sesiones. El «próximo paso» del historial dic
 
 ## Hecho
 
+- [x] (2026-12-17 → 2026-12-17) Verbos de movimiento, fase 1: página 4 de práctica de la ficha. Descartada: Diego quitó la práctica de la ficha.
 - [x] (2026-12-15 → 2026-12-15) Corregir los ejercicios 1-3 y las frases 1-11 de la Урок 25
