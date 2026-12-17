@@ -151,6 +151,8 @@ Resumen escrito el 2026-12-15 a partir de las sesiones con el agente anteriores 
 - **Dudas sueltas de chat:** «En casa de alguien» con у / к / от (guardado en [tablas](recursos/tablas-gramaticales.md), sección 8). Produce bien «Я у Со́нии, да?»; quedan por practicar «voy» y «vengo». Бра́та нет до́ма ≠ У бра́та нет до́ма.
 - **Sesión de tarde (14:41-15:24, en curso):** plan de 2 h. **Bloque 1** (идти / ходить + acusativo del destino, con tabla): 2/5 → retry 4,5/5; las trampas fijas *ка́ждую суббо́ту / неде́лю* salen en el retry. Diego describe su método: memoriza escribiendo con la tabla delante y después la deja (anotado en `METODO.md` como fase 1 / fase 2). **Bloque 2** (vocabulario de la Урок 25 en 3 tandas, reconocer → producir): 4/5, 3/5, 5/7 y 4/7; flojas по́зже y худо́жник. **Bloque 3** (frases 21-23 con lista de palabras): estructura bien (по́сле рабо́ты, от… до…, у вас ресни́ца); fallos de caso de lugar (E13, E44), transporte (E43), после por по́зже (E46). Pidió valoración: gramática por encima de lo esperable; huecos ≈ 100 %, producción libre 50-60 %; el freno principal es el vocabulario. Decide hacer flashcards en el chat, no en BoostRussian.
 - **Errores frecuentes (tarde):** идти para costumbre (E02) · acusativo femenino sin -у: в библиотек (E45) · на щеку por на щеке́ (E13) · в машины por на маши́не (E43) · под глаз por под гла́зом (E44).
+- **Flashcards (15:30):** montadas [35 tarjetas en 7 tandas](fichas/A1/vocabulario/flashcards-urok-25.md) para preparar la siguiente урок: flojas de hoy, personas, ciudad, cuándo y dónde, palabras de las frases 24-25, trampas fijas y caso de lugar. Sin hacer todavía. 8 entradas nuevas en `vocabulario/A1.md`.
+- **Próximo paso (flashcards):** tanda 1 y apuntar el resultado en la ficha.
 
 ---
 

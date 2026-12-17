@@ -7,7 +7,7 @@ Todo lo que queda abierto entre sesiones. El «próximo paso» del historial dic
 
 ## Prioridad
 
-- [ ] (2026-12-17) **Flashcards diarias en el chat, 15 min**, sacadas de `vocabulario/` y de las palabras flojas de esta lista (empezar por las de la Урок 25)
+- [ ] (2026-12-17) **Flashcards diarias en el chat, 15 min**, sacadas de `vocabulario/` y de las palabras flojas de esta lista (empezar por las de la Урок 25) · montadas el 2026-12-17: 7 tandas de 5, sin hacer — [ficha](fichas/A1/vocabulario/flashcards-urok-25.md)
 
 - [ ] (2026-12-15) Ej. 4 de la Урок 25: hechas y corregidas 12-20 (2026-12-16); hechas 21-23 (2026-12-17); faltan **24-25** y las frases de trampas fijas 26-27 — [clase](clases/2026-12-15-urok-25.md)
 - [ ] (2026-12-17) Vocabulario que no salió en la Урок 25, en tandas de 5 (reconocer y luego producir): ре́дко, си́льный, пожа́рный, худо́жник, суперма́ркет, остано́вка, бли́зко от, нетерпели́вый, ресни́ца, щека́, по́сле, по́зже, весно́й, здесь, ще́дрый · **2026-12-17:** hechas 3 tandas en chat (reconocer → producir). Siguen flojas: **по́зже**, **худо́жник** (copiada 2 veces), **си́льный** (ortografía), **по́сле** + genitivo.
