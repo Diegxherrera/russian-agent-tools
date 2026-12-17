@@ -13,7 +13,7 @@ assets: [assets/verbos-a1-a2.pdf, assets/fuente/]
 
 **208 verbos** (79 de A1, 122 de A2 y 7 de B1 que ya han salido en clase). **155 ya los has visto**; **53 son nuevos** (la columna «Visto» vacía; están juntos al final).
 
-- **PDF:** [assets/verbos-a1-a2.pdf](assets/verbos-a1-a2.pdf) (A4, 4 páginas = 2 hojas a doble cara; los nuevos llevan la etiqueta roja «nuevo»).
+- **PDF:** [assets/verbos-a1-a2.pdf](assets/verbos-a1-a2.pdf) (A4, 4 páginas = 2 hojas a doble cara). Versión corta para imprimir: solo el verbo (imperfectivo; en movimiento, la pareja «ahora / costumbre»), significado, régimen y nivel. La pareja perfectiva y la columna «Visto» están en las tablas de abajo.
 
 ## Cómo leerla
 
