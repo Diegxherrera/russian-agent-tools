@@ -21,13 +21,16 @@ Lo que ha funcionado y lo que no en las sesiones desde septiembre de 2026. Cualq
 6. **Plantillas reutilizables** con hueco y un banco de palabras que rota cada día.
 7. **Canciones como gancho.** Explicar el tema y las frases que él trae (nunca reproducir letras). Sirven para cazar casos y vocabulario.
 8. **Bloques cortos con un objetivo claro**, en tablas que pueda copiar a mano en la libreta.
+9. **Su forma de memorizar: primero con la tabla, luego sin ella** (lo explicó el 2026-12-17). Mira la tabla y escribe frases con ella delante; escribiendo se le queda, y después ya no la necesita. Por eso cada tema nuevo va en dos fases:
+   - **Fase 1, con tabla (aprender):** se le da la tabla y produce mirándola. Se corrige, pero no cuenta para la regla de dominio. No se le quita la tabla ni se le riñe por usarla.
+   - **Fase 2, sin tabla (comprobar):** en otra sesión, días después. Esta es la que cuenta para `OBJETIVOS.md`.
 
 ## Lo que no funciona
 
 - **Listas largas en frío**: con 20 palabras de golpe recuerda 4. Mejor tandas de 5.
 - **Mezclar dos cosas nuevas a la vez** (p. ej. conjugación nueva + caso nuevo): falla las dos. Se separan.
 - **Usar en un drill verbos que aún no ha estudiado**: los pide fuera, con razón.
-- **Ver la tabla mientras contesta**: el acierto no cuenta como dominio. Marcar «mirada» y repetir sin tabla.
+- **Contar como dominio lo hecho con la tabla delante**: es fase 1 (aprender), no prueba de que lo sepa. Anotarlo como «con tabla» y repetirlo en fase 2, sin tabla, otro día.
 - **Sesiones maratón seguidas de 4-11 días sin estudiar**: es lo que más retención le cuesta.
 
 ## Ritmo y formato
