@@ -29,7 +29,7 @@ if [ -d "$REPO/.git" ]; then git -C "$REPO" pull --ff-only; else gh repo clone D
 1. `AGENTS.md` del repo (reglas, tipografía rusa, regla de dominio).
 2. `METODO.md`: cómo hay que enseñar y corregir a Diego.
 3. Últimas 5 entradas de `HISTORIAL_TAREAS.md` para saber dónde se quedó.
-4. `ERRORES.md`: filas en estado `activo` (y `vigilando` si la sesión es de repaso).
+4. `ERRORES.md`: filas en estado `activo` (y `vigilando` si la sesión es de repaso) y la sección **Trampas fijas**, que se cuela en cualquier práctica (drills, traducciones, rondas mixtas), aunque la sesión sea de otro tema.
 5. `PENDIENTES.md`: sección «Prioridad» y lo más antiguo sin cerrar.
 6. `OBJETIVOS.md`: objetivos `[~]` con fecha de **repasar** igual o anterior a hoy (`grep -n 'repasar' OBJETIVOS.md`).
 

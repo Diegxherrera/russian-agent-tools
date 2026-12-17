@@ -7,6 +7,15 @@ Errores recurrentes de Diego, acumulados entre sesiones. Es la memoria de fallos
 **Estados:** `activo` (salió en los últimos 14 días) · `vigilando` (no sale desde hace 14 días; repasar de vez en cuando) · `superado` (3 sesiones seguidas sin aparecer donde podía aparecer).
 **Reglas:** un error nuevo entra con `veces: 1`. Si un error `superado` vuelve, pasa a `activo` y se anota la recaída. Nunca se borran filas.
 
+## Trampas fijas
+
+Diego pidió (2026-12-17) que estas entren **en toda práctica que pueda incluirlas**, aunque su estado no sea `activo` y aunque el tema de la ficha sea otro. Solo salen de aquí cuando él lo diga.
+
+| ID | Qué meter | Ejemplos para rotar |
+|---|---|---|
+| E39 | Expresión de tiempo en acusativo sin preposición, sobre todo con femeninos | ка́ждую неде́лю · ка́ждую суббо́ту · всю ночь · одну́ мину́ту; contraste: на э́той неде́ле (preposicional) |
+| E40 | Objeto directo masculino: inanimado sin cambio, animado en -а / -я | Я ви́жу парк / бра́та · Я люблю́ го́род / дру́га · Я зна́ю э́тот музе́й / э́того учи́теля |
+
 | ID | Error | Mal → Bien | Tipo | Objetivo | Veces | Primera | Última | Estado |
 |---|---|---|---|---|---|---|---|---|
 | E01 | Falta la coma antes de чем, что, потому что, но, а, зато, пожалуйста | жарче чем там → жа́рче**,** чем там | ortografía | A1-GRA-26 | 15+ | 2026-09 | 2026-12-15 | activo |
@@ -47,6 +56,8 @@ Errores recurrentes de Diego, acumulados entre sesiones. Es la memoria de fallos
 | E36 | Nombres propios mal transcritos | мариа · Жуан · Алехандро → Мари́**я** · **Х**уа́н · Алекса́ндр | ortografía | A0-LEX-03 | 4 | 2026-09 | 2026-09 | vigilando |
 | E37 | и en lugar de а al contrastar o cambiar de persona | бабушка старая и мама молодая → ба́бушка ста́рая**, а** ма́ма молода́я | léxico | A1-GRA-26 | 4 | 2026-09 | 2026-09 | vigilando |
 | E38 | Preposicional de los femeninos en -я | на этой недели → на э́той неде́л**е** | caso | A1-GRA-05 | 1 | 2026-09 | 2026-09 | vigilando |
+| E39 | Acusativo de tiempo (frecuencia o duración sin preposición) con los femeninos | каждая неделя → ка́жд**ую** неде́л**ю** · вся ночь → вс**ю** ночь | caso | A1-GRA-07 | 1 | 2026-12-17 | 2026-12-17 | activo |
+| E40 | Acusativo masculino: cosa = igual que el nominativo; persona o animal = -а / -я (no lo recuerda) | Я вижу парка · Я вижу брат → Я ви́жу парк · Я ви́жу бра́т**а** | caso | A1-GRA-07 | 1 | 2026-12-17 | 2026-12-17 | activo |
 
 ## Recaídas
 

@@ -16,7 +16,7 @@ Necesitas **nivel**, **tipo** y **tema u objetivos**. Si falta algo:
 
 1. Los objetivos elegidos en `OBJETIVOS.md` (y los del nivel anterior que sean prerrequisito).
 2. La plantilla `plantillas/<tipo>.md` — su estructura es obligatoria.
-3. `ERRORES.md`: los errores `activo` relacionados con el tema son ítems de repaso obligatorios (al menos 20 % de la ficha); si sobra sitio, algún `vigilando`. Mira también las últimas 5 entradas de `HISTORIAL_TAREAS.md` para no repetir frases de fichas recientes.
+3. `ERRORES.md`: los errores `activo` relacionados con el tema son ítems de repaso obligatorios (al menos 20 % de la ficha); si sobra sitio, algún `vigilando`. Las **Trampas fijas** entran siempre que el tipo de ficha lo permita, aunque el tema sea otro (al menos un ítem de cada una). Mira también las últimas 5 entradas de `HISTORIAL_TAREAS.md` para no repetir frases de fichas recientes.
 4. `METODO.md` (reconocer antes de producir, rondas mixtas con vocabulario antiguo, sin verbos que no haya estudiado) y `vocabulario/<NIVEL>.md` para usar solo léxico que ya conoce o glosarlo.
 5. Para formas flexivas, `recursos/tablas-gramaticales.md`.
 
