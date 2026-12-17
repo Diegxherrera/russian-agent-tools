@@ -97,7 +97,7 @@ Umbral: ≥ 66 % en cada subtest; uno solo puede quedarse entre el 60 y el 66 % 
 
 ### Gramática — adjetivo y pronombre
 - [~] `A1-GRA-12` Pronombres personales en nominativo, acusativo, genitivo (у меня/тебя/него…) y dativo. (en curso desde 2026-10 · repasar 2026-12-22)
-- [~] `A1-GRA-13` Posesivos мой, твой, наш, ваш (concordancia) y invariables его, её, их. (en curso desde 2026-09 · repasar 2026-12-20)
+- [~] `A1-GRA-13` Posesivos мой, твой, наш, ваш (concordancia) y invariables его, её, их. (en curso desde 2026-09 · repasar 2026-12-21)
 - [~] `A1-GRA-14` Это (presentativo: Это книга) vs этот/эта/это/эти (demostrativo). (en curso desde 2026-11 · repasar 2026-12-24)
 - [~] `A1-GRA-15` Adjetivo en nominativo sg./pl.: duro (новый), blando (синий), tónico (большой), con regla de las 7 (русский, хороший). (en curso desde 2026-11 · repasar 2026-12-18)
 - [~] `A1-GRA-16` Interrogativos: кто, что, где, куда, откуда, когда, как, какой, чей, сколько, почему, зачем. (en curso desde 2026-11 · repasar 2026-12-22)

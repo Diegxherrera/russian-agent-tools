@@ -161,6 +161,20 @@ Resumen escrito el 2026-12-15 a partir de las sesiones con el agente anteriores 
 - **Otros del día:** Diego guarda la estructura идти́ к + dativo con свой (*она́ идёт к свое́й подру́ге*) y la palabra доро́га (по доро́ге).
 - **Próximo paso (actualizado):** мой брат / моя мама con las frases ancla; drill de **свой** (es ya el error más repetido de la semana) dentro de la estructura идти́ / е́хать к + dativo; flashcards.
 
+
+#### 2026-12-18 (viernes)
+
+- **Duración:** 10 min (00:18-00:28)
+- **Tipo:** gramatica
+- **Objetivos:** A1-GRA-13, A1-GRA-07, A1-GRA-05, A1-GRA-11
+- **Fichas:** —
+- **Resultado:** acusativo femenino 5/5 · preposicional 5/5 en terminaciones, 3/5 en la preposición · ronda mezclada о / с 1/4
+- **Hecho:** Drill corto sin tabla, un caso cada vez: (1) acusativo femenino con la regla «el sustantivo rima con мою́: -у / -ю»; (2) preposicional con о (о моём бра́те, о мое́й ма́ме, о моём го́роде); (3) mezcla de говори́ть / гуля́ть с + instrumental y ду́мать / говори́ть о + preposicional.
+- **Errores frecuentes:** «говорю с моём друге» → «говорю о моём друге» (la preposición decide el caso) · «о мою маме» → «о мое́й ма́ме» (E49) · «гулю» → «гуля́ю» (E23) · тётя / дя́дя cruzadas.
+- **Vocabulario nuevo:** —
+- **Notas:** Por separado, los dos casos salen bien; al mezclarlos, se contaminan. Hecho a medianoche, ya cansado.
+- **Próximo paso:** Ronda mezclada de о / с / acusativo con las frases ancla, sin tabla, al principio de la sesión, no al final.
+
 ---
 
 ## 2027

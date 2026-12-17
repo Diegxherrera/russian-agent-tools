@@ -40,7 +40,7 @@ Diego pidió (2026-12-17) que estas entren **en toda práctica que pueda incluir
 | E20 | Parte del día para las 23:00 | одиннадцать часов ночи → одиннадцать часо́в **ве́чера** | léxico | A1-GRA-27 | 3 | 2026-10 | 2026-12-17 | activo |
 | E21 | Horas: в половине, без четверти + número normal, nunca в + сейчас | в половина восьмого · в без четверти восемь → в полови́не восьмо́го · без че́тверти во́семь | caso | A1-GRA-27 | 11 | 2026-10 | 2026-12-17 | activo |
 | E22 | Plurales irregulares en -ья y учителя | сынья · учетля · кроватя → сыновья́ · учителя́ · крова́ти | ortografía | A1-GRA-03 | 7 | 2026-10 | 2026-12-01 | vigilando |
-| E23 | Verbo sin conjugar o mal conjugado | Я любить · Я виду · он работаешь → Я люблю́ · Я ви́жу · он рабо́тает | conjugacion | A1-GRA-18 | 7 | 2026-10-30 | 2026-12-16 | activo |
+| E23 | Verbo sin conjugar o mal conjugado | Я любить · Я виду · он работаешь → Я люблю́ · Я ви́жу · он рабо́тает | conjugacion | A1-GRA-18 | 8 | 2026-10-30 | 2026-12-18 | activo |
 | E24 | Instrumental de profesión que se declina como adjetivo | полицейском · пожарном → полице́йским · пожа́рным | caso | A1-GRA-11 | 3 | 2026-11-22 | 2026-12-16 | activo |
 | E25 | Pares de vocabulario que se cruzan | рот ↔ губы · официант ↔ продавец · длинные ↔ короткие | léxico | A1-LEX-01 | 5 | 2026-10-26 | 2026-11-26 | vigilando |
 | E26 | «Todos los lunes» con все | все понедельники → ка́ждый понеде́льник / по понеде́льникам | léxico | A2-GRA-32 | 1 | 2026-12-15 | 2026-12-15 | activo |
@@ -66,7 +66,7 @@ Diego pidió (2026-12-17) que estas entren **en toda práctica que pueda incluir
 | E46 | после sin sustantivo para «más tarde / después» | После, я… → По́зже я… · Пото́м я… | léxico | — | 2 | 2026-12-17 | 2026-12-17 | activo |
 | E47 | э́тот / э́та / э́то no concuerda con el género ruso (se guía por el español o el oído) | э́то го́род · э́тот метро́ · э́та кафе́ → э́тот го́род · э́то метро́ · э́то кафе́ | concordancia | A1-GRA-14 | 3 | 2026-12-17 | 2026-12-17 | activo |
 | E48 | Dativo de edad con el pronombre duplicado (calco de «a mi madre le…») | Мое́й ма́ме ей 44 го́да → Мое́й ма́ме 44 го́да | caso | A1-GRA-10 | 6 | 2026-12-17 | 2026-12-17 | activo |
-| E49 | Acusativo y preposicional del posesivo + sustantivo mezclados con dativo e instrumental | вижу мою маме · о моём братом · о моим брата → ви́жу мою́ ма́му · о моём бра́те | caso | A1-GRA-13 | 4 | 2026-12-17 | 2026-12-17 | activo |
+| E49 | Acusativo y preposicional del posesivo + sustantivo mezclados con dativo e instrumental | вижу мою маме · о моём братом · о моим брата → ви́жу мою́ ма́му · о моём бра́те | caso | A1-GRA-13 | 7 | 2026-12-17 | 2026-12-18 | activo |
 | E50 | -ться (infinitivo) en lugar de -тся (3.ª persona) | он садиться · он ложиться → он сади́тся · он ложи́тся | ortografía | A1-GRA-20 | 2 | 2026-12-17 | 2026-12-17 | activo |
 | E51 | встаю escrito «встяю» | я встяю → я встаю́ | ortografía | A1-GRA-20 | 2 | 2026-11-28 | 2026-12-17 | activo |
 | E43 | нет como «¿no?» al final de la frase | Я у Сонии нет? · У нас война до 2027 нет? → …**, да?** / **, пра́вда?** | léxico | — | 2 | 2026-12-16 | 2026-12-17 | activo |
