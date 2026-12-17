@@ -19,8 +19,8 @@ assets: [assets/verbos-de-movimiento.pdf, assets/fuente/]
 2. **La palabra que lo decide:** сейча́с, ча́сто, ка́ждый день, вчера́, за́втра… y qué verbo piden. Recuadros «Ojo»: ходи́л = был; пошёл ≠ ходи́л.
 3. **Conjugación** de идти́, ходи́ть, пойти́, е́хать, е́здить y пое́хать (я, ты, они́ y pasado).
 4. **Transporte:** на + preposicional (на авто́бусе, на метро́…), пешко́м, avión (лете́ть / лета́ть, A2); destino en acusativo y origen en genitivo. Recuadro «Ojo»: con movimiento, el destino no lleva -е (E41).
-5. **Frases para moverte:** Как дое́хать до…?, Вы выхо́дите на сле́дующей?, переса́дка…
-6. **Con prefijo (A2)**, en la página 4: прийти́ / прие́хать, уйти́ / уе́хать, вы́йти / вы́ехать, войти́ / въе́хать, дойти́ / дое́хать до, перейти́ / перее́хать, сходи́ть / съе́здить.
+5. **Frases para moverte:** Как е́хать в центр?, Вы выхо́дите на сле́дующей?, переса́дка…
+6. **Con prefijo (A2)**, en la página 4: прийти́ / прие́хать, уйти́ / уе́хать, вы́йти / вы́ехать, войти́ / въе́хать, y la conjugación de прийти́, уйти́, вы́йти y прие́хать (приду́, пришёл…). Solo hasta el A2: los demás prefijos son del B1.
 7. **Mis trampas:** E02, E41, E42, E39 y E23.
 
 ## Regenerar el PDF
