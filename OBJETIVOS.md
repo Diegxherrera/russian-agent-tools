@@ -91,14 +91,14 @@ Umbral: ≥ 66 % en cada subtest; uno solo puede quedarse entre el 60 y el 66 % 
 - [~] `A1-GRA-06` в vs на: **на** con работа, почта, вокзал, стадион, улица, площадь, концерт, урок, этаж, север/юг, Кавказ, Урал, Кубе. (en curso desde 2026-09 · repasar 2026-12-19)
 - [~] `A1-GRA-07` **Acusativo singular**: objeto directo (inanimado = nom.; f. -у/-ю; animado m. = gen.); в/на + acus. de dirección (иду в школу). (en curso desde 2026-09 · repasar 2026-12-19)
 - [~] `A1-GRA-08` **Genitivo singular**: posesión (книга брата), у меня есть / у меня нет + gen., negación (нет времени), procedencia из/с/от + gen. (en curso desde 2026-10 · repasar 2026-12-22)
-- [~] `A1-GRA-09` Números + sustantivo: 1 → nom. sg.; 2–4 → gen. sg.; 5–20 → gen. pl. con los sustantivos más frecuentes (год/года/лет, час/часа/часов, рубль/рубля/рублей). (en curso desde 2026-10 · repasar 2026-12-17)
-- [~] `A1-GRA-10` **Dativo singular**: destinatario (звонить маме), edad (Мне двадцать лет), мне нравится, мне надо/нужно/можно/нельзя, к + dat. (en curso desde 2026-10 · repasar 2026-12-19)
+- [~] `A1-GRA-09` Números + sustantivo: 1 → nom. sg.; 2–4 → gen. sg.; 5–20 → gen. pl. con los sustantivos más frecuentes (год/года/лет, час/часа/часов, рубль/рубля/рублей). (en curso desde 2026-10 · repasar 2026-12-20)
+- [~] `A1-GRA-10` **Dativo singular**: destinatario (звонить маме), edad (Мне двадцать лет), мне нравится, мне надо/нужно/можно/нельзя, к + dat. (en curso desde 2026-10 · repasar 2026-12-20)
 - [~] `A1-GRA-11` **Instrumental singular**: с + instr. (кофе с молоком, с другом), заниматься + instr., быть/работать + instr. de profesión (работать врачом). (en curso desde 2026-09 · repasar 2026-12-22)
 
 ### Gramática — adjetivo y pronombre
 - [~] `A1-GRA-12` Pronombres personales en nominativo, acusativo, genitivo (у меня/тебя/него…) y dativo. (en curso desde 2026-10 · repasar 2026-12-22)
-- [~] `A1-GRA-13` Posesivos мой, твой, наш, ваш (concordancia) y invariables его, её, их. (en curso desde 2026-09 · repasar 2026-12-17)
-- [~] `A1-GRA-14` Это (presentativo: Это книга) vs этот/эта/это/эти (demostrativo). (en curso desde 2026-11 · repasar 2026-12-22)
+- [~] `A1-GRA-13` Posesivos мой, твой, наш, ваш (concordancia) y invariables его, её, их. (en curso desde 2026-09 · repasar 2026-12-20)
+- [~] `A1-GRA-14` Это (presentativo: Это книга) vs этот/эта/это/эти (demostrativo). (en curso desde 2026-11 · repasar 2026-12-24)
 - [~] `A1-GRA-15` Adjetivo en nominativo sg./pl.: duro (новый), blando (синий), tónico (большой), con regla de las 7 (русский, хороший). (en curso desde 2026-11 · repasar 2026-12-18)
 - [~] `A1-GRA-16` Interrogativos: кто, что, где, куда, откуда, когда, как, какой, чей, сколько, почему, зачем. (en curso desde 2026-11 · repasar 2026-12-22)
 
@@ -114,7 +114,7 @@ Umbral: ≥ 66 % en cada subtest; uno solo puede quedarse entre el 60 y el 66 % 
 - [ ] `A1-GRA-25` Imperativo de uso diario: скажите, покажите, дайте, повторите, читайте, извините, подождите.
 
 ### Gramática — sintaxis y expresiones
-- [~] `A1-GRA-26` Conjunciones: и, а, но, или, потому что, поэтому; subordinadas con что, где, куда, когда (Я знаю, что…). (en curso desde 2026-11 · repasar 2026-12-17)
+- [~] `A1-GRA-26` Conjunciones: и, а, но, или, потому что, поэтому; subordinadas con что, где, куда, когда (Я знаю, что…). (en curso desde 2026-11 · repasar 2026-12-20)
 - [~] `A1-GRA-27` Hora: Который час? / Сколько времени? Сейчас три часа. В котором часу? — В пять часов. (en curso desde 2026-09 · repasar 2026-12-20)
 - [~] `A1-GRA-28` Fecha y tiempo: días (в понедельник — acus.), meses (в январе — prep.), partes del día (утром, днём, вечером, ночью), сегодня/вчера/завтра. (en curso desde 2026-10 · repasar 2026-12-19)
 - [~] `A1-GRA-29` Numerales cardinales 0–1 000 (nom.) y ordinales 1–31 (nom.). (en curso desde 2026-10 · repasar 2026-12-19)
