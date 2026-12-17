@@ -34,7 +34,7 @@ Diego pidió (2026-12-17) que estas entren **en toda práctica que pueda incluir
 | E14 | Días: во / в y acusativo de los femeninos | в вторник · во понедельник · в пятница → во вто́рник · в понеде́льник · в пя́тницу | caso | A1-GRA-28 | 4 | 2026-10-27 | 2026-10-27 | vigilando |
 | E15 | Idiomas con -ий en lugar de -и | по-русский → по-ру́сски | ortografía | A1-LEX-01 | 3 | 2026-11-02 | 2026-11-10 | vigilando |
 | E16 | старый / маленький para hermanos | моя старая сестра · мой маленький брат → моя́ **ста́ршая** сестра́ · мой **мла́дший** брат | léxico | A1-LEX-01 | 2 | 2026-11-22 | 2026-12-03 | activo |
-| E17 | его / её en lugar de свой cuando el dueño es el sujeto | живёт в городе с её мамой → живёт в го́роде **со свое́й** ма́мой | caso | A2-GRA-08 | 4 | 2026-09 | 2026-12-01 | vigilando |
+| E17 | его / её en lugar de свой cuando el dueño es el sujeto | живёт в городе с её мамой → живёт в го́роде **со свое́й** ма́мой | caso | A2-GRA-08 | 5 | 2026-09 | 2026-12-17 | activo |
 | E18 | El adjetivo no concuerda con un sustantivo femenino | Моя мама щедрый → Моя́ ма́ма **ще́драя** | concordancia | A1-GRA-15 | 2 | 2026-11-26 | 2026-11-26 | vigilando |
 | E19 | время / час, y genitivo de время | нет время → нет **вре́мени** · «hora» = **час** | léxico | A1-LEX-08 | 3 | 2026-11-26 | 2026-12-01 | vigilando |
 | E20 | Parte del día para las 23:00 | одиннадцать часов ночи → одиннадцать часо́в **ве́чера** | léxico | A1-GRA-27 | 2 | 2026-10 | 2026-12-01 | vigilando |
