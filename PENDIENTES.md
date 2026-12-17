@@ -18,6 +18,8 @@ Todo lo que queda abierto entre sesiones. El «próximo paso» del historial dic
 
 ## Ejercicios abiertos
 
+- [ ] (2026-12-17) Урок 26, Ej. 5: mandar foto del mapa de la ciudad para corregir las respuestas — [clase](clases/2026-12-17-urok-26.md)
+
 - [ ] (2026-12-17) **Estructura guardada por Diego para practicar:** идти́ / ходи́ть **к** + dativo = «ir a casa de alguien» (*Сейча́с она́ идёт к свое́й подру́ге домо́й* · *Я ча́сто хожу́ к нему́*), con **свой** cuando el dueño es el sujeto. Hacer 8-10 frases variando persona, verbo (ahora / costumbre) y si es свой o его / её
 
 - [ ] (2026-12-16) Repensar la estructura del bloque «¿Qué hay en la frase?» (disparadores) de la chuleta de casos y volver a meterlo — [prompt](recursos/prompts/chuleta-casos-a5.md)

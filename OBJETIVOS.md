@@ -110,7 +110,7 @@ Umbral: ≥ 66 % en cada subtest; uno solo puede quedarse entre el 60 y el 66 % 
 - [~] `A1-GRA-21` Pasado: -л/-ла/-ло/-ли; irregulares шёл/шла, мог/могла, ел/ела. (en curso desde 2026-11 · repasar 2026-12-17)
 - [~] `A1-GRA-22` Futuro compuesto: буду + infinitivo imperfectivo. (en curso desde 2026-11 · repasar 2026-12-20)
 - [~] `A1-GRA-23` Aspecto (introducción): 15 pares básicos (делать/сделать, читать/прочитать, писать/написать, смотреть/посмотреть, покупать/купить, говорить/сказать…); proceso vs resultado en pasado. (en curso desde 2026-11 · repasar 2026-12-20)
-- [~] `A1-GRA-24` Verbos de movimiento I: идти/ходить, ехать/ездить en presente y pasado (Куда ты идёшь? Вчера я ходил в кино). (en curso desde 2026-12 · repasar 2026-12-19)
+- [~] `A1-GRA-24` Verbos de movimiento I: идти/ходить, ехать/ездить en presente y pasado (Куда ты идёшь? Вчера я ходил в кино). (en curso desde 2026-12 · repasar 2026-12-24)
 - [ ] `A1-GRA-25` Imperativo de uso diario: скажите, покажите, дайте, повторите, читайте, извините, подождите.
 
 ### Gramática — sintaxis y expresiones
@@ -127,7 +127,7 @@ Umbral: ≥ 66 % en cada subtest; uno solo puede quedarse entre el 60 y el 66 % 
 - [~] `A1-LEX-04` Comida y bebida: 60 alimentos, restaurante/кафе, pedir y pagar. (en curso desde 2026-09 · repasar 2027-01-08)
 - [ ] `A1-LEX-05` Compras: tiendas, precios (Сколько стоит?), ropa y colores.
 - [ ] `A1-LEX-06` Tiempo libre: deportes, hobbies, música, cine (играть в + acus. / на + prep.).
-- [~] `A1-LEX-07` Transporte: метро, автобус, такси, поезд; ехать на + prep. (en curso desde 2026-12 · repasar 2026-12-17)
+- [~] `A1-LEX-07` Transporte: метро, автобус, такси, поезд; ехать на + prep. (en curso desde 2026-12 · repasar 2026-12-24)
 - [~] `A1-LEX-08` Calendario, hora, tiempo meteorológico básico (тепло, холодно, идёт дождь/снег). (en curso desde 2026-10 · repasar 2026-12-19)
 - [ ] `A1-LEX-09` Cuerpo y salud elemental: болит голова, у меня температура.
 - [~] `A1-LEX-10` Fórmulas de comunicación: pedir repetir, no entender, dar las gracias, disculparse. (en curso desde 2026-11 · repasar 2026-12-19)
@@ -170,7 +170,7 @@ Umbral: ≥ 66 % en cada subtest; uno solo puede quedarse entre el 60 y el 66 % 
 - [ ] `A2-GRA-05` Adjetivo en todos los casos sg. y pl. (duro, blando, mixto).
 - [~] `A2-GRA-06` Pronombres personales en todos los casos + **н-** tras preposición (к нему, с ней, у них, о нём). (en curso desde 2026-12 · repasar 2026-12-22)
 - [~] `A2-GRA-07` Declinación de мой/твой/свой, наш/ваш, этот/тот, весь, чей, какой, который. (en curso desde 2026-11 · repasar 2026-12-20)
-- [~] `A2-GRA-08` **Свой** vs его/её/их: Он взял свою книгу ≠ Он взял его книгу. (en curso desde 2026-11 · repasar 2026-12-17)
+- [~] `A2-GRA-08` **Свой** vs его/её/их: Он взял свою книгу ≠ Он взял его книгу. (en curso desde 2026-11 · repasar 2026-12-20)
 - [ ] `A2-GRA-09` Себя en todos los casos (думать о себе, взять с собой). *(Anticipo: el estándar lo sitúa en el B1.)*
 - [ ] `A2-GRA-10` Numerales + adjetivo + sustantivo: два новых стола, две новые (новых) книги, пять новых книг. *(Con adjetivo, anticipo del B1.)*
 - [ ] `A2-GRA-11` Ordinales y fechas: Какое сегодня число? — Девятое декабря. Когда? — Девятого декабря. Años: в 2026 году (в две тысячи двадцать шестом году), годы рождения.

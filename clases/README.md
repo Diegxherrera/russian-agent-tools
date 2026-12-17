@@ -28,5 +28,6 @@ El temario real lo marca la profesora en clase. Aquí va **un archivo por clase*
 | 22 | 2026-12-01 | О + preposicional, dativo con к y по | [2026-12-01-urok-22](2026-12-01-urok-22.md) |
 | 24 | 2026-12-08 | En la ciudad: lugares, transporte, verbos de movimiento, pedir el camino | [2026-12-08-urok-24](2026-12-08-urok-24.md) |
 | 25 | 2026-12-15 | Preposiciones y casos | [2026-12-15-urok-25](2026-12-15-urok-25.md) |
+| 26 | 2026-12-17 | Verbos de movimiento (идти / ходить, ехать / ездить), на / в con transporte, preposiciones, да́льше / бли́же всего́ | [2026-12-17-urok-26](2026-12-17-urok-26.md) |
 
 Las lecciones 12, 13, 18, 21 y 23 no se trajeron a las sesiones con el agente.

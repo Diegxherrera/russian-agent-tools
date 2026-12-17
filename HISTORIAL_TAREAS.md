@@ -155,6 +155,9 @@ Resumen escrito el 2026-12-15 a partir de las sesiones con el agente anteriores 
 - **Próximo paso:** Empezar por мой брат / моя мама con las 5 frases ancla (ви́жу мою́ ма́му · ду́маю о моём бра́те · ду́маю о мое́й ма́ме · с мои́м бра́том · у моего́ бра́та), después flashcards y el bloque 6.
 - **Flashcards (15:30):** montadas [35 tarjetas en 7 tandas](fichas/A1/vocabulario/flashcards-urok-25.md) para preparar la siguiente урок: flojas de hoy, personas, ciudad, cuándo y dónde, palabras de las frases 24-25, trampas fijas y caso de lugar. Sin hacer todavía. 8 entradas nuevas en `vocabulario/A1.md`.
 - **Próximo paso (flashcards):** tanda 1 y apuntar el resultado en la ficha.
+- **Урок 26 (clase de la tarde):** [clase](clases/2026-12-17-urok-26.md). Ejercicios de huecos 39/39 (100 %): е́хать / е́здить, идти́ / ходи́ть, на / в con transporte y preposiciones. Traducción del texto de Антон con buena estructura; fallos: его / её por свой (4 veces, E17), -ться por -тся (E50), comas (E01), 22:00 «ночи» (E20), после por пото́м (E46). Ej. 5 pendiente de la foto del mapa. Vocabulario nuevo: такси́, бы́стро, напро́тив, за + instr., да́льше / бли́же всего́, пода́рок, С Но́вым го́дом.
+- **Otros del día:** Diego guarda la estructura идти́ к + dativo con свой (*она́ идёт к свое́й подру́ге*) y la palabra доро́га (по доро́ге).
+- **Próximo paso (actualizado):** мой брат / моя мама con las frases ancla; drill de **свой** (es ya el error más repetido de la semana) dentro de la estructura идти́ / е́хать к + dativo; flashcards.
 
 ---
 
