@@ -19,7 +19,7 @@ Diego pidió (2026-12-17) que estas entren **en toda práctica que pueda incluir
 | ID | Error | Mal → Bien | Tipo | Objetivo | Veces | Primera | Última | Estado |
 |---|---|---|---|---|---|---|---|---|
 | E01 | Falta la coma antes de чем, что, потому что, но, а, зато, пожалуйста | жарче чем там → жа́рче**,** чем там | ortografía | A1-GRA-26 | 15+ | 2026-09 | 2026-12-16 | activo |
-| E02 | Ahora vs. habitual en verbos de movimiento | Ты идёшь в библиотеку редко → Ты ре́дко **хо́дишь** в библиоте́ку | movimiento | A1-GRA-24 | 2 | 2026-12-15 | 2026-12-15 | activo |
+| E02 | Ahora vs. habitual en verbos de movimiento | Ты идёшь в библиотеку редко → Ты ре́дко **хо́дишь** в библиоте́ку | movimiento | A1-GRA-24 | 5 | 2026-12-15 | 2026-12-17 | activo |
 | E03 | Posesivo en acusativo tras с (con) | с моего брата → с **мои́м бра́том** | caso | A1-GRA-11 | 5 | 2026-10-30 | 2026-11-06 | vigilando |
 | E04 | Edad con sujeto en nominativo + pronombre | Мой папа ему 50 лет → **Моему́ па́пе** 50 лет | caso | A1-GRA-10 | 4 | 2026-11-08 | 2026-11-19 | vigilando |
 | E05 | Dativo de pronombre confundido con genitivo | Их 5 лет / У ним есть машина → **Им** 5 лет / **У них** есть маши́на | caso | A1-GRA-12 | 3 | 2026-11-19 | 2026-11-19 | vigilando |
@@ -30,7 +30,7 @@ Diego pidió (2026-12-17) que estas entren **en toda práctica que pueda incluir
 | E10 | Masculino animado en acusativo con -у | Я вижу моего брату → Я ви́жу моего́ **бра́та** | caso | A1-GRA-07 | 3 | 2026-10-27 | 2026-11-02 | vigilando |
 | E11 | папа / дядя: posesivo femenino o caso equivocado | с моей дядю → с **мои́м дя́дей** | caso | A1-GRA-13 | 3 | 2026-11-02 | 2026-11-08 | vigilando |
 | E12 | в / на con lugares fijos | на университете · в концерт · на комнате → в университе́те · на конце́рт · в ко́мнате | rección | A1-GRA-06 | 6 | 2026-09 | 2026-11-06 | vigilando |
-| E13 | «Estoy» sin el -е del preposicional en sustantivos en consonante | Я на урок → Я на уро́ке | caso | A1-GRA-05 | 5 | 2026-09 | 2026-11-06 | vigilando |
+| E13 | «Estoy» sin el -е del preposicional en sustantivos en consonante | Я на урок → Я на уро́ке | caso | A1-GRA-05 | 7 | 2026-09 | 2026-12-17 | activo |
 | E14 | Días: во / в y acusativo de los femeninos | в вторник · во понедельник · в пятница → во вто́рник · в понеде́льник · в пя́тницу | caso | A1-GRA-28 | 4 | 2026-10-27 | 2026-10-27 | vigilando |
 | E15 | Idiomas con -ий en lugar de -и | по-русский → по-ру́сски | ortografía | A1-LEX-01 | 3 | 2026-11-02 | 2026-11-10 | vigilando |
 | E16 | старый / маленький para hermanos | моя старая сестра · мой маленький брат → моя́ **ста́ршая** сестра́ · мой **мла́дший** брат | léxico | A1-LEX-01 | 2 | 2026-11-22 | 2026-12-03 | activo |
@@ -38,7 +38,7 @@ Diego pidió (2026-12-17) que estas entren **en toda práctica que pueda incluir
 | E18 | El adjetivo no concuerda con un sustantivo femenino | Моя мама щедрый → Моя́ ма́ма **ще́драя** | concordancia | A1-GRA-15 | 2 | 2026-11-26 | 2026-11-26 | vigilando |
 | E19 | время / час, y genitivo de время | нет время → нет **вре́мени** · «hora» = **час** | léxico | A1-LEX-08 | 3 | 2026-11-26 | 2026-12-01 | vigilando |
 | E20 | Parte del día para las 23:00 | одиннадцать часов ночи → одиннадцать часо́в **ве́чера** | léxico | A1-GRA-27 | 2 | 2026-10 | 2026-12-01 | vigilando |
-| E21 | Horas: в половине, без четверти + número normal, nunca в + сейчас | в половина восьмого · в без четверти восемь → в полови́не восьмо́го · без че́тверти во́семь | caso | A1-GRA-27 | 9 | 2026-10 | 2026-11-28 | vigilando |
+| E21 | Horas: в половине, без четверти + número normal, nunca в + сейчас | в половина восьмого · в без четверти восемь → в полови́не восьмо́го · без че́тверти во́семь | caso | A1-GRA-27 | 10 | 2026-10 | 2026-12-17 | activo |
 | E22 | Plurales irregulares en -ья y учителя | сынья · учетля · кроватя → сыновья́ · учителя́ · крова́ти | ortografía | A1-GRA-03 | 7 | 2026-10 | 2026-12-01 | vigilando |
 | E23 | Verbo sin conjugar o mal conjugado | Я любить · Я виду · он работаешь → Я люблю́ · Я ви́жу · он рабо́тает | conjugacion | A1-GRA-18 | 7 | 2026-10-30 | 2026-12-16 | activo |
 | E24 | Instrumental de profesión que se declina como adjetivo | полицейском · пожарном → полице́йским · пожа́рным | caso | A1-GRA-11 | 3 | 2026-11-22 | 2026-12-16 | activo |
@@ -56,10 +56,14 @@ Diego pidió (2026-12-17) que estas entren **en toda práctica que pueda incluir
 | E36 | Nombres propios mal transcritos | мариа · Жуан · Алехандро → Мари́**я** · **Х**уа́н · Алекса́ндр | ortografía | A0-LEX-03 | 4 | 2026-09 | 2026-09 | vigilando |
 | E37 | и en lugar de а al contrastar o cambiar de persona | бабушка старая и мама молодая → ба́бушка ста́рая**, а** ма́ма молода́я | léxico | A1-GRA-26 | 4 | 2026-09 | 2026-09 | vigilando |
 | E38 | Preposicional de los femeninos en -я | на этой недели → на э́той неде́л**е** | caso | A1-GRA-05 | 1 | 2026-09 | 2026-09 | vigilando |
-| E39 | Acusativo de tiempo (frecuencia o duración sin preposición) con los femeninos | каждая неделя → ка́жд**ую** неде́л**ю** · вся ночь → вс**ю** ночь | caso | A1-GRA-07 | 1 | 2026-12-17 | 2026-12-17 | activo |
+| E39 | Acusativo de tiempo (frecuencia o duración sin preposición) con los femeninos | каждая неделя → ка́жд**ую** неде́л**ю** · вся ночь → вс**ю** ночь | caso | A1-GRA-07 | 2 | 2026-12-17 | 2026-12-17 | activo |
 | E40 | Acusativo masculino: cosa = igual que el nominativo; persona o animal = -а / -я (no lo recuerda) | Я вижу парка · Я вижу брат → Я ви́жу парк · Я ви́жу бра́т**а** | caso | A1-GRA-07 | 1 | 2026-12-17 | 2026-12-17 | activo |
 | E41 | Movimiento hacia un lugar con el preposicional (-е) | хожу в спортзале · ходим в больнице · ходит в университете → хожу́ в спортза́л · хо́дим в больни́цу · хо́дит в университе́т | caso | A1-GRA-07 | 5 | 2026-11-02 | 2026-12-16 | activo |
 | E42 | «A casa de alguien» sin к + dativo | хожу в моим другом дома → хожу́ к моему́ дру́гу / к нему́ | rección | A1-GRA-10 | 1 | 2026-12-16 | 2026-12-16 | activo |
+| E43 | Medio de transporte sin на + preposicional | в машины → на маши́не · на автобус → на авто́бусе | rección | A1-LEX-07 | 1 | 2026-12-17 | 2026-12-17 | activo |
+| E44 | под / над / за / перед (dónde está) sin instrumental | под глаз → под гла́зом | caso | A1-GRA-11 | 1 | 2026-12-17 | 2026-12-17 | activo |
+| E45 | Acusativo femenino quitando la -а en vez de cambiarla a -у | в библиотек · в школ → в библиоте́ку · в шко́лу | caso | A1-GRA-07 | 2 | 2026-12-17 | 2026-12-17 | activo |
+| E46 | после sin sustantivo para «más tarde / después» | После, я… → По́зже я… · Пото́м я… | léxico | — | 1 | 2026-12-17 | 2026-12-17 | activo |
 | E43 | нет como «¿no?» al final de la frase | Я у Сонии нет? · У нас война до 2027 нет? → …**, да?** / **, пра́вда?** | léxico | — | 2 | 2026-12-16 | 2026-12-17 | activo |
 
 ## Recaídas

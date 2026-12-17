@@ -25,6 +25,8 @@ Lo que ha funcionado y lo que no en las sesiones desde septiembre de 2026. Cualq
    - **Fase 1, con tabla (aprender):** se le da la tabla y produce mirándola. Se corrige, pero no cuenta para la regla de dominio. No se le quita la tabla ni se le riñe por usarla.
    - **Fase 2, sin tabla (comprobar):** en otra sesión, días después. Esta es la que cuenta para `OBJETIVOS.md`.
 
+10. **Flashcards en el chat, no en BoostRussian** (decidido el 2026-12-17). 15 minutos diarios: el agente saca las tarjetas de `vocabulario/<NIVEL>.md` y de las palabras flojas de `PENDIENTES.md`, primero ruso → español y luego español → ruso, en tandas de 5, y las que fallan vuelven al final. Las palabras que copia o que no salen se apuntan como flojas.
+
 ## Lo que no funciona
 
 - **Listas largas en frío**: con 20 palabras de golpe recuerda 4. Mejor tandas de 5.

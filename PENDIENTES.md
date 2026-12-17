@@ -7,8 +7,10 @@ Todo lo que queda abierto entre sesiones. El «próximo paso» del historial dic
 
 ## Prioridad
 
-- [ ] (2026-12-15) Ej. 4 de la Урок 25: hechas y corregidas 12-20 (2026-12-16); faltan **21-25** (la 21 a medias) y las frases de trampas fijas 26-27 — [clase](clases/2026-12-15-urok-25.md)
-- [ ] (2026-12-17) Vocabulario que no salió en la Урок 25, en tandas de 5 (reconocer y luego producir): ре́дко, си́льный, пожа́рный, худо́жник, суперма́ркет, остано́вка, бли́зко от, нетерпели́вый, ресни́ца, щека́, по́сле, по́зже, весно́й, здесь, ще́дрый
+- [ ] (2026-12-17) **Flashcards diarias en el chat, 15 min**, sacadas de `vocabulario/` y de las palabras flojas de esta lista (empezar por las de la Урок 25)
+
+- [ ] (2026-12-15) Ej. 4 de la Урок 25: hechas y corregidas 12-20 (2026-12-16); hechas 21-23 (2026-12-17); faltan **24-25** y las frases de trampas fijas 26-27 — [clase](clases/2026-12-15-urok-25.md)
+- [ ] (2026-12-17) Vocabulario que no salió en la Урок 25, en tandas de 5 (reconocer y luego producir): ре́дко, си́льный, пожа́рный, худо́жник, суперма́ркет, остано́вка, бли́зко от, нетерпели́вый, ресни́ца, щека́, по́сле, по́зже, весно́й, здесь, ще́дрый · **2026-12-17:** hechas 3 tandas en chat (reconocer → producir). Siguen flojas: **по́зже**, **худо́жник** (copiada 2 veces), **си́льный** (ortografía), **по́сле** + genitivo.
 - [ ] (2026-12-08) Declinar de memoria мой брат / моя мама en los 6 casos hasta que salga sin fallos (2.ª ronda pendiente) — E03, E09, E10
 - [ ] (2026-12-08) Drill de la Урок 24: declinar спортзал, библиотека, больница, Россия, кафе en где / куда / по / до / рядом с, y 10 frases — [clase](clases/2026-12-08-urok-24.md)
 
@@ -43,7 +45,7 @@ Todo lo que queda abierto entre sesiones. El «próximo paso» del historial dic
 - [ ] (2026-11-27) Ficha A5 «Preguntar y responder» — [prompt](recursos/prompts/preguntas-respuestas-a5.md)
 - [ ] (2026-11-08) Cheatsheet de pronombres en los 6 casos — [prompt](recursos/prompts/pronombres-6-casos.md)
 - [ ] (2026-11-08) Cheatsheet de los 100 verbos más usados — [prompt](recursos/prompts/100-verbos.md)
-- [ ] (2026-11-19) Mazo de BoostRussian con el vocabulario de las clases 14-25 — `python3 scripts/exportar_boostrussian.py`
+- [x] (2026-11-19 → 2026-12-17) ~~Mazo de BoostRussian con el vocabulario de las clases 14-25~~ — descartado: Diego prefiere hacer las flashcards en el chat (ver `METODO.md`)
 
 ## Para pedir a la profesora
 
