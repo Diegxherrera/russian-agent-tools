@@ -74,14 +74,14 @@ for i, (t, rows) in enumerate(secs, 1):
     bloques.append(f'''<section class="sec">
   <div class="sec-h"><div class="n">{i}</div><div class="t">{t} <span class="q">{len(rows)} verbos</span></div></div>
   <table class="vl">
-    <colgroup><col style="width:25%"><col><col style="width:28%"><col style="width:34px"></colgroup>
+    <colgroup><col style="width:25%"><col><col style="width:28%"><col style="width:42px"></colgroup>
     <tbody>
 {chr(10).join(trs)}
     </tbody>
   </table>
 </section>''')
 
-thead = '''<div class="colh"><span style="width:25%">Verbo</span><span class="fx">Significado</span><span style="width:28%">Régimen</span><span style="width:34px;padding-right:0">Nivel</span></div>'''
+thead = '''<div class="colh"><span style="width:25%">Verbo</span><span class="fx">Significado</span><span style="width:28%">Régimen</span><span style="width:42px;padding-right:0">Nivel</span></div>'''
 
 resumen = f'''<p class="resumen"><b>{tot} verbos</b>: {niv["A1"]} de A1, {niv["A2"]} de A2 y {niv["B1"]} de B1. Imperfectivo; en movimiento, la pareja «ahora / costumbre».
 <span class="leg">régimen: <b class="rcw acu">acus.</b> <b class="rcw dat">dat.</b> <b class="rcw gen">gen.</b> <b class="rcw ins">instr.</b> <b class="rcw pre">prep.</b></span></p>'''

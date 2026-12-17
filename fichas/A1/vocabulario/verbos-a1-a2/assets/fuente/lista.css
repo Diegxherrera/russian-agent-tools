@@ -32,3 +32,19 @@
 .colh span{box-sizing:border-box;}
 .vl td{padding-top:1.5px;padding-bottom:1.5px;line-height:1.2;}
 .sec{margin-top:5px;}
+
+/* Tamaño de lectura cómodo en A4 */
+.mast h1{font-size:22pt;}
+.mast .logo{height:16px;}
+.resumen{font-size:9pt;margin-top:8px;}
+.resumen .leg{font-size:8pt;}
+.colh{font-size:7.4pt;margin-top:9px;padding:3px 0;}
+.sec{margin-top:11px;}
+.sec-h .n{font-size:10pt;}
+.sec-h .t{font-size:9.4pt;}
+.sec-h .t .q{font-size:8pt;}
+.vl td{padding-top:3.6px;padding-bottom:3.6px;line-height:1.25;font-size:9pt;}
+.vl td.ru{font-size:11pt;}
+.vl td.s{font-size:9pt;}
+.vl td.r{font-size:8.4pt;}
+.lvl{font-size:7.2pt;padding:0 4px;}
