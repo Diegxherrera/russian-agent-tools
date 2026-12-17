@@ -110,7 +110,7 @@ Umbral: ≥ 66 % en cada subtest; uno solo puede quedarse entre el 60 y el 66 % 
 - [~] `A1-GRA-21` Pasado: -л/-ла/-ло/-ли; irregulares шёл/шла, мог/могла, ел/ела. (en curso desde 2026-11 · repasar 2026-12-17)
 - [~] `A1-GRA-22` Futuro compuesto: буду + infinitivo imperfectivo. (en curso desde 2026-11 · repasar 2026-12-20)
 - [~] `A1-GRA-23` Aspecto (introducción): 15 pares básicos (делать/сделать, читать/прочитать, писать/написать, смотреть/посмотреть, покупать/купить, говорить/сказать…); proceso vs resultado en pasado. (en curso desde 2026-11 · repasar 2026-12-20)
-- [~] `A1-GRA-24` Verbos de movimiento I: идти/ходить, ехать/ездить en presente y pasado (Куда ты идёшь? Вчера я ходил в кино). (en curso desde 2026-12 · repasar 2026-12-23)
+- [~] `A1-GRA-24` Verbos de movimiento I: идти/ходить, ехать/ездить en presente y pasado (Куда ты идёшь? Вчера я ходил в кино). (en curso desde 2026-12 · repasar 2026-12-19)
 - [ ] `A1-GRA-25` Imperativo de uso diario: скажите, покажите, дайте, повторите, читайте, извините, подождите.
 
 ### Gramática — sintaxis y expresiones
