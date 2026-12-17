@@ -147,6 +147,7 @@ Resumen escrito el 2026-12-15 a partir de las sesiones con el agente anteriores 
 - **Notas:** Diego pidió que el repositorio se trabaje siempre primero en su copia local del Mac y después se suba a GitHub.
 - **Próximo paso:** Ficha de práctica de preposiciones + caso (producción, sin la chuleta delante) para empezar B1-GRA-26 y repasar A1-GRA-06 (в / на, E12).
 - **Sistema:** Diego pide nombres simples, sin fecha, para que las fichas se encuentren y se compartan fácilmente. Renombradas las 4 fichas que la llevaban (`casos-gramaticales`, `preposiciones-y-sus-casos`, `movil-en-ruso`, `rusia-ucrania`), con el PDF llamado igual que su carpeta. Regla añadida a `AGENTS.md`, `fichas/README.md` y a las skills `crear-ficha`, `corregir-ficha`, `evaluar-progreso` y `ruso` (en esta última, también «local primero, GitHub después»).
+- **Dudas sueltas de chat:** «En casa de alguien» con у / к / от (guardado en [tablas](recursos/tablas-gramaticales.md), sección 8). Produce bien «Я у Со́нии, да?»; quedan por practicar «voy» y «vengo». Бра́та нет до́ма ≠ У бра́та нет до́ма.
 
 ---
 

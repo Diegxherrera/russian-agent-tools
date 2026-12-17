@@ -60,6 +60,7 @@ Diego pidió (2026-12-17) que estas entren **en toda práctica que pueda incluir
 | E40 | Acusativo masculino: cosa = igual que el nominativo; persona o animal = -а / -я (no lo recuerda) | Я вижу парка · Я вижу брат → Я ви́жу парк · Я ви́жу бра́т**а** | caso | A1-GRA-07 | 1 | 2026-12-17 | 2026-12-17 | activo |
 | E41 | Movimiento hacia un lugar con el preposicional (-е) | хожу в спортзале · ходим в больнице · ходит в университете → хожу́ в спортза́л · хо́дим в больни́цу · хо́дит в университе́т | caso | A1-GRA-07 | 5 | 2026-11-02 | 2026-12-16 | activo |
 | E42 | «A casa de alguien» sin к + dativo | хожу в моим другом дома → хожу́ к моему́ дру́гу / к нему́ | rección | A1-GRA-10 | 1 | 2026-12-16 | 2026-12-16 | activo |
+| E43 | нет como «¿no?» al final de la frase | Я у Сонии нет? · У нас война до 2027 нет? → …**, да?** / **, пра́вда?** | léxico | — | 2 | 2026-12-16 | 2026-12-17 | activo |
 
 ## Recaídas
 

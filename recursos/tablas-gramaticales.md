@@ -136,6 +136,20 @@ Alternancia en 1.ª pers. sg. de la 2.ª conjugación: б→бл, в→вл, м�
 | Instr. | с (con), за (detrás, en busca de: пойти за хлебом), под, над, перед, между, рядом с |
 | Prep. | в, на (lugar), о (об, обо), при, по (tras, formal: по приезде) |
 
+### En casa de alguien: у, к, от
+
+No hace falta decir «casa»: la preposición ya la incluye.
+
+| | Preposición | Ejemplo |
+|---|---|---|
+| Estoy | **у** + genitivo | Я у бра́та · Я у Со́ни · Я у него́ |
+| Voy | **к** + dativo | Я иду́ к бра́ту · к Со́не · к нему́ |
+| Vengo | **от** + genitivo | Я иду́ от бра́та · от Со́ни · от него́ |
+
+- Nunca **в** con personas: «в бра́те» sería «dentro de mi hermano».
+- **Бра́та нет до́ма** = no está en casa. **У бра́та нет до́ма** = no **tiene** casa.
+- **Nombres:** Со́ня → у Со́ни · Со́ния → у Со́нии. Lo más natural en ruso es Со́ня.
+
 ## 9. Numerales y sustantivo
 
 | Número (última cifra) | Caso del sustantivo | Ejemplo |
