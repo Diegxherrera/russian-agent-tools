@@ -175,6 +175,19 @@ Resumen escrito el 2026-12-15 a partir de las sesiones con el agente anteriores 
 - **Notas:** Por separado, los dos casos salen bien; al mezclarlos, se contaminan. Hecho a medianoche, ya cansado.
 - **Próximo paso:** Ronda mezclada de о / с / acusativo con las frases ancla, sin tabla, al principio de la sesión, no al final.
 
+
+#### 2026-12-21 (lunes)
+
+- **Duración:** 5 min
+- **Tipo:** vocabulario
+- **Objetivos:** A1-HITO-01
+- **Fichas:** —
+- **Resultado:** recuento de vocabulario registrado: 443 palabras distintas (311 en `vocabulario/` + 154 verbos marcados como vistos en [verbos-a1-a2](fichas/A1/vocabulario/verbos-a1-a2/ficha.md), 22 repetidas). Con etiqueta A1: 301.
+- **Hecho:** Diego prepara el ТЭУ y pregunta cuántas palabras del mínimo (~780) conoce ya. El repo no tiene la lista oficial del лексический минимум ТЭУ, así que no se puede medir la cobertura real, solo lo registrado. «Registrado» es «visto», no «sabido», y los mazos de BoostRussian fuera del repo no entran en la cuenta.
+- **Errores frecuentes:** —
+- **Vocabulario nuevo:** —
+- **Notas:** Diego dice que la lectura del examen es lo más fácil si conoce las palabras; el foco del ТЭУ pasa a ser cubrir el mínimo léxico y la comprensión auditiva.
+- **Próximo paso:** Meter en el repo la lista del mínimo léxico ТЭУ (por ejemplo, de su libro de Златоуст), cruzarla con `vocabulario/` y hacer flashcards con las que falten.
 ---
 
 ## 2027
