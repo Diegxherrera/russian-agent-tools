@@ -7,7 +7,7 @@ Todo lo que queda abierto entre sesiones. El «próximo paso» del historial dic
 
 ## Prioridad
 
-- [ ] (2026-12-29) Drill de la Урок 29: pasado por género del sujeto y imperfectivo / perfectivo con las parejas de la tabla — [clase](clases/2026-12-29-urok-29.md)
+- [ ] (2026-12-29) Drill de la Урок 29: imperfectivo / perfectivo (el pasado ya sale bien formado: Ej. 1 6/6); insistir en una vez terminada → perfectivo y en estilo indirecto (E54) — [clase](clases/2026-12-29-urok-29.md)
 - [ ] (2026-12-29) Retry del bloque где / куда́ (salió 1/6 con los casos invertidos) y después los deberes del 26-dic: Extra (где o куда́), Ej. 4 (terminaciones) y Ej. 5 (diálogo)
 
 - [ ] (2026-12-17) Bloque 6 de la sesión del 17 (no dio tiempo): trampas fijas E39 / E40 y свой

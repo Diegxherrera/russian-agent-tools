@@ -18,7 +18,7 @@ Diego pidió (2026-12-17) que estas entren **en toda práctica que pueda incluir
 
 | ID | Error | Mal → Bien | Tipo | Objetivo | Veces | Primera | Última | Estado |
 |---|---|---|---|---|---|---|---|---|
-| E01 | Falta la coma antes de чем, что, потому что, но, а, зато, пожалуйста | жарче чем там → жа́рче**,** чем там | ortografía | A1-GRA-26 | 18+ | 2026-09 | 2026-12-17 | activo |
+| E01 | Falta la coma antes de чем, что, потому что, но, а, зато, пожалуйста | жарче чем там → жа́рче**,** чем там | ortografía | A1-GRA-26 | 24+ | 2026-09 | 2026-12-29 | activo |
 | E02 | Ahora vs. habitual en verbos de movimiento | Ты идёшь в библиотеку редко → Ты ре́дко **хо́дишь** в библиоте́ку | movimiento | A1-GRA-24 | 5 | 2026-12-15 | 2026-12-17 | activo |
 | E03 | Posesivo en acusativo tras с (con) | с моего брата → с **мои́м бра́том** | caso | A1-GRA-11 | 5 | 2026-10-30 | 2026-11-06 | vigilando |
 | E04 | Edad con sujeto en nominativo + pronombre | Мой папа ему 50 лет → **Моему́ па́пе** 50 лет | caso | A1-GRA-10 | 6 | 2026-11-08 | 2026-12-17 | activo |
@@ -34,11 +34,11 @@ Diego pidió (2026-12-17) que estas entren **en toda práctica que pueda incluir
 | E14 | Días: во / в y acusativo de los femeninos | в вторник · во понедельник · в пятница → во вто́рник · в понеде́льник · в пя́тницу | caso | A1-GRA-28 | 4 | 2026-10-27 | 2026-10-27 | vigilando |
 | E15 | Idiomas con -ий en lugar de -и | по-русский → по-ру́сски | ortografía | A1-LEX-01 | 3 | 2026-11-02 | 2026-11-10 | vigilando |
 | E16 | старый / маленький para hermanos | моя старая сестра · мой маленький брат → моя́ **ста́ршая** сестра́ · мой **мла́дший** брат | léxico | A1-LEX-01 | 2 | 2026-11-22 | 2026-12-03 | activo |
-| E17 | его / её en lugar de свой cuando el dueño es el sujeto | живёт в городе с её мамой → живёт в го́роде **со свое́й** ма́мой | caso | A2-GRA-08 | 9 | 2026-09 | 2026-12-17 | activo |
+| E17 | его / её en lugar de свой cuando el dueño es el sujeto | живёт в городе с её мамой → живёт в го́роде **со свое́й** ма́мой | caso | A2-GRA-08 | 11 | 2026-09 | 2026-12-29 | activo |
 | E18 | El adjetivo no concuerda con un sustantivo femenino | Моя мама щедрый → Моя́ ма́ма **ще́драя** | concordancia | A1-GRA-15 | 2 | 2026-11-26 | 2026-11-26 | vigilando |
-| E19 | время / час, y genitivo de время | нет время → нет **вре́мени** · «hora» = **час** | léxico | A1-LEX-08 | 3 | 2026-11-26 | 2026-12-01 | vigilando |
+| E19 | время / час, y genitivo de время | нет время → нет **вре́мени** · «hora» = **час** | léxico | A1-LEX-08 | 4 | 2026-11-26 | 2026-12-29 | activo |
 | E20 | Parte del día para las 23:00 | одиннадцать часов ночи → одиннадцать часо́в **ве́чера** | léxico | A1-GRA-27 | 3 | 2026-10 | 2026-12-17 | activo |
-| E21 | Horas: в половине, без четверти + número normal, nunca в + сейчас | в половина восьмого · в без четверти восемь → в полови́не восьмо́го · без че́тверти во́семь | caso | A1-GRA-27 | 11 | 2026-10 | 2026-12-17 | activo |
+| E21 | Horas: в половине, без четверти + número normal, nunca в + сейчас | в половина восьмого · в без четверти восемь → в полови́не восьмо́го · без че́тверти во́семь | caso | A1-GRA-27 | 12 | 2026-10 | 2026-12-29 | activo |
 | E22 | Plurales irregulares en -ья y учителя | сынья · учетля · кроватя → сыновья́ · учителя́ · крова́ти | ortografía | A1-GRA-03 | 7 | 2026-10 | 2026-12-01 | vigilando |
 | E23 | Verbo sin conjugar o mal conjugado | Я любить · Я виду · он работаешь → Я люблю́ · Я ви́жу · он рабо́тает | conjugacion | A1-GRA-18 | 8 | 2026-10-30 | 2026-12-18 | activo |
 | E24 | Instrumental de profesión que se declina como adjetivo | полицейском · пожарном → полице́йским · пожа́рным | caso | A1-GRA-11 | 3 | 2026-11-22 | 2026-12-16 | activo |
@@ -53,7 +53,7 @@ Diego pidió (2026-12-17) que estas entren **en toda práctica que pueda incluir
 | E33 | на́до con acusativo y verbo conjugado | Меня надо знаю → **Мне** на́до **знать** | caso | A1-GRA-10 | 1 | 2026-12-15 | 2026-12-15 | activo |
 | E34 | для + infinitivo en lugar de что́бы | У меня час для estudiar → У меня́ есть час**, что́бы учи́ть** ру́сский | rección | — | 1 | 2026-12-16 | 2026-12-16 | activo |
 | E35 | Escribir а por la о átona | Мая мама → **Моя́** ма́ма | ortografía | A0-FON-12 | 1 | 2026-09 | 2026-09 | vigilando |
-| E36 | Nombres propios mal transcritos | мариа · Жуан · Алехандро → Мари́**я** · **Х**уа́н · Алекса́ндр | ortografía | A0-LEX-03 | 4 | 2026-09 | 2026-09 | vigilando |
+| E36 | Nombres propios mal transcritos | мариа · Жуан · Алехандро → Мари́**я** · **Х**уа́н · Алекса́ндр | ortografía | A0-LEX-03 | 5 | 2026-09 | 2026-12-29 | activo |
 | E37 | и en lugar de а al contrastar o cambiar de persona | бабушка старая и мама молодая → ба́бушка ста́рая**, а** ма́ма молода́я | léxico | A1-GRA-26 | 4 | 2026-09 | 2026-09 | vigilando |
 | E38 | Preposicional de los femeninos en -я | на этой недели → на э́той неде́л**е** | caso | A1-GRA-05 | 1 | 2026-09 | 2026-09 | vigilando |
 | E39 | Acusativo de tiempo (frecuencia o duración sin preposición) con los femeninos | каждая неделя → ка́жд**ую** неде́л**ю** · вся ночь → вс**ю** ночь | caso | A1-GRA-07 | 2 | 2026-12-17 | 2026-12-17 | activo |
@@ -69,6 +69,10 @@ Diego pidió (2026-12-17) que estas entren **en toda práctica que pueda incluir
 | E49 | Acusativo y preposicional del posesivo + sustantivo mezclados con dativo e instrumental | вижу мою маме · о моём братом · о моим брата → ви́жу мою́ ма́му · о моём бра́те | caso | A1-GRA-13 | 7 | 2026-12-17 | 2026-12-18 | activo |
 | E50 | -ться (infinitivo) en lugar de -тся (3.ª persona) | он садиться · он ложиться → он сади́тся · он ложи́тся | ortografía | A1-GRA-20 | 2 | 2026-12-17 | 2026-12-17 | activo |
 | E51 | встаю escrito «встяю» | я встяю → я встаю́ | ortografía | A1-GRA-20 | 2 | 2026-11-28 | 2026-12-17 | activo |
+| E52 | «Ni… ni» en negación con или | не было аптеки или банка → не́ было ни апте́ки, ни ба́нка | léxico | A1-GRA-08 | 1 | 2026-12-29 | 2026-12-29 | activo |
+| E53 | сразу («enseguida») por вдруг («de repente») | но сразу пошла домой → но вдруг пошла́ домо́й | léxico | — | 1 | 2026-12-29 | 2026-12-29 | activo |
+| E54 | Estilo indirecto con el tiempo cambiado como en español | Я думал, что он любил её → Я ду́мал, что он её лю́бит | aspecto | A2-GRA-27 | 1 | 2026-12-29 | 2026-12-29 | activo |
+| E55 | «No está (allí)» con он / она не там en vez de нет + genitivo | она не там → её там нет | caso | A1-GRA-08 | 1 | 2026-12-29 | 2026-12-29 | activo |
 | E43 | нет como «¿no?» al final de la frase | Я у Сонии нет? · У нас война до 2027 нет? → …**, да?** / **, пра́вда?** | léxico | — | 2 | 2026-12-16 | 2026-12-17 | activo |
 
 ## Recaídas

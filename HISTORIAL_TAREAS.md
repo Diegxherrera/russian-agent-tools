@@ -195,8 +195,9 @@ Resumen escrito el 2026-12-15 a partir de las sesiones con el agente anteriores 
 - **Tipo:** gramatica
 - **Objetivos:** A1-GRA-21, A1-GRA-23, A1-GRA-05, A1-GRA-07
 - **Fichas:** [clase Урок 29](clases/2026-12-29-urok-29.md)
-- **Resultado:** bloque где / куда́ (con tabla): 1/6
+- **Resultado:** bloque где / куда́ (con tabla): 1/6 · ejercicios de la Урок 29: Ej. 1 (presente → pasado) 6/6 · Ej. 3 (traducción) 9/17 sin errores de gramática o léxico
 - **Hecho:** Apuntes de la Урок 29 (pasado y aspecto) guardados y corregidos: formación del pasado por género, не́ было + genitivo, ходи́л / е́здил, шёл / шла, perfectivo con prefijo, пойти́ / пое́хать, 12 parejas de aspecto (añadidas al vocabulario). Antes, preparación de los deberes del 26-dic: bloque где / куда́ con 6 frases.
+- **Errores frecuentes (ejercicios Урок 29):** его por свой (E17, 2) · ни…, ни… (E52) · сра́зу por вдруг (E53) · tiempo en estilo indirecto (E54) · она не там por её там нет (E55) · нет время (E19) · comas en 6 frases (E01).
 - **Errores frecuentes:** где / куда́ invertidos en 5 de 6 (в библиоте́ке por в библиоте́ку, в больни́цу por в больни́це, на рабо́те por на рабо́ту…) → E13 y E41.
 - **Vocabulario nuevo:** пойти́, пое́хать, сде́лать, просну́ться, встать, оде́ться, вы́брать, сесть, ра́ньше.
 - **Notas:** Entre el 21 y el 29, solo frases sueltas en el chat (станция «О́пера», «нет, не так», objetivo ТБУ en otoño de 2027).
