@@ -30,7 +30,7 @@ Diego pidió (2026-12-17) que estas entren **en toda práctica que pueda incluir
 | E10 | Masculino animado en acusativo con -у | Я вижу моего брату → Я ви́жу моего́ **бра́та** | caso | A1-GRA-07 | 3 | 2026-10-27 | 2026-11-02 | vigilando |
 | E11 | папа / дядя: posesivo femenino o caso equivocado | с моей дядю → с **мои́м дя́дей** | caso | A1-GRA-13 | 3 | 2026-11-02 | 2026-11-08 | vigilando |
 | E12 | в / на con lugares fijos | на университете · в концерт · на комнате → в университе́те · на конце́рт · в ко́мнате | rección | A1-GRA-06 | 6 | 2026-09 | 2026-11-06 | vigilando |
-| E13 | «Estoy» sin el -е del preposicional en sustantivos en consonante | Я на урок → Я на уро́ке | caso | A1-GRA-05 | 8 | 2026-09 | 2026-12-17 | activo |
+| E13 | «Estoy» sin el -е del preposicional en sustantivos en consonante | Я на урок → Я на уро́ке | caso | A1-GRA-05 | 11 | 2026-09 | 2026-12-29 | activo |
 | E14 | Días: во / в y acusativo de los femeninos | в вторник · во понедельник · в пятница → во вто́рник · в понеде́льник · в пя́тницу | caso | A1-GRA-28 | 4 | 2026-10-27 | 2026-10-27 | vigilando |
 | E15 | Idiomas con -ий en lugar de -и | по-русский → по-ру́сски | ortografía | A1-LEX-01 | 3 | 2026-11-02 | 2026-11-10 | vigilando |
 | E16 | старый / маленький para hermanos | моя старая сестра · мой маленький брат → моя́ **ста́ршая** сестра́ · мой **мла́дший** брат | léxico | A1-LEX-01 | 2 | 2026-11-22 | 2026-12-03 | activo |
@@ -58,7 +58,7 @@ Diego pidió (2026-12-17) que estas entren **en toda práctica que pueda incluir
 | E38 | Preposicional de los femeninos en -я | на этой недели → на э́той неде́л**е** | caso | A1-GRA-05 | 1 | 2026-09 | 2026-09 | vigilando |
 | E39 | Acusativo de tiempo (frecuencia o duración sin preposición) con los femeninos | каждая неделя → ка́жд**ую** неде́л**ю** · вся ночь → вс**ю** ночь | caso | A1-GRA-07 | 2 | 2026-12-17 | 2026-12-17 | activo |
 | E40 | Acusativo masculino: cosa = igual que el nominativo; persona o animal = -а / -я (no lo recuerda) | Я вижу парка · Я вижу брат → Я ви́жу парк · Я ви́жу бра́т**а** | caso | A1-GRA-07 | 3 | 2026-12-17 | 2026-12-17 | activo |
-| E41 | Movimiento hacia un lugar con el preposicional (-е) | хожу в спортзале · ходим в больнице · ходит в университете → хожу́ в спортза́л · хо́дим в больни́цу · хо́дит в университе́т | caso | A1-GRA-07 | 5 | 2026-11-02 | 2026-12-16 | activo |
+| E41 | Movimiento hacia un lugar con el preposicional (-е) | хожу в спортзале · ходим в больнице · ходит в университете → хожу́ в спортза́л · хо́дим в больни́цу · хо́дит в университе́т | caso | A1-GRA-07 | 7 | 2026-11-02 | 2026-12-29 | activo |
 | E42 | «A casa de alguien» sin к + dativo | хожу в моим другом дома → хожу́ к моему́ дру́гу / к нему́ | rección | A1-GRA-10 | 2 | 2026-12-16 | 2026-12-17 | activo |
 | E43 | Medio de transporte sin на + preposicional | в машины → на маши́не · на автобус → на авто́бусе | rección | A1-LEX-07 | 1 | 2026-12-17 | 2026-12-17 | activo |
 | E44 | под / над / за / перед (dónde está) sin instrumental | под глаз → под гла́зом | caso | A1-GRA-11 | 1 | 2026-12-17 | 2026-12-17 | activo |

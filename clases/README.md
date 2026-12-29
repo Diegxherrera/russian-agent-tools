@@ -29,5 +29,6 @@ El temario real lo marca la profesora en clase. Aquí va **un archivo por clase*
 | 24 | 2026-12-08 | En la ciudad: lugares, transporte, verbos de movimiento, pedir el camino | [2026-12-08-urok-24](2026-12-08-urok-24.md) |
 | 25 | 2026-12-15 | Preposiciones y casos | [2026-12-15-urok-25](2026-12-15-urok-25.md) |
 | 26 | 2026-12-17 | Verbos de movimiento (идти / ходить, ехать / ездить), на / в con transporte, preposiciones, да́льше / бли́же всего́ | [2026-12-17-urok-26](2026-12-17-urok-26.md) |
+| 29 | 2026-12-29 | Pasado (-л / -ла / -ло / -ли), не́ было + genitivo, imperfectivo frente a perfectivo, пойти́ / пое́хать, parejas de aspecto | [2026-12-29-urok-29](2026-12-29-urok-29.md) |
 
-Las lecciones 12, 13, 18, 21 y 23 no se trajeron a las sesiones con el agente.
+Las lecciones 12, 13, 18, 21, 23, 27 y 28 no se trajeron a las sesiones con el agente.

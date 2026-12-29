@@ -7,6 +7,9 @@ Todo lo que queda abierto entre sesiones. El «próximo paso» del historial dic
 
 ## Prioridad
 
+- [ ] (2026-12-29) Drill de la Урок 29: pasado por género del sujeto y imperfectivo / perfectivo con las parejas de la tabla — [clase](clases/2026-12-29-urok-29.md)
+- [ ] (2026-12-29) Retry del bloque где / куда́ (salió 1/6 con los casos invertidos) y después los deberes del 26-dic: Extra (где o куда́), Ej. 4 (terminaciones) y Ej. 5 (diálogo)
+
 - [ ] (2026-12-17) Bloque 6 de la sesión del 17 (no dio tiempo): trampas fijas E39 / E40 y свой
 
 - [ ] (2026-12-17) **Flashcards diarias en el chat, 15 min**, sacadas de `vocabulario/` y de las palabras flojas de esta lista (empezar por las de la Урок 25) · montadas el 2026-12-17: 7 tandas de 5, sin hacer — [ficha](fichas/A1/vocabulario/flashcards-urok-25.md)

@@ -188,6 +188,20 @@ Resumen escrito el 2026-12-15 a partir de las sesiones con el agente anteriores 
 - **Vocabulario nuevo:** —
 - **Notas:** Diego dice que la lectura del examen es lo más fácil si conoce las palabras; el foco del ТЭУ pasa a ser cubrir el mínimo léxico y la comprensión auditiva.
 - **Próximo paso:** Meter en el repo la lista del mínimo léxico ТЭУ (por ejemplo, de su libro de Златоуст), cruzarla con `vocabulario/` y hacer flashcards con las que falten.
+
+#### 2026-12-29 (martes)
+
+- **Duración:** —
+- **Tipo:** gramatica
+- **Objetivos:** A1-GRA-21, A1-GRA-23, A1-GRA-05, A1-GRA-07
+- **Fichas:** [clase Урок 29](clases/2026-12-29-urok-29.md)
+- **Resultado:** bloque где / куда́ (con tabla): 1/6
+- **Hecho:** Apuntes de la Урок 29 (pasado y aspecto) guardados y corregidos: formación del pasado por género, не́ было + genitivo, ходи́л / е́здил, шёл / шла, perfectivo con prefijo, пойти́ / пое́хать, 12 parejas de aspecto (añadidas al vocabulario). Antes, preparación de los deberes del 26-dic: bloque где / куда́ con 6 frases.
+- **Errores frecuentes:** где / куда́ invertidos en 5 de 6 (в библиоте́ке por в библиоте́ку, в больни́цу por в больни́це, на рабо́те por на рабо́ту…) → E13 y E41.
+- **Vocabulario nuevo:** пойти́, пое́хать, сде́лать, просну́ться, встать, оде́ться, вы́брать, сесть, ра́ньше.
+- **Notas:** Entre el 21 y el 29, solo frases sueltas en el chat (станция «О́пера», «нет, не так», objetivo ТБУ en otoño de 2027).
+- **Próximo paso:** Retry где / куда́ (6 frases ya propuestas) → deberes del 26-dic → drill de pasado de la Урок 29.
+
 ---
 
 ## 2027
